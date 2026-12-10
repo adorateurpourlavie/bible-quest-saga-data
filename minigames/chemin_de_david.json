@@ -1,0 +1,868 @@
+{
+  "gameId": "chemin_de_david",
+  "review": true,
+  "fr": [
+    {
+      "id": "david_berger",
+      "title": "Le berger",
+      "maxMistakes": 3,
+      "finale": "lion",
+      "questions": [
+        {
+          "id": "dv_b_1",
+          "prompt": "David gardait les troupeaux de son père Isaï à Bethléem.",
+          "answer": true,
+          "explanation": "1 Samuel 17:15 précise que David faisait paître les brebis de son père à Bethléem.",
+          "reference": "1 Samuel 17:15"
+        },
+        {
+          "id": "dv_b_2",
+          "prompt": "David était l'aîné des fils d'Isaï avant d'être oint roi.",
+          "answer": false,
+          "explanation": "David était le plus jeune des huit fils d'Isaï lorsqu'il reçut l'onction.",
+          "reference": "1 Samuel 16:11-13"
+        },
+        {
+          "id": "dv_b_3",
+          "prompt": "Pour défendre ses brebis, David affronta un lion et un ours.",
+          "answer": true,
+          "explanation": "David raconta à Saül qu'il avait frappé le lion et l'ours pour sauver son troupeau.",
+          "reference": "1 Samuel 17:34-36"
+        },
+        {
+          "id": "dv_b_4",
+          "prompt": "Ce fut Élie, et non Samuel, qui oignit le jeune David.",
+          "answer": false,
+          "explanation": "Le prophète Samuel vint à Bethléem et oignit David au milieu de ses frères.",
+          "reference": "1 Samuel 16:13"
+        },
+        {
+          "id": "dv_b_5",
+          "prompt": "L'Éternel regarde au cœur plutôt qu'à l'apparence extérieure.",
+          "answer": true,
+          "explanation": "L'Éternel dit à Samuel : L'homme regarde à ce qui frappe les yeux, mais l'Éternel regarde au cœur.",
+          "reference": "1 Samuel 16:7"
+        }
+      ]
+    },
+    {
+      "id": "david_geant",
+      "title": "Le géant",
+      "maxMistakes": 3,
+      "finale": "goliath",
+      "questions": [
+        {
+          "id": "dv_g_1",
+          "prompt": "David et Goliath s'affrontèrent dans la vallée des Térébinthes.",
+          "answer": true,
+          "explanation": "Les armées d'Israël et des Philistins campaient face à face dans la vallée des Térébinthes.",
+          "reference": "1 Samuel 17:2"
+        },
+        {
+          "id": "dv_g_2",
+          "prompt": "David choisit cinq pierres polies dans le lit d'un torrent.",
+          "answer": true,
+          "explanation": "David prit son bâton en main et choisit dans le torrent cinq pierres polies pour sa fronde.",
+          "reference": "1 Samuel 17:40"
+        },
+        {
+          "id": "dv_g_3",
+          "prompt": "David combattit Goliath revêtu de l'armure du roi Saül.",
+          "answer": false,
+          "explanation": "David essaya l'armure de Saül mais l'ôta aussitôt, car il n'y était pas accoutumé.",
+          "reference": "1 Samuel 17:38-39"
+        },
+        {
+          "id": "dv_g_4",
+          "prompt": "David marcha contre le géant au nom de l'Éternel des armées.",
+          "answer": true,
+          "explanation": "David répondit à Goliath : Je marche contre toi au nom de l'Éternel des armées.",
+          "reference": "1 Samuel 17:45"
+        },
+        {
+          "id": "dv_g_5",
+          "prompt": "Goliath venait du camp d'Israël dans la plaine d'Égypte.",
+          "answer": false,
+          "explanation": "Goliath était un champion philistin originaire de Gath.",
+          "reference": "1 Samuel 17:4"
+        }
+      ]
+    },
+    {
+      "id": "david_jonathan",
+      "title": "L'ami de Jonathan",
+      "maxMistakes": 3,
+      "finale": "harpe",
+      "questions": [
+        {
+          "id": "dv_j_1",
+          "prompt": "Jonathan, fils de Saül, conclut une alliance d'amitié avec David.",
+          "answer": true,
+          "explanation": "Jonathan fit alliance avec David parce qu'il l'aimait comme son âme.",
+          "reference": "1 Samuel 18:1-3"
+        },
+        {
+          "id": "dv_j_2",
+          "prompt": "Jonathan remit à David son manteau, son épée et son arc.",
+          "answer": true,
+          "explanation": "Jonathan se dépouilla de son manteau et le donna à David, avec son épée et son arc.",
+          "reference": "1 Samuel 18:4"
+        },
+        {
+          "id": "dv_j_3",
+          "prompt": "Jonathan trahit David en le livrant aux mains du roi Saül.",
+          "answer": false,
+          "explanation": "Jonathan protégea David et prit sa défense devant son père Saül.",
+          "reference": "1 Samuel 20:1-42"
+        },
+        {
+          "id": "dv_j_4",
+          "prompt": "Trois flèches tirées dans un champ servirent de signal d'alerte.",
+          "answer": true,
+          "explanation": "Jonathan avertit David des intentions de Saül grâce aux flèches tirées près de la pierre d'Ézel.",
+          "reference": "1 Samuel 20:19-22"
+        },
+        {
+          "id": "dv_j_5",
+          "prompt": "Jonathan devint roi à Jérusalem après le règne de David.",
+          "answer": false,
+          "explanation": "Jonathan mourut au mont Guilboa avant que David ne règne sur tout Israël.",
+          "reference": "1 Samuel 31:2"
+        }
+      ]
+    },
+    {
+      "id": "david_roi",
+      "title": "Le roi",
+      "maxMistakes": 3,
+      "finale": "couronne",
+      "questions": [
+        {
+          "id": "dv_r_1",
+          "prompt": "David fut d'abord reconnu roi sur Juda à Hébron pendant sept ans.",
+          "answer": true,
+          "explanation": "À Hébron, David régna sept ans et six mois sur la maison de Juda avant de régner sur tout Israël.",
+          "reference": "2 Samuel 2:1-11"
+        },
+        {
+          "id": "dv_r_2",
+          "prompt": "David établit sa capitale à Jérusalem dans la cité de David.",
+          "answer": true,
+          "explanation": "David s'établit dans la forteresse de Sion et l'appela cité de David.",
+          "reference": "2 Samuel 5:7-9"
+        },
+        {
+          "id": "dv_r_3",
+          "prompt": "David fit transporter l'arche de l'alliance à Jérusalem dans la joie.",
+          "answer": true,
+          "explanation": "David et toute la maison d'Israël firent monter l'arche de l'Éternel au son des trompettes.",
+          "reference": "2 Samuel 6:12-15"
+        },
+        {
+          "id": "dv_r_4",
+          "prompt": "Le règne de David ne dura que cinq années sur tout Israël.",
+          "answer": false,
+          "explanation": "David régna quarante ans au total : sept ans et demi à Hébron et trente-trois ans à Jérusalem.",
+          "reference": "2 Samuel 5:4-5"
+        },
+        {
+          "id": "dv_r_5",
+          "prompt": "David construisit lui-même le premier Temple de pierre à Jérusalem.",
+          "answer": false,
+          "explanation": "Par le prophète Nathan, Dieu annonça que ce serait le fils de David, Salomon, qui bâtirait la maison.",
+          "reference": "2 Samuel 7:12-13"
+        }
+      ]
+    },
+    {
+      "id": "david_psalmiste",
+      "title": "Le psalmiste",
+      "maxMistakes": 3,
+      "finale": "harpe",
+      "questions": [
+        {
+          "id": "dv_p_1",
+          "prompt": "Jeune, David jouait de la harpe pour apaiser le roi Saül.",
+          "answer": true,
+          "explanation": "David prenait sa harpe et jouait de sa main, et Saül trouvait du soulagement.",
+          "reference": "1 Samuel 16:23"
+        },
+        {
+          "id": "dv_p_2",
+          "prompt": "Le Psaume 23 commence par « L'Éternel est mon berger ».",
+          "answer": true,
+          "explanation": "Ce cantique de David proclame la confiance en Dieu comme berger.",
+          "reference": "Psaume 23:1"
+        },
+        {
+          "id": "dv_p_3",
+          "prompt": "Dans le Psaume 27, David écrit que l'Éternel est sa lumière.",
+          "answer": true,
+          "explanation": "« L'Éternel est ma lumière et mon salut : de qui aurais-je crainte ? »",
+          "reference": "Psaume 27:1"
+        },
+        {
+          "id": "dv_p_4",
+          "prompt": "David n'écrivit aucun psaume après être monté sur le trône.",
+          "answer": false,
+          "explanation": "Plusieurs psaumes de David, comme les psaumes 18 ou 51, furent composés durant son règne.",
+          "reference": "Psaume 51:1-2"
+        },
+        {
+          "id": "dv_p_5",
+          "prompt": "Le Psaume 51 est un cantique écrit uniquement pour la moisson.",
+          "answer": false,
+          "explanation": "Le Psaume 51 est une prière de repentance où David demande un cœur pur à Dieu.",
+          "reference": "Psaume 51:12"
+        }
+      ]
+    },
+    {
+      "id": "david_onction",
+      "title": "L'onction par Samuel",
+      "maxMistakes": 3,
+      "finale": "lion",
+      "questions": [
+        {
+          "id": "dv_o_1",
+          "prompt": "Samuel fut envoyé chez Isaï à Bethléem par l'Éternel.",
+          "answer": true,
+          "explanation": "Dieu envoya Samuel chez Isaï le Bethléémite pour oindre le futur roi.",
+          "reference": "1 Samuel 16:1"
+        },
+        {
+          "id": "dv_o_2",
+          "prompt": "Samuel reconnut aussitôt Éliab comme le roi choisi par Dieu.",
+          "answer": false,
+          "explanation": "Dieu dit à Samuel de ne pas s'arrêter à la haute taille d'Éliab.",
+          "reference": "1 Samuel 16:6-7"
+        },
+        {
+          "id": "dv_o_3",
+          "prompt": "Sept fils d'Isaï passèrent devant Samuel avant l'appel de David.",
+          "answer": true,
+          "explanation": "Aucun des sept premiers fils n'avait été choisi ; il fallut faire venir le cadet des champs.",
+          "reference": "1 Samuel 16:10-11"
+        },
+        {
+          "id": "dv_o_4",
+          "prompt": "Samuel versa de l'huile sur la tête de David devant ses frères.",
+          "answer": true,
+          "explanation": "Samuel prit la corne d'huile et oignit David au milieu de ses frères.",
+          "reference": "1 Samuel 16:13"
+        },
+        {
+          "id": "dv_o_5",
+          "prompt": "Après l'onction de David, Saül cessa aussitôt d'être roi.",
+          "answer": false,
+          "explanation": "Saül resta sur le trône plusieurs années avant que David ne devienne roi.",
+          "reference": "1 Samuel 16:13-14"
+        }
+      ]
+    },
+    {
+      "id": "david_fuite",
+      "title": "La fuite devant Saül",
+      "maxMistakes": 3,
+      "finale": "goliath",
+      "questions": [
+        {
+          "id": "dv_f_1",
+          "prompt": "En fuyant Saül, David reçut à Nob l'épée prise à Goliath.",
+          "answer": true,
+          "explanation": "Le sacrificateur Achimélec remit à David l'épée de Goliath conservée à Nob.",
+          "reference": "1 Samuel 21:9"
+        },
+        {
+          "id": "dv_f_2",
+          "prompt": "David trouva refuge avec ses compagnons dans la caverne d'Adullam.",
+          "answer": true,
+          "explanation": "À Adullam, la famille de David et quatre cents hommes vinrent le rejoindre.",
+          "reference": "1 Samuel 22:1-2"
+        },
+        {
+          "id": "dv_f_3",
+          "prompt": "Dans la caverne d'En-Guédi, David tua Saül pendant son sommeil.",
+          "answer": false,
+          "explanation": "David coupa seulement le pan du manteau de Saül et lui épargna la vie.",
+          "reference": "1 Samuel 24:4-7"
+        },
+        {
+          "id": "dv_f_4",
+          "prompt": "David refusa de porter la main sur celui que Dieu avait oint.",
+          "answer": true,
+          "explanation": "David arrêta ses hommes pour respecter l'oint de l'Éternel.",
+          "reference": "1 Samuel 24:6"
+        },
+        {
+          "id": "dv_f_5",
+          "prompt": "Pendant sa fuite, David devint roi d'Égypte pendant dix ans.",
+          "answer": false,
+          "explanation": "Durant son exil, David séjourna notamment à Tsiklag au pays des Philistins.",
+          "reference": "1 Samuel 27:5-7"
+        }
+      ]
+    },
+    {
+      "id": "david_amitie",
+      "title": "Fidèle à Jonathan",
+      "maxMistakes": 3,
+      "finale": "harpe",
+      "questions": [
+        {
+          "id": "dv_a_1",
+          "prompt": "Jonathan promit fidélité à David devant l'Éternel pour toujours.",
+          "answer": true,
+          "explanation": "Jonathan et David scellèrent un serment devant l'Éternel entre eux et leurs descendants.",
+          "reference": "1 Samuel 20:14-17"
+        },
+        {
+          "id": "dv_a_2",
+          "prompt": "Jonathan se réjouit que Dieu ait choisi David pour régner un jour.",
+          "answer": true,
+          "explanation": "À Horesh, Jonathan fortifia David en Dieu et accepta de n'être que le second.",
+          "reference": "1 Samuel 23:16-17"
+        },
+        {
+          "id": "dv_a_3",
+          "prompt": "Jonathan rejoignit David et s'enfuit définitivement avec lui.",
+          "answer": false,
+          "explanation": "Après leur entrevue à Horesh, David resta au désert et Jonathan retourna chez lui.",
+          "reference": "1 Samuel 23:18"
+        },
+        {
+          "id": "dv_a_4",
+          "prompt": "David composa une complainte émouvante sur Saül et Jonathan.",
+          "answer": true,
+          "explanation": "David pleura Saül et Jonathan dans le cantique de l'arc.",
+          "reference": "2 Samuel 1:17-27"
+        },
+        {
+          "id": "dv_a_5",
+          "prompt": "David oublia son serment envers la famille de Jonathan dès sa mort.",
+          "answer": false,
+          "explanation": "Devenu roi, David demanda s'il restait quelqu'un de la maison de Saül pour lui faire du bien.",
+          "reference": "2 Samuel 9:1"
+        }
+      ]
+    },
+    {
+      "id": "david_arche",
+      "title": "L'arche à Jérusalem",
+      "maxMistakes": 3,
+      "finale": "harpe",
+      "questions": [
+        {
+          "id": "dv_ar_1",
+          "prompt": "L'arche séjourna trois mois dans la maison d'Obed-Édom.",
+          "answer": true,
+          "explanation": "L'Éternel bénit Obed-Édom et toute sa maison tant que l'arche y demeura.",
+          "reference": "2 Samuel 6:11"
+        },
+        {
+          "id": "dv_ar_2",
+          "prompt": "David et Israël jouèrent des harpes et des luths devant l'arche.",
+          "answer": true,
+          "explanation": "Toute la maison d'Israël célébra l'Éternel au son des harpes, luths et tambourins.",
+          "reference": "2 Samuel 6:5"
+        },
+        {
+          "id": "dv_ar_3",
+          "prompt": "David dressa une tente à Jérusalem pour accueillir l'arche.",
+          "answer": true,
+          "explanation": "L'arche de l'Éternel fut placée à sa place au milieu de la tente tendue par David.",
+          "reference": "2 Samuel 6:17"
+        },
+        {
+          "id": "dv_ar_4",
+          "prompt": "L'arche de l'alliance fut jetée dans le Jourdain après la victoire.",
+          "answer": false,
+          "explanation": "L'arche fut installée avec respect et sacrifices au cœur de Jérusalem.",
+          "reference": "2 Samuel 6:17"
+        },
+        {
+          "id": "dv_ar_5",
+          "prompt": "David apporta l'arche seul, en secret, au milieu de la nuit.",
+          "answer": false,
+          "explanation": "David et tout Israël firent monter l'arche avec des cris de joie et des trompettes.",
+          "reference": "2 Samuel 6:15"
+        }
+      ]
+    },
+    {
+      "id": "david_mephibosheth",
+      "title": "Mephibosheth",
+      "maxMistakes": 3,
+      "finale": "couronne",
+      "questions": [
+        {
+          "id": "dv_m_1",
+          "prompt": "Mephibosheth était le fils de Jonathan et petit-fils de Saül.",
+          "answer": true,
+          "explanation": "Mephibosheth, perclus des deux pieds depuis l'enfance, était le fils de Jonathan.",
+          "reference": "2 Samuel 4:4"
+        },
+        {
+          "id": "dv_m_2",
+          "prompt": "Le roi David chercha un survivant de Saül par bonté pour Jonathan.",
+          "answer": true,
+          "explanation": "David voulait user de bonté envers lui pour l'amour de son ami Jonathan.",
+          "reference": "2 Samuel 9:1-7"
+        },
+        {
+          "id": "dv_m_3",
+          "prompt": "David rendit à Mephibosheth toutes les terres de son grand-père.",
+          "answer": true,
+          "explanation": "David restitua toutes les terres de Saül à Mephibosheth et l'invita à sa table.",
+          "reference": "2 Samuel 9:7"
+        },
+        {
+          "id": "dv_m_4",
+          "prompt": "David chassa Mephibosheth du royaume et confisqua ses biens.",
+          "answer": false,
+          "explanation": "Au contraire, Mephibosheth mangea toujours à la table du roi comme un de ses fils.",
+          "reference": "2 Samuel 9:11"
+        },
+        {
+          "id": "dv_m_5",
+          "prompt": "Tsiba fut chargé de cultiver les terres de Mephibosheth.",
+          "answer": true,
+          "explanation": "Le roi confia à Tsiba, ses fils et ses serviteurs le soin de cultiver ces terres.",
+          "reference": "2 Samuel 9:9-10"
+        }
+      ]
+    }
+  ],
+  "en": [
+    {
+      "id": "david_berger",
+      "title": "The Shepherd",
+      "maxMistakes": 3,
+      "finale": "lion",
+      "questions": [
+        {
+          "id": "dv_b_1",
+          "prompt": "David tended his father Jesse's sheep in Bethlehem.",
+          "answer": true,
+          "explanation": "1 Samuel 17:15 records that David fed his father's sheep at Bethlehem.",
+          "reference": "1 Samuel 17:15"
+        },
+        {
+          "id": "dv_b_2",
+          "prompt": "David was Jesse's oldest son before Samuel anointed him.",
+          "answer": false,
+          "explanation": "David was the youngest of Jesse's eight sons when Samuel anointed him.",
+          "reference": "1 Samuel 16:11-13"
+        },
+        {
+          "id": "dv_b_3",
+          "prompt": "To protect his flock, David struck down a lion and a bear.",
+          "answer": true,
+          "explanation": "David told Saul that he slew both the lion and the bear to rescue his sheep.",
+          "reference": "1 Samuel 17:34-36"
+        },
+        {
+          "id": "dv_b_4",
+          "prompt": "Elijah, rather than Samuel, anointed young David as king.",
+          "answer": false,
+          "explanation": "The prophet Samuel came to Bethlehem and anointed David among his brothers.",
+          "reference": "1 Samuel 16:13"
+        },
+        {
+          "id": "dv_b_5",
+          "prompt": "The LORD looks at the heart rather than outward appearance.",
+          "answer": true,
+          "explanation": "The LORD told Samuel: Man looketh on the outward appearance, but the LORD looketh on the heart.",
+          "reference": "1 Samuel 16:7"
+        }
+      ]
+    },
+    {
+      "id": "david_geant",
+      "title": "The Giant",
+      "maxMistakes": 3,
+      "finale": "goliath",
+      "questions": [
+        {
+          "id": "dv_g_1",
+          "prompt": "David and Goliath faced each other in the Valley of Elah.",
+          "answer": true,
+          "explanation": "Israel and the Philistines pitched camp opposite each other by the valley of Elah.",
+          "reference": "1 Samuel 17:2"
+        },
+        {
+          "id": "dv_g_2",
+          "prompt": "David chose five smooth stones from a stream bed.",
+          "answer": true,
+          "explanation": "David took his staff in his hand and chose five smooth stones out of the brook.",
+          "reference": "1 Samuel 17:40"
+        },
+        {
+          "id": "dv_g_3",
+          "prompt": "David fought Goliath wearing King Saul's heavy armor.",
+          "answer": false,
+          "explanation": "David tried Saul's armor but put it off because he had not proved it.",
+          "reference": "1 Samuel 17:38-39"
+        },
+        {
+          "id": "dv_g_4",
+          "prompt": "David went against Goliath in the name of the LORD of hosts.",
+          "answer": true,
+          "explanation": "David answered Goliath: I come to thee in the name of the LORD of hosts.",
+          "reference": "1 Samuel 17:45"
+        },
+        {
+          "id": "dv_g_5",
+          "prompt": "Goliath came from the camp of Israel in the plains of Egypt.",
+          "answer": false,
+          "explanation": "Goliath was a Philistine champion out of Gath.",
+          "reference": "1 Samuel 17:4"
+        }
+      ]
+    },
+    {
+      "id": "david_jonathan",
+      "title": "Jonathan's Friend",
+      "maxMistakes": 3,
+      "finale": "harpe",
+      "questions": [
+        {
+          "id": "dv_j_1",
+          "prompt": "Jonathan, Saul's son, made a covenant of friendship with David.",
+          "answer": true,
+          "explanation": "Jonathan made a covenant with David because he loved him as his own soul.",
+          "reference": "1 Samuel 18:1-3"
+        },
+        {
+          "id": "dv_j_2",
+          "prompt": "Jonathan gave David his robe, his sword, and his bow.",
+          "answer": true,
+          "explanation": "Jonathan stripped himself of the robe upon him and gave it to David, with his sword and bow.",
+          "reference": "1 Samuel 18:4"
+        },
+        {
+          "id": "dv_j_3",
+          "prompt": "Jonathan betrayed David by handing him over to King Saul.",
+          "answer": false,
+          "explanation": "Jonathan shielded David and spoke well of him before his father Saul.",
+          "reference": "1 Samuel 20:1-42"
+        },
+        {
+          "id": "dv_j_4",
+          "prompt": "Three arrows shot in a field served as a secret warning sign.",
+          "answer": true,
+          "explanation": "Jonathan warned David of Saul's plan by shooting three arrows beside the stone Ezel.",
+          "reference": "1 Samuel 20:19-22"
+        },
+        {
+          "id": "dv_j_5",
+          "prompt": "Jonathan later ruled in Jerusalem after David's reign ended.",
+          "answer": false,
+          "explanation": "Jonathan fell in battle on Mount Gilboa before David became king over all Israel.",
+          "reference": "1 Samuel 31:2"
+        }
+      ]
+    },
+    {
+      "id": "david_roi",
+      "title": "The King",
+      "maxMistakes": 3,
+      "finale": "couronne",
+      "questions": [
+        {
+          "id": "dv_r_1",
+          "prompt": "David was first crowned king over Judah at Hebron.",
+          "answer": true,
+          "explanation": "At Hebron, David reigned seven years and six months over the house of Judah.",
+          "reference": "2 Samuel 2:1-11"
+        },
+        {
+          "id": "dv_r_2",
+          "prompt": "David made Jerusalem his capital city, the City of David.",
+          "answer": true,
+          "explanation": "David dwelt in the stronghold of Zion and called it the city of David.",
+          "reference": "2 Samuel 5:7-9"
+        },
+        {
+          "id": "dv_r_3",
+          "prompt": "David brought the ark of God into Jerusalem with great joy.",
+          "answer": true,
+          "explanation": "David and all the house of Israel brought up the ark with shouting and the sound of trumpets.",
+          "reference": "2 Samuel 6:12-15"
+        },
+        {
+          "id": "dv_r_4",
+          "prompt": "David reigned over all Israel for only five total years.",
+          "answer": false,
+          "explanation": "David reigned forty years in all: seven and a half in Hebron and thirty-three in Jerusalem.",
+          "reference": "2 Samuel 5:4-5"
+        },
+        {
+          "id": "dv_r_5",
+          "prompt": "David personally built the first stone Temple in Jerusalem.",
+          "answer": false,
+          "explanation": "Through the prophet Nathan, God promised that David's son would build the house.",
+          "reference": "2 Samuel 7:12-13"
+        }
+      ]
+    },
+    {
+      "id": "david_psalmiste",
+      "title": "The Psalmist",
+      "maxMistakes": 3,
+      "finale": "harpe",
+      "questions": [
+        {
+          "id": "dv_p_1",
+          "prompt": "As a youth, David played the harp to soothe King Saul.",
+          "answer": true,
+          "explanation": "David took an harp and played with his hand, so Saul was refreshed and well.",
+          "reference": "1 Samuel 16:23"
+        },
+        {
+          "id": "dv_p_2",
+          "prompt": "Psalm 23 opens with the words: The LORD is my shepherd.",
+          "answer": true,
+          "explanation": "This psalm of David confesses trust in God as a faithful shepherd.",
+          "reference": "Psalm 23:1"
+        },
+        {
+          "id": "dv_p_3",
+          "prompt": "In Psalm 27, David writes that the LORD is his light.",
+          "answer": true,
+          "explanation": "The LORD is my light and my salvation; whom shall I fear?",
+          "reference": "Psalm 27:1"
+        },
+        {
+          "id": "dv_p_4",
+          "prompt": "David wrote no psalms at all once he took the royal throne.",
+          "answer": false,
+          "explanation": "Several psalms of David, such as Psalms 18 and 51, come from his years as king.",
+          "reference": "Psalm 51:1-2"
+        },
+        {
+          "id": "dv_p_5",
+          "prompt": "Psalm 51 was written simply as a joyful harvest thanksgiving.",
+          "answer": false,
+          "explanation": "Psalm 51 is a prayer of repentance asking God to create a clean heart.",
+          "reference": "Psalm 51:10"
+        }
+      ]
+    },
+    {
+      "id": "david_onction",
+      "title": "Anointed by Samuel",
+      "maxMistakes": 3,
+      "finale": "lion",
+      "questions": [
+        {
+          "id": "dv_o_1",
+          "prompt": "The LORD sent Samuel to Jesse's house in Bethlehem.",
+          "answer": true,
+          "explanation": "God sent Samuel to Jesse of Bethlehem to anoint the chosen king.",
+          "reference": "1 Samuel 16:1"
+        },
+        {
+          "id": "dv_o_2",
+          "prompt": "God chose Eliab immediately when Samuel looked at him.",
+          "answer": false,
+          "explanation": "The LORD warned Samuel not to look on Eliab's height or appearance.",
+          "reference": "1 Samuel 16:6-7"
+        },
+        {
+          "id": "dv_o_3",
+          "prompt": "Seven of Jesse's sons passed before Samuel called for David.",
+          "answer": true,
+          "explanation": "None of the first seven sons was chosen, so they sent for the youngest from the flock.",
+          "reference": "1 Samuel 16:10-11"
+        },
+        {
+          "id": "dv_o_4",
+          "prompt": "Samuel poured oil on David's head in the midst of his brothers.",
+          "answer": true,
+          "explanation": "Samuel took the horn of oil and anointed David among his brothers.",
+          "reference": "1 Samuel 16:13"
+        },
+        {
+          "id": "dv_o_5",
+          "prompt": "Right after David's anointing, Saul immediately stopped reigning.",
+          "answer": false,
+          "explanation": "Saul continued to reign over Israel for years before David became king.",
+          "reference": "1 Samuel 16:13-14"
+        }
+      ]
+    },
+    {
+      "id": "david_fuite",
+      "title": "Fleeing from Saul",
+      "maxMistakes": 3,
+      "finale": "goliath",
+      "questions": [
+        {
+          "id": "dv_f_1",
+          "prompt": "Fleeing Saul, David received Goliath's sword at Nob.",
+          "answer": true,
+          "explanation": "Ahimelech the priest gave David the sword of Goliath kept at Nob.",
+          "reference": "1 Samuel 21:9"
+        },
+        {
+          "id": "dv_f_2",
+          "prompt": "David took shelter with his men in the cave of Adullam.",
+          "answer": true,
+          "explanation": "At the cave of Adullam, David's family and four hundred men gathered to him.",
+          "reference": "1 Samuel 22:1-2"
+        },
+        {
+          "id": "dv_f_3",
+          "prompt": "In the cave at En Gedi, David struck Saul down while he slept.",
+          "answer": false,
+          "explanation": "David only cut the corner of Saul's robe and spared his life.",
+          "reference": "1 Samuel 24:4-7"
+        },
+        {
+          "id": "dv_f_4",
+          "prompt": "David refused to harm the one whom the LORD had anointed.",
+          "answer": true,
+          "explanation": "David restrained his men so they would not strike the LORD's anointed.",
+          "reference": "1 Samuel 24:6"
+        },
+        {
+          "id": "dv_f_5",
+          "prompt": "While fleeing Saul, David ruled over Egypt for ten years.",
+          "answer": false,
+          "explanation": "During his exile, David lived for a time at Ziklag in Philistine territory.",
+          "reference": "1 Samuel 27:5-7"
+        }
+      ]
+    },
+    {
+      "id": "david_amitie",
+      "title": "Faithful to Jonathan",
+      "maxMistakes": 3,
+      "finale": "harpe",
+      "questions": [
+        {
+          "id": "dv_a_1",
+          "prompt": "Jonathan swore lasting loyalty to David before the LORD.",
+          "answer": true,
+          "explanation": "Jonathan and David made a solemn oath before the LORD for their families.",
+          "reference": "1 Samuel 20:14-17"
+        },
+        {
+          "id": "dv_a_2",
+          "prompt": "Jonathan encouraged David knowing God chose him as future king.",
+          "answer": true,
+          "explanation": "At Horesh, Jonathan strengthened David's hand in God.",
+          "reference": "1 Samuel 23:16-17"
+        },
+        {
+          "id": "dv_a_3",
+          "prompt": "Jonathan fled Israel permanently to live in exile with David.",
+          "answer": false,
+          "explanation": "After meeting in Horesh, David stayed in the wilderness and Jonathan went home.",
+          "reference": "1 Samuel 23:18"
+        },
+        {
+          "id": "dv_a_4",
+          "prompt": "David sang a heartfelt lament mourning Saul and Jonathan.",
+          "answer": true,
+          "explanation": "David wept over Saul and Jonathan in the Song of the Bow.",
+          "reference": "2 Samuel 1:17-27"
+        },
+        {
+          "id": "dv_a_5",
+          "prompt": "David forgot his oath toward Jonathan's family after his death.",
+          "answer": false,
+          "explanation": "As king, David asked if anyone remained of Saul's house to whom he could show kindness.",
+          "reference": "2 Samuel 9:1"
+        }
+      ]
+    },
+    {
+      "id": "david_arche",
+      "title": "The Ark in Jerusalem",
+      "maxMistakes": 3,
+      "finale": "harpe",
+      "questions": [
+        {
+          "id": "dv_ar_1",
+          "prompt": "The ark stayed three months in the house of Obed-Edom.",
+          "answer": true,
+          "explanation": "The LORD blessed Obed-Edom and all his household while the ark rested there.",
+          "reference": "2 Samuel 6:11"
+        },
+        {
+          "id": "dv_ar_2",
+          "prompt": "David and Israel played harps and lyres before the ark.",
+          "answer": true,
+          "explanation": "All the house of Israel rejoiced before the LORD with harps, psalteries, and timbrels.",
+          "reference": "2 Samuel 6:5"
+        },
+        {
+          "id": "dv_ar_3",
+          "prompt": "David pitched a tent in Jerusalem to house the ark of God.",
+          "answer": true,
+          "explanation": "They brought in the ark of the LORD and set it inside the tent David pitched.",
+          "reference": "2 Samuel 6:17"
+        },
+        {
+          "id": "dv_ar_4",
+          "prompt": "The ark of the covenant was cast into the Jordan River.",
+          "answer": false,
+          "explanation": "The ark was carefully set in Jerusalem with burnt offerings and peace offerings.",
+          "reference": "2 Samuel 6:17"
+        },
+        {
+          "id": "dv_ar_5",
+          "prompt": "David carried the ark alone in secret at midnight.",
+          "answer": false,
+          "explanation": "David and all Israel brought up the ark with shouting and the sound of trumpets.",
+          "reference": "2 Samuel 6:15"
+        }
+      ]
+    },
+    {
+      "id": "david_mephibosheth",
+      "title": "Mephibosheth",
+      "maxMistakes": 3,
+      "finale": "couronne",
+      "questions": [
+        {
+          "id": "dv_m_1",
+          "prompt": "Mephibosheth was Jonathan's son and King Saul's grandson.",
+          "answer": true,
+          "explanation": "Mephibosheth, lame in both feet since childhood, was Jonathan's son.",
+          "reference": "2 Samuel 4:4"
+        },
+        {
+          "id": "dv_m_2",
+          "prompt": "King David sought a survivor of Saul for Jonathan's sake.",
+          "answer": true,
+          "explanation": "David desired to show God's kindness for the sake of his friend Jonathan.",
+          "reference": "2 Samuel 9:1-7"
+        },
+        {
+          "id": "dv_m_3",
+          "prompt": "David restored to Mephibosheth all the land of his grandfather.",
+          "answer": true,
+          "explanation": "David gave back all the land of Saul to Mephibosheth and welcomed him.",
+          "reference": "2 Samuel 9:7"
+        },
+        {
+          "id": "dv_m_4",
+          "prompt": "David banished Mephibosheth from the land and kept his fields.",
+          "answer": false,
+          "explanation": "Instead, Mephibosheth ate continually at the king's table as one of his sons.",
+          "reference": "2 Samuel 9:11"
+        },
+        {
+          "id": "dv_m_5",
+          "prompt": "Ziba was appointed to farm the land for Mephibosheth.",
+          "answer": true,
+          "explanation": "The king commanded Ziba, his sons, and his servants to till the land.",
+          "reference": "2 Samuel 9:9-10"
+        }
+      ]
+    }
+  ]
+}

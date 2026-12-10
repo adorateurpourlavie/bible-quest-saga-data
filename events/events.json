@@ -1,0 +1,38 @@
+[
+  {
+    "id": "noel-2026",
+    "theme": "noel",
+    "start": "2026-12-20",
+    "end": "2027-01-06",
+    "title": {
+      "fr": "La Lumière de Noël",
+      "en": "The Light of Christmas"
+    },
+    "subtitle": {
+      "fr": "Revivez le récit de la Nativité et gagnez l'écharpe d'hiver.",
+      "en": "Relive the Nativity story and earn the winter scarf."
+    },
+    "questionsFile": "events/noel_2026.json",
+    "verses": ["Ésaïe 9:6", "Luc 2:11", "Matthieu 1:23"],
+    "rewardItem": "scarf_noel",
+    "review": true
+  },
+  {
+    "id": "paques-2027",
+    "theme": "paques",
+    "start": "2027-03-21",
+    "end": "2027-04-04",
+    "title": {
+      "fr": "Le Matin de Pâques",
+      "en": "Easter Morning"
+    },
+    "subtitle": {
+      "fr": "Célébrez la résurrection et gagnez la couronne de fleurs.",
+      "en": "Celebrate the resurrection and earn the Easter flower crown."
+    },
+    "questionsFile": "events/paques_2027.json",
+    "verses": ["Matthieu 28:6", "Jean 11:25", "1 Corinthiens 15:20"],
+    "rewardItem": "flowers_paques",
+    "review": true
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Bible Quest Saga Events Feed",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["id", "theme", "start", "end", "title", "subtitle"],
+    "properties": {
+      "id": { "type": "string", "minLength": 1 },
+      "theme": { "type": "string", "minLength": 1 },
+      "start": { "type": "string", "format": "date" },
+      "end": { "type": "string", "format": "date" },
+      "title": {
+        "type": "object",
+        "required": ["fr", "en"],
+        "properties": {
+          "fr": { "type": "string", "minLength": 1 },
+          "en": { "type": "string", "minLength": 1 }
+        }
+      },
+      "subtitle": {
+        "type": "object",
+        "required": ["fr", "en"],
+        "properties": {
+          "fr": { "type": "string", "minLength": 1 },
+          "en": { "type": "string", "minLength": 1 }
+        }
+      },
+      "questionsFile": { "type": ["string", "null"] },
+      "verses": {
+        "type": "array",
+        "items": { "type": "string" }
+      },
+      "rewardItem": { "type": ["string", "null"] },
+      "review": { "type": "boolean" }
+    }
+  }
+}

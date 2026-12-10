@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Bible Quest Saga Progression Config",
+  "type": "object",
+  "required": [
+    "grades",
+    "prestigeStepXp",
+    "difficultyMultipliers",
+    "maxLamps",
+    "lampRechargeMinutes",
+    "shalomLampRechargeMinutes",
+    "articleReadXp",
+    "adorinoXpBonusRate"
+  ],
+  "properties": {
+    "grades": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "minXp"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "minXp": { "type": "integer", "minimum": 0 }
+        }
+      }
+    },
+    "prestigeStepXp": { "type": "integer", "minimum": 1 },
+    "difficultyMultipliers": {
+      "type": "object",
+      "required": ["debutant", "confirme", "apotre"],
+      "properties": {
+        "debutant": { "type": "number", "exclusiveMinimum": 0 },
+        "confirme": { "type": "number", "exclusiveMinimum": 0 },
+        "apotre": { "type": "number", "exclusiveMinimum": 0 }
+      }
+    },
+    "maxLamps": { "type": "integer", "minimum": 1 },
+    "lampRechargeMinutes": { "type": "integer", "minimum": 1 },
+    "shalomLampRechargeMinutes": { "type": "integer", "minimum": 1 },
+    "articleReadXp": { "type": "integer", "minimum": 0 },
+    "adorinoXpBonusRate": { "type": "number", "minimum": 0 },
+    "siteLinks": {
+      "type": "object",
+      "required": ["home", "proposeQuestion", "support"],
+      "properties": {
+        "home": { "type": "string", "pattern": "^https://adorateurpourlavie\\.com/" },
+        "proposeQuestion": { "type": "string", "pattern": "^https://adorateurpourlavie\\.com/" },
+        "support": { "type": "string", "pattern": "^https://adorateurpourlavie\\.com/" }
+      }
+    },
+    "gameServices": {
+      "type": "object",
+      "properties": {
+        "leaderboards": { "type": "object" },
+        "achievements": { "type": "object" }
+      }
+    }
+  }
+}

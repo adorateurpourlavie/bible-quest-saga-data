@@ -1,0 +1,32 @@
+[
+  {
+    "id": "exemple-a-remplacer",
+    "lang": "en",
+    "title": "Sample Article: Walking in Faith Each Day",
+    "excerpt": "This is a placeholder offline article meant to be replaced by the Adorateur pour la vie editorial team.",
+    "url": "https://adorateurpourlavie.com/",
+    "image": null,
+    "readingMinutes": 2,
+    "publishedAt": "2026-01-01T08:00:00Z",
+    "review": true,
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Sample placeholder text: reading a short passage of Scripture each day helps strengthen faith, patience, and hope."
+      },
+      {
+        "type": "h2",
+        "text": "A Lamp Unto Our Path"
+      },
+      {
+        "type": "quote",
+        "text": "Thy word is a lamp unto my feet, and a light unto my path.",
+        "reference": "Psalm 119:105"
+      },
+      {
+        "type": "p",
+        "text": "Take a quiet moment today to reflect on this verse and encourage someone around you."
+      }
+    ]
+  }
+]

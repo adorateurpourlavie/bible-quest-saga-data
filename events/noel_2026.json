@@ -1,0 +1,388 @@
+{
+  "fr": [
+    {
+      "id": "ev_noel2026_q01",
+      "lang": "fr",
+      "chapter": 901,
+      "level": 1,
+      "type": "qcm",
+      "prompt": "Dans quelle ville de Judée Jésus est-il né ?",
+      "explanation": "Jésus est né à Bethléhem en Judée, la cité de David.",
+      "reference": "Luc 2:4-7",
+      "difficulty": 1,
+      "timeLimit": 25,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "options": ["Nazareth", "Bethléhem", "Jérusalem", "Capernaüm"],
+        "answer": 1
+      }
+    },
+    {
+      "id": "ev_noel2026_q02",
+      "lang": "fr",
+      "chapter": 901,
+      "level": 1,
+      "type": "roue",
+      "prompt": "Quel ange fut envoyé par Dieu vers Marie à Nazareth ?",
+      "explanation": "L'ange Gabriel fut envoyé par Dieu dans une ville de Galilée, appelée Nazareth.",
+      "reference": "Luc 1:26-27",
+      "difficulty": 1,
+      "timeLimit": 25,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "options": [
+          { "id": "gabriel", "label": "Gabriel", "avatar": "angel_gabriel" },
+          { "id": "micael", "label": "Micaël", "avatar": "angel_michael" },
+          { "id": "cherubin", "label": "Chérubin", "avatar": "angel_cherub" },
+          { "id": "seraphin", "label": "Séraphin", "avatar": "angel_seraph" }
+        ],
+        "answer": "gabriel"
+      }
+    },
+    {
+      "id": "ev_noel2026_q03",
+      "lang": "fr",
+      "chapter": 901,
+      "level": 1,
+      "type": "vrai_faux",
+      "prompt": "Joseph était de la maison et de la famille de David.",
+      "explanation": "Vrai : Luc 2:4 précise que Joseph monta à Bethléhem parce qu'il était de la maison et de la famille de David.",
+      "reference": "Luc 2:4",
+      "difficulty": 1,
+      "timeLimit": 20,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "answer": true
+      }
+    },
+    {
+      "id": "ev_noel2026_q04",
+      "lang": "fr",
+      "chapter": 901,
+      "level": 1,
+      "type": "qcm",
+      "prompt": "Où Marie coucha-t-elle l'enfant Jésus après l'avoir emmailloté ?",
+      "explanation": "Elle le coucha dans une crèche (mangeoire), parce qu'il n'y avait pas de place pour eux dans l'hôtellerie.",
+      "reference": "Luc 2:7",
+      "difficulty": 1,
+      "timeLimit": 25,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "options": ["Dans un palais", "Dans une crèche", "Dans un temple", "Dans une barque"],
+        "answer": 1
+      }
+    },
+    {
+      "id": "ev_noel2026_q05",
+      "lang": "fr",
+      "chapter": 901,
+      "level": 1,
+      "type": "qcm",
+      "prompt": "Qui reçut en premier l'annonce de la naissance du Sauveur dans les champs ?",
+      "explanation": "Un ange du Seigneur apparut aux bergers qui passaient les veilles de la nuit dans les champs.",
+      "reference": "Luc 2:8-11",
+      "difficulty": 1,
+      "timeLimit": 25,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "options": ["Les scribes", "Les bergers", "Les pharisiens", "Les centeniers"],
+        "answer": 1
+      }
+    },
+    {
+      "id": "ev_noel2026_q06",
+      "lang": "fr",
+      "chapter": 901,
+      "level": 2,
+      "type": "vrai_faux",
+      "prompt": "Le nom « Emmanuel » signifie « Dieu avec nous ».",
+      "explanation": "Vrai : Matthieu 1:23 traduit Emmanuel par « Dieu avec nous ».",
+      "reference": "Matthieu 1:23",
+      "difficulty": 1,
+      "timeLimit": 20,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "answer": true
+      }
+    },
+    {
+      "id": "ev_noel2026_q07",
+      "lang": "fr",
+      "chapter": 901,
+      "level": 2,
+      "type": "qcm",
+      "prompt": "Qu'est-ce qui guida les mages d'Orient jusqu'au lieu où était l'enfant ?",
+      "explanation": "L'étoile qu'ils avaient vue en Orient marchait devant eux jusqu'au-dessus du lieu où était le petit enfant.",
+      "reference": "Matthieu 2:9",
+      "difficulty": 1,
+      "timeLimit": 25,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "options": ["Une colombe", "Une étoile", "Une nuée", "Un vent d'Orient"],
+        "answer": 1
+      }
+    },
+    {
+      "id": "ev_noel2026_q08",
+      "lang": "fr",
+      "chapter": 901,
+      "level": 2,
+      "type": "curseur",
+      "prompt": "Combien de présents différents les mages offrirent-ils à Jésus (or, encens, myrrhe) ?",
+      "explanation": "Les mages ouvrirent leurs trésors et lui offrirent en présent de l'or, de l'encens et de la myrrhe.",
+      "reference": "Matthieu 2:11",
+      "difficulty": 1,
+      "timeLimit": 20,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "min": 1,
+        "max": 7,
+        "step": 1,
+        "answer": 3,
+        "tolerance": 0,
+        "unit": "présents"
+      }
+    },
+    {
+      "id": "ev_noel2026_q09",
+      "lang": "fr",
+      "chapter": 901,
+      "level": 2,
+      "type": "qcm",
+      "prompt": "Dans quel pays Joseph conduisit-il Marie et l'enfant pour fuir le roi Hérode ?",
+      "explanation": "Un ange du Seigneur apparut en songe à Joseph et lui dit de fuir en Égypte.",
+      "reference": "Matthieu 2:13-14",
+      "difficulty": 2,
+      "timeLimit": 25,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "options": ["En Syrie", "En Égypte", "À Babylone", "En Samarie"],
+        "answer": 1
+      }
+    },
+    {
+      "id": "ev_noel2026_q10",
+      "lang": "fr",
+      "chapter": 901,
+      "level": 2,
+      "type": "ordre",
+      "prompt": "Remets ces moments de la Nativité dans l'ordre du récit évangélique.",
+      "explanation": "Gabriel visite Marie, Joseph et Marie vont à Bethléhem, les bergers reçoivent l'annonce puis les mages viennent d'Orient.",
+      "reference": "Luc 1-2; Matthieu 2",
+      "difficulty": 2,
+      "timeLimit": 35,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "items": [
+          "Annonce de l'ange Gabriel à Marie",
+          "Voyage de Nazareth à Bethléhem",
+          "Annonce aux bergers dans les champs",
+          "Visite des mages d'Orient"
+        ]
+      }
+    }
+  ],
+  "en": [
+    {
+      "id": "ev_noel2026_q01",
+      "lang": "en",
+      "chapter": 901,
+      "level": 1,
+      "type": "qcm",
+      "prompt": "In which city of Judaea was Jesus born?",
+      "explanation": "Jesus was born in Bethlehem of Judaea, the city of David.",
+      "reference": "Luke 2:4-7",
+      "difficulty": 1,
+      "timeLimit": 25,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "options": ["Nazareth", "Bethlehem", "Jerusalem", "Capernaum"],
+        "answer": 1
+      }
+    },
+    {
+      "id": "ev_noel2026_q02",
+      "lang": "en",
+      "chapter": 901,
+      "level": 1,
+      "type": "roue",
+      "prompt": "Which angel was sent from God to Mary in Nazareth?",
+      "explanation": "The angel Gabriel was sent from God unto a city of Galilee, named Nazareth.",
+      "reference": "Luke 1:26-27",
+      "difficulty": 1,
+      "timeLimit": 25,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "options": [
+          { "id": "gabriel", "label": "Gabriel", "avatar": "angel_gabriel" },
+          { "id": "micael", "label": "Michael", "avatar": "angel_michael" },
+          { "id": "cherubin", "label": "Cherub", "avatar": "angel_cherub" },
+          { "id": "seraphin", "label": "Seraph", "avatar": "angel_seraph" }
+        ],
+        "answer": "gabriel"
+      }
+    },
+    {
+      "id": "ev_noel2026_q03",
+      "lang": "en",
+      "chapter": 901,
+      "level": 1,
+      "type": "vrai_faux",
+      "prompt": "Joseph was of the house and lineage of David.",
+      "explanation": "True: Luke 2:4 states Joseph went up to Bethlehem because he was of the house and lineage of David.",
+      "reference": "Luke 2:4",
+      "difficulty": 1,
+      "timeLimit": 20,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "answer": true
+      }
+    },
+    {
+      "id": "ev_noel2026_q04",
+      "lang": "en",
+      "chapter": 901,
+      "level": 1,
+      "type": "qcm",
+      "prompt": "Where did Mary lay baby Jesus after wrapping him in swaddling clothes?",
+      "explanation": "She laid him in a manger, because there was no room for them in the inn.",
+      "reference": "Luke 2:7",
+      "difficulty": 1,
+      "timeLimit": 25,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "options": ["In a palace", "In a manger", "In a temple", "In a boat"],
+        "answer": 1
+      }
+    },
+    {
+      "id": "ev_noel2026_q05",
+      "lang": "en",
+      "chapter": 901,
+      "level": 1,
+      "type": "qcm",
+      "prompt": "Who first received the announcement of the Saviour's birth in the fields?",
+      "explanation": "An angel of the Lord came upon shepherds keeping watch over their flock by night.",
+      "reference": "Luke 2:8-11",
+      "difficulty": 1,
+      "timeLimit": 25,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "options": ["Scribes", "Shepherds", "Pharisees", "Centurions"],
+        "answer": 1
+      }
+    },
+    {
+      "id": "ev_noel2026_q06",
+      "lang": "en",
+      "chapter": 901,
+      "level": 2,
+      "type": "vrai_faux",
+      "prompt": "The name 'Emmanuel' means 'God with us'.",
+      "explanation": "True: Matthew 1:23 translates Emmanuel as 'God with us'.",
+      "reference": "Matthew 1:23",
+      "difficulty": 1,
+      "timeLimit": 20,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "answer": true
+      }
+    },
+    {
+      "id": "ev_noel2026_q07",
+      "lang": "en",
+      "chapter": 901,
+      "level": 2,
+      "type": "qcm",
+      "prompt": "What guided the wise men from the east to where the young child was?",
+      "explanation": "The star, which they saw in the east, went before them till it came and stood over where the young child was.",
+      "reference": "Matthew 2:9",
+      "difficulty": 1,
+      "timeLimit": 25,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "options": ["A dove", "A star", "A cloud", "An east wind"],
+        "answer": 1
+      }
+    },
+    {
+      "id": "ev_noel2026_q08",
+      "lang": "en",
+      "chapter": 901,
+      "level": 2,
+      "type": "curseur",
+      "prompt": "How many distinct gifts did the wise men present to Jesus (gold, frankincense, myrrh)?",
+      "explanation": "When they had opened their treasures, they presented unto him gifts: gold, and frankincense, and myrrh.",
+      "reference": "Matthew 2:11",
+      "difficulty": 1,
+      "timeLimit": 20,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "min": 1,
+        "max": 7,
+        "step": 1,
+        "answer": 3,
+        "tolerance": 0,
+        "unit": "gifts"
+      }
+    },
+    {
+      "id": "ev_noel2026_q09",
+      "lang": "en",
+      "chapter": 901,
+      "level": 2,
+      "type": "qcm",
+      "prompt": "To which country did Joseph take Mary and the young child to flee King Herod?",
+      "explanation": "An angel of the Lord appeared to Joseph in a dream, telling him to flee into Egypt.",
+      "reference": "Matthew 2:13-14",
+      "difficulty": 2,
+      "timeLimit": 25,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "options": ["Syria", "Egypt", "Babylon", "Samaria"],
+        "answer": 1
+      }
+    },
+    {
+      "id": "ev_noel2026_q10",
+      "lang": "en",
+      "chapter": 901,
+      "level": 2,
+      "type": "ordre",
+      "prompt": "Place these Nativity events in biblical order.",
+      "explanation": "Gabriel visited Mary, Joseph and Mary travelled to Bethlehem, the shepherds heard the good news, and the wise men came from the east.",
+      "reference": "Luke 1-2; Matthew 2",
+      "difficulty": 2,
+      "timeLimit": 35,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "items": [
+          "Angel Gabriel's announcement to Mary",
+          "Journey from Nazareth to Bethlehem",
+          "Announcement to the shepherds in the fields",
+          "Visit of the wise men from the east"
+        ]
+      }
+    }
+  ]
+}

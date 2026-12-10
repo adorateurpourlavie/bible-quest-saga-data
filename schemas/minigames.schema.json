@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Bible Quest Saga Mini-Game Content Feed",
+  "type": "object",
+  "required": ["gameId", "fr", "en", "review"],
+  "properties": {
+    "gameId": {
+      "type": "string",
+      "enum": [
+        "tri_sacre",
+        "lien_de_foi",
+        "arche_animaux",
+        "verset_mele",
+        "memoire_lumiere",
+        "chemin_de_david"
+      ]
+    },
+    "fr": {
+      "type": "array",
+      "minItems": 10,
+      "items": { "type": "object" }
+    },
+    "en": {
+      "type": "array",
+      "minItems": 10,
+      "items": { "type": "object" }
+    },
+    "review": { "type": "boolean" }
+  }
+}

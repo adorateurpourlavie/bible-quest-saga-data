@@ -1,0 +1,32 @@
+[
+  {
+    "id": "exemple-a-remplacer",
+    "lang": "fr",
+    "title": "Article d'exemple : Marcher avec foi chaque jour",
+    "excerpt": "Ceci est un article d'exemple hors ligne destiné à être remplacé par l'équipe éditoriale d'Adorateur pour la vie.",
+    "url": "https://adorateurpourlavie.com/",
+    "image": null,
+    "readingMinutes": 2,
+    "publishedAt": "2026-01-01T08:00:00Z",
+    "review": true,
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Contenu d'exemple à remplacer : découvrez comment la lecture quotidienne d'un passage biblique nourrit la confiance et l'espérance."
+      },
+      {
+        "type": "h2",
+        "text": "Une lampe sur le sentier"
+      },
+      {
+        "type": "quote",
+        "text": "Ta parole est une lampe à mes pieds, Et une lumière sur mon sentier.",
+        "reference": "Psaume 119:105"
+      },
+      {
+        "type": "p",
+        "text": "Prenez quelques minutes aujourd'hui pour méditer ce verset et partager ce que vous apprenez autour de vous."
+      }
+    ]
+  }
+]

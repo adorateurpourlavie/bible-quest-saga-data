@@ -1,0 +1,49 @@
+{
+  "grades": [
+    { "id": "disciple", "minXp": 0 },
+    { "id": "temoin", "minXp": 1000 },
+    { "id": "serviteur", "minXp": 2500 },
+    { "id": "messager", "minXp": 4500 },
+    { "id": "batisseur", "minXp": 7500 },
+    { "id": "evangeliste", "minXp": 11500 },
+    { "id": "berger", "minXp": 16500 },
+    { "id": "gardien", "minXp": 23000 },
+    { "id": "sage", "minXp": 31000 },
+    { "id": "ancien", "minXp": 41000 },
+    { "id": "pilier", "minXp": 53000 },
+    { "id": "lumiere", "minXp": 67000 }
+  ],
+  "prestigeStepXp": 15000,
+  "difficultyMultipliers": {
+    "debutant": 1.0,
+    "confirme": 1.5,
+    "apotre": 2.0
+  },
+  "maxLamps": 5,
+  "lampRechargeMinutes": 5,
+  "shalomLampRechargeMinutes": 4,
+  "articleReadXp": 20,
+  "adorinoXpBonusRate": 0.1,
+  "siteLinks": {
+    "home": "https://adorateurpourlavie.com/",
+    "proposeQuestion": "https://adorateurpourlavie.com/",
+    "support": "https://adorateurpourlavie.com/"
+  },
+  "gameServices": {
+    "leaderboards": {
+      "total_xp": { "android": "A_REMPLACER", "ios": "A_REMPLACER" },
+      "defender": { "android": "A_REMPLACER", "ios": "A_REMPLACER" },
+      "cocktails": { "android": "A_REMPLACER", "ios": "A_REMPLACER" },
+      "vol_libre": { "android": "A_REMPLACER", "ios": "A_REMPLACER" }
+    },
+    "achievements": {
+      "grade_temoin": { "android": "A_REMPLACER", "ios": "A_REMPLACER" },
+      "grade_serviteur": { "android": "A_REMPLACER", "ios": "A_REMPLACER" },
+      "grade_batisseur": { "android": "A_REMPLACER", "ios": "A_REMPLACER" },
+      "grade_evangeliste": { "android": "A_REMPLACER", "ios": "A_REMPLACER" },
+      "grade_pilier": { "android": "A_REMPLACER", "ios": "A_REMPLACER" },
+      "grade_lumiere": { "android": "A_REMPLACER", "ios": "A_REMPLACER" },
+      "armor_of_god": { "android": "A_REMPLACER", "ios": "A_REMPLACER" }
+    }
+  }
+}

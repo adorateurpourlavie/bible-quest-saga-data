@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "feeds": {
+    "questions": {
+      "version": 5,
+      "files": {
+        "fr": "questions/fr.json",
+        "en": "questions/en.json"
+      }
+    },
+    "verses": {
+      "version": 3,
+      "file": "verses/verses.json"
+    },
+    "events": {
+      "version": 1,
+      "file": "events/events.json"
+    },
+    "articles": {
+      "version": 1,
+      "files": {
+        "fr": "articles/fr.json",
+        "en": "articles/en.json"
+      }
+    },
+    "config": {
+      "version": 1,
+      "file": "config/config.json"
+    },
+    "chapters": {
+      "version": 5,
+      "file": "chapters.json"
+    },
+    "minigames": {
+      "version": 3,
+      "files": {
+        "tri_sacre": "minigames/tri_sacre.json",
+        "lien_de_foi": "minigames/lien_de_foi.json",
+        "arche_animaux": "minigames/arche_animaux.json",
+        "verset_mele": "minigames/verset_mele.json",
+        "memoire_lumiere": "minigames/memoire_lumiere.json",
+        "chemin_de_david": "minigames/chemin_de_david.json"
+      }
+    }
+  }
+}

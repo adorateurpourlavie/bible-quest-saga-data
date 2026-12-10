@@ -1,0 +1,788 @@
+{
+  "gameId": "lien_de_foi",
+  "review": true,
+  "fr": [
+    {
+      "id": "lien_promesses",
+      "title": "Les signes de la promesse",
+      "constellation": "etoile",
+      "pairs": [
+        {
+          "id": "p_abraham",
+          "left": "Abraham",
+          "leftPortrait": "abraham",
+          "right": "Les étoiles du ciel",
+          "rightMotif": "etoiles",
+          "explanation": "Dieu montra les étoiles à Abraham comme signe de sa descendance."
+        },
+        {
+          "id": "p_noe",
+          "left": "Noé",
+          "leftPortrait": "noe",
+          "right": "L'arc-en-ciel",
+          "rightMotif": "arc_en_ciel",
+          "explanation": "L'arc-en-ciel scelle l'alliance de Dieu avec la terre après le déluge."
+        },
+        {
+          "id": "p_moise",
+          "left": "Moïse",
+          "leftPortrait": "moise",
+          "right": "Le buisson en feu",
+          "rightMotif": "feu",
+          "explanation": "Dieu appela Moïse depuis un buisson qui brûlait sans se consumer."
+        },
+        {
+          "id": "p_jacob",
+          "left": "Jacob",
+          "leftPortrait": "jacob",
+          "right": "La tente de pèlerin",
+          "rightMotif": "tente",
+          "explanation": "Jacob vécut sous des tentes dans la terre promise aux patriarches."
+        }
+      ]
+    },
+    {
+      "id": "lien_eaux_salut",
+      "title": "Délivrances bibliques",
+      "constellation": "arche",
+      "pairs": [
+        {
+          "id": "p_noe_arche",
+          "left": "Noé",
+          "leftPortrait": "noe",
+          "right": "L'arche en bois",
+          "rightMotif": "arche",
+          "explanation": "L'arche sauva Noé, sa famille et les animaux durant le déluge."
+        },
+        {
+          "id": "p_myriam",
+          "left": "Myriam",
+          "leftPortrait": "myriam",
+          "right": "La mer traversée",
+          "rightMotif": "vagues",
+          "explanation": "Myriam célébra Dieu après le passage de la mer Rouge."
+        },
+        {
+          "id": "p_jonas",
+          "left": "Jonas",
+          "leftPortrait": "jonas",
+          "right": "La tempête en mer",
+          "rightMotif": "pluie",
+          "explanation": "Dieu secourut Jonas dans les profondeurs de la mer agitée."
+        },
+        {
+          "id": "p_elie",
+          "left": "Élie",
+          "leftPortrait": "elie",
+          "right": "Le mont Carmel",
+          "rightMotif": "montagne",
+          "explanation": "Sur le mont Carmel, Élie montra la puissance du vrai Dieu."
+        }
+      ]
+    },
+    {
+      "id": "lien_louange",
+      "title": "Service et louange",
+      "constellation": "harpe",
+      "pairs": [
+        {
+          "id": "p_david",
+          "left": "David",
+          "leftPortrait": "david",
+          "right": "Le cœur louant Dieu",
+          "rightMotif": "coeur",
+          "explanation": "Les psaumes de David chantent l'amour et la fidélité de l'Éternel."
+        },
+        {
+          "id": "p_salomon",
+          "left": "Salomon",
+          "leftPortrait": "salomon",
+          "right": "La couronne royale",
+          "rightMotif": "couronne",
+          "explanation": "Roi d'Israël, Salomon reçut de Dieu une grande sagesse."
+        },
+        {
+          "id": "p_samuel",
+          "left": "Samuel",
+          "leftPortrait": "samuel",
+          "right": "La lampe du temple",
+          "rightMotif": "lampe",
+          "explanation": "Enfant, Samuel dormait près du sanctuaire où brûlait la lampe de Dieu."
+        },
+        {
+          "id": "p_ruth",
+          "left": "Ruth",
+          "leftPortrait": "ruth",
+          "right": "La terre d'accueil",
+          "rightMotif": "olivier",
+          "explanation": "Ruth quitta son pays pour rester fidèle à Naomi en Juda."
+        }
+      ]
+    },
+    {
+      "id": "lien_courage",
+      "title": "Témoins courageux",
+      "constellation": "couronne",
+      "pairs": [
+        {
+          "id": "p_esther",
+          "left": "Esther",
+          "leftPortrait": "esther",
+          "right": "La couronne de reine",
+          "rightMotif": "couronne",
+          "explanation": "La reine Esther risqua sa vie pour plaider en faveur de son peuple."
+        },
+        {
+          "id": "p_daniel",
+          "left": "Daniel",
+          "leftPortrait": "daniel",
+          "right": "La fosse aux lions",
+          "rightMotif": "animaux",
+          "explanation": "Dieu ferma la gueule des lions devant la fidélité de Daniel."
+        },
+        {
+          "id": "p_josue",
+          "left": "Josué",
+          "leftPortrait": "josue",
+          "right": "La lumière du matin",
+          "rightMotif": "soleil",
+          "explanation": "À Gabaon, Josué pria et Dieu arrêta la course du soleil."
+        },
+        {
+          "id": "p_isaac",
+          "left": "Isaac",
+          "leftPortrait": "isaac",
+          "right": "Les puits creusés",
+          "rightMotif": "puits",
+          "explanation": "Isaac creusa des puits d'eau vive et choisit la paix."
+        }
+      ]
+    },
+    {
+      "id": "lien_evangile",
+      "title": "Premiers disciples",
+      "constellation": "barque",
+      "pairs": [
+        {
+          "id": "p_pierre",
+          "left": "Pierre",
+          "leftPortrait": "pierre",
+          "right": "La Parole annoncée",
+          "rightMotif": "livre",
+          "explanation": "Pierre annonça résolument la résurrection dès le jour de la Pentecôte."
+        },
+        {
+          "id": "p_marie",
+          "left": "Marie",
+          "leftPortrait": "marie",
+          "right": "La colombe de paix",
+          "rightMotif": "colombe",
+          "explanation": "Au temple, Joseph et Marie offrirent deux colombes selon la Loi."
+        },
+        {
+          "id": "p_paul",
+          "left": "Paul",
+          "leftPortrait": "paul",
+          "right": "La lampe de vérité",
+          "rightMotif": "lampe",
+          "explanation": "Paul porta la lumière de l'Évangile jusqu'aux nations lointaines."
+        },
+        {
+          "id": "p_zachee",
+          "left": "Zachée",
+          "leftPortrait": "zachee",
+          "right": "L'arbre du chemin",
+          "rightMotif": "foret",
+          "explanation": "À Jéricho, Zachée monta sur un sycomore pour voir passer Jésus."
+        }
+      ]
+    },
+    {
+      "id": "lien_buisson_manne",
+      "title": "Sur la route de l'Exode",
+      "constellation": "etoile",
+      "pairs": [
+        {
+          "id": "p_moise_buisson",
+          "left": "Moïse",
+          "leftPortrait": "moise",
+          "right": "Le buisson ardent",
+          "rightMotif": "buisson",
+          "explanation": "À l'Horeb, Dieu parla à Moïse depuis un buisson en flammes."
+        },
+        {
+          "id": "p_myriam_manne",
+          "left": "Myriam",
+          "leftPortrait": "myriam",
+          "right": "La manne au désert",
+          "rightMotif": "pain",
+          "explanation": "Durant l'Exode, l'Éternel envoya chaque matin le pain du ciel."
+        },
+        {
+          "id": "p_josue_jourdain",
+          "left": "Josué",
+          "leftPortrait": "josue",
+          "right": "Le Jourdain fendu",
+          "rightMotif": "vagues",
+          "explanation": "Devant l'arche, les eaux du Jourdain s'arrêtèrent devant Josué."
+        },
+        {
+          "id": "p_sara_tente",
+          "left": "Sara",
+          "leftPortrait": "sara",
+          "right": "La tente d'accueil",
+          "rightMotif": "tente",
+          "explanation": "Sous la tente à Mamré, Abraham et Sara accueillirent les envoyés."
+        }
+      ]
+    },
+    {
+      "id": "lien_eaux_peche",
+      "title": "Mers, lacs et poissons",
+      "constellation": "barque",
+      "pairs": [
+        {
+          "id": "p_jonas_poisson",
+          "left": "Jonas",
+          "leftPortrait": "jonas",
+          "right": "Le grand poisson",
+          "rightMotif": "poisson",
+          "explanation": "L'Éternel fit venir un grand poisson pour sauver Jonas."
+        },
+        {
+          "id": "p_pierre_filet",
+          "left": "Pierre",
+          "leftPortrait": "pierre",
+          "right": "Le filet de poissons",
+          "rightMotif": "poisson",
+          "explanation": "Sur la parole de Jésus, Pierre remonta un filet plein de poissons."
+        },
+        {
+          "id": "p_jean_vagues",
+          "left": "Jean",
+          "leftPortrait": "jean",
+          "right": "Les vagues du lac",
+          "rightMotif": "vagues",
+          "explanation": "Jean pêchait en Galilée quand Jésus l'appela à le suivre."
+        },
+        {
+          "id": "p_noe_colombe",
+          "left": "Noé",
+          "leftPortrait": "noe",
+          "right": "La colombe fidèle",
+          "rightMotif": "colombe",
+          "explanation": "La colombe apporta à Noé le signe que la terre séchait."
+        }
+      ]
+    },
+    {
+      "id": "lien_harpe_psaumes",
+      "title": "Cantiques et sagesse",
+      "constellation": "harpe",
+      "pairs": [
+        {
+          "id": "p_david_harpe",
+          "left": "David",
+          "leftPortrait": "david",
+          "right": "La harpe de louange",
+          "rightMotif": "harpe",
+          "explanation": "David louait l'Éternel avec la harpe et composa des psaumes."
+        },
+        {
+          "id": "p_timothee_livre",
+          "left": "Timothée",
+          "leftPortrait": "timothee",
+          "right": "Les Écritures saintes",
+          "rightMotif": "livre",
+          "explanation": "Dès son enfance, Timothée connaissait les saintes Lettres."
+        },
+        {
+          "id": "p_salomon_lampe",
+          "left": "Salomon",
+          "leftPortrait": "salomon",
+          "right": "La lampe de sagesse",
+          "rightMotif": "lampe",
+          "explanation": "Salomon enseigna que le précepte est une lampe pour la vie."
+        },
+        {
+          "id": "p_samuel_onction",
+          "left": "Samuel",
+          "leftPortrait": "samuel",
+          "right": "L'huile de l'onction",
+          "rightMotif": "couronne",
+          "explanation": "Samuel répandit l'huile sur la tête de David choisi comme roi."
+        }
+      ]
+    },
+    {
+      "id": "lien_table_partage",
+      "title": "Pain rompu et accueil",
+      "constellation": "couronne",
+      "pairs": [
+        {
+          "id": "p_marthe_pain",
+          "left": "Marthe",
+          "leftPortrait": "marthe",
+          "right": "Le pain du repas",
+          "rightMotif": "pain",
+          "explanation": "Marthe servait avec empressement lorsqu'elle accueillait Jésus."
+        },
+        {
+          "id": "p_lydie_maison",
+          "left": "Lydie",
+          "leftPortrait": "lydie",
+          "right": "La maison ouverte",
+          "rightMotif": "tente",
+          "explanation": "À Philippes, Lydie offrit l'hospitalité aux messagers de l'Évangile."
+        },
+        {
+          "id": "p_elie_pain",
+          "left": "Élie",
+          "leftPortrait": "elie",
+          "right": "Le pain du désert",
+          "rightMotif": "pain",
+          "explanation": "Près du torrent puis à Sarepta, Dieu nourrit Élie avec du pain."
+        },
+        {
+          "id": "p_ruth_moisson",
+          "left": "Ruth",
+          "leftPortrait": "ruth",
+          "right": "La moisson fidèle",
+          "rightMotif": "soleil",
+          "explanation": "Ruth glana sous le soleil de Bethléem pour nourrir Naomi."
+        }
+      ]
+    },
+    {
+      "id": "lien_lumieres_nuit",
+      "title": "Veilleurs dans l'épreuve",
+      "constellation": "arche",
+      "pairs": [
+        {
+          "id": "p_joseph_etoiles",
+          "left": "Joseph",
+          "leftPortrait": "joseph",
+          "right": "Les étoiles du songe",
+          "rightMotif": "etoiles",
+          "explanation": "Jeune, Joseph reçut des songes où brillaient le soleil, la lune et les étoiles."
+        },
+        {
+          "id": "p_daniel_coeur",
+          "left": "Daniel",
+          "leftPortrait": "daniel",
+          "right": "La prière fidèle",
+          "rightMotif": "coeur",
+          "explanation": "Trois fois par jour, Daniel priait Dieu avec persévérance."
+        },
+        {
+          "id": "p_paul_lettres",
+          "left": "Paul",
+          "leftPortrait": "paul",
+          "right": "Les lettres écrites",
+          "rightMotif": "livre",
+          "explanation": "Les épîtres de Paul encouragent les communautés de croyants."
+        },
+        {
+          "id": "p_esther_couronne",
+          "left": "Esther",
+          "leftPortrait": "esther",
+          "right": "La couronne royale",
+          "rightMotif": "couronne",
+          "explanation": "La reine Esther sut parler au bon moment pour sauver Israël."
+        }
+      ]
+    }
+  ],
+  "en": [
+    {
+      "id": "lien_promesses",
+      "title": "Signs of the Promise",
+      "constellation": "etoile",
+      "pairs": [
+        {
+          "id": "p_abraham",
+          "left": "Abraham",
+          "leftPortrait": "abraham",
+          "right": "Stars in the sky",
+          "rightMotif": "etoiles",
+          "explanation": "God showed Abraham the stars as a sign of his offspring."
+        },
+        {
+          "id": "p_noe",
+          "left": "Noah",
+          "leftPortrait": "noe",
+          "right": "The rainbow",
+          "rightMotif": "arc_en_ciel",
+          "explanation": "The rainbow sealed God's covenant with the earth after the flood."
+        },
+        {
+          "id": "p_moise",
+          "left": "Moses",
+          "leftPortrait": "moise",
+          "right": "The burning bush",
+          "rightMotif": "feu",
+          "explanation": "God called Moses from a bush that burned without being consumed."
+        },
+        {
+          "id": "p_jacob",
+          "left": "Jacob",
+          "leftPortrait": "jacob",
+          "right": "Pilgrim tent",
+          "rightMotif": "tente",
+          "explanation": "Jacob dwelt in tents in the land promised to the patriarchs."
+        }
+      ]
+    },
+    {
+      "id": "lien_eaux_salut",
+      "title": "Biblical Deliverances",
+      "constellation": "arche",
+      "pairs": [
+        {
+          "id": "p_noe_arche",
+          "left": "Noah",
+          "leftPortrait": "noe",
+          "right": "The wooden ark",
+          "rightMotif": "arche",
+          "explanation": "The ark carried Noah, his family, and the animals safely through the flood."
+        },
+        {
+          "id": "p_myriam",
+          "left": "Miriam",
+          "leftPortrait": "myriam",
+          "right": "The parted sea",
+          "rightMotif": "vagues",
+          "explanation": "Miriam praised God after Israel crossed the Red Sea."
+        },
+        {
+          "id": "p_jonas",
+          "left": "Jonah",
+          "leftPortrait": "jonas",
+          "right": "Storm on the sea",
+          "rightMotif": "pluie",
+          "explanation": "God rescued Jonah from the depths of the raging sea."
+        },
+        {
+          "id": "p_elie",
+          "left": "Elijah",
+          "leftPortrait": "elie",
+          "right": "Mount Carmel",
+          "rightMotif": "montagne",
+          "explanation": "On Mount Carmel, Elijah proved the power of the living God."
+        }
+      ]
+    },
+    {
+      "id": "lien_louange",
+      "title": "Service and Praise",
+      "constellation": "harpe",
+      "pairs": [
+        {
+          "id": "p_david",
+          "left": "David",
+          "leftPortrait": "david",
+          "right": "Heart praising God",
+          "rightMotif": "coeur",
+          "explanation": "David's psalms sing of the steadfast love and faithfulness of the LORD."
+        },
+        {
+          "id": "p_salomon",
+          "left": "Solomon",
+          "leftPortrait": "salomon",
+          "right": "The royal crown",
+          "rightMotif": "couronne",
+          "explanation": "King Solomon asked God for wisdom to lead Israel."
+        },
+        {
+          "id": "p_samuel",
+          "left": "Samuel",
+          "leftPortrait": "samuel",
+          "right": "Lamp in the temple",
+          "rightMotif": "lampe",
+          "explanation": "As a boy, Samuel slept near the sanctuary where the lamp of God burned."
+        },
+        {
+          "id": "p_ruth",
+          "left": "Ruth",
+          "leftPortrait": "ruth",
+          "right": "Land of refuge",
+          "rightMotif": "olivier",
+          "explanation": "Ruth left her homeland to stay faithful to Naomi in Judah."
+        }
+      ]
+    },
+    {
+      "id": "lien_courage",
+      "title": "Courageous Witnesses",
+      "constellation": "couronne",
+      "pairs": [
+        {
+          "id": "p_esther",
+          "left": "Esther",
+          "leftPortrait": "esther",
+          "right": "A queen's crown",
+          "rightMotif": "couronne",
+          "explanation": "Queen Esther risked her life to intercede for her people."
+        },
+        {
+          "id": "p_daniel",
+          "left": "Daniel",
+          "leftPortrait": "daniel",
+          "right": "The lions' den",
+          "rightMotif": "animaux",
+          "explanation": "God shut the mouths of the lions because Daniel trusted in Him."
+        },
+        {
+          "id": "p_josue",
+          "left": "Joshua",
+          "leftPortrait": "josue",
+          "right": "Morning sunlight",
+          "rightMotif": "soleil",
+          "explanation": "At Gibeon, Joshua prayed and the LORD answered with the sun."
+        },
+        {
+          "id": "p_isaac",
+          "left": "Isaac",
+          "leftPortrait": "isaac",
+          "right": "Dug water wells",
+          "rightMotif": "puits",
+          "explanation": "Isaac reopened wells of water and chose the path of peace."
+        }
+      ]
+    },
+    {
+      "id": "lien_evangile",
+      "title": "First Disciples",
+      "constellation": "barque",
+      "pairs": [
+        {
+          "id": "p_pierre",
+          "left": "Peter",
+          "leftPortrait": "pierre",
+          "right": "Preached Word",
+          "rightMotif": "livre",
+          "explanation": "Peter boldly proclaimed the resurrection on the day of Pentecost."
+        },
+        {
+          "id": "p_marie",
+          "left": "Mary",
+          "leftPortrait": "marie",
+          "right": "Dove of peace",
+          "rightMotif": "colombe",
+          "explanation": "At the temple, Joseph and Mary brought two turtledoves according to the Law."
+        },
+        {
+          "id": "p_paul",
+          "left": "Paul",
+          "leftPortrait": "paul",
+          "right": "Lamp of truth",
+          "rightMotif": "lampe",
+          "explanation": "Paul carried the light of the Gospel across distant nations."
+        },
+        {
+          "id": "p_zachee",
+          "left": "Zacchaeus",
+          "leftPortrait": "zachee",
+          "right": "Roadside tree",
+          "rightMotif": "foret",
+          "explanation": "In Jericho, Zacchaeus climbed a sycamore tree to see Jesus."
+        }
+      ]
+    },
+    {
+      "id": "lien_buisson_manne",
+      "title": "Along the Exodus Road",
+      "constellation": "etoile",
+      "pairs": [
+        {
+          "id": "p_moise_buisson",
+          "left": "Moses",
+          "leftPortrait": "moise",
+          "right": "The burning bush",
+          "rightMotif": "buisson",
+          "explanation": "At Horeb, God spoke to Moses from a bush glowing with fire."
+        },
+        {
+          "id": "p_myriam_manne",
+          "left": "Miriam",
+          "leftPortrait": "myriam",
+          "right": "Manna in the desert",
+          "rightMotif": "pain",
+          "explanation": "During the Exodus, the LORD sent bread from heaven each morning."
+        },
+        {
+          "id": "p_josue_jourdain",
+          "left": "Joshua",
+          "leftPortrait": "josue",
+          "right": "The parted Jordan",
+          "rightMotif": "vagues",
+          "explanation": "Before the ark, the Jordan waters stopped as Joshua led Israel across."
+        },
+        {
+          "id": "p_sara_tente",
+          "left": "Sarah",
+          "leftPortrait": "sara",
+          "right": "The welcome tent",
+          "rightMotif": "tente",
+          "explanation": "At Mamre, Abraham and Sarah welcomed visitors beside their tent."
+        }
+      ]
+    },
+    {
+      "id": "lien_eaux_peche",
+      "title": "Seas, Lakes, and Fish",
+      "constellation": "barque",
+      "pairs": [
+        {
+          "id": "p_jonas_poisson",
+          "left": "Jonah",
+          "leftPortrait": "jonas",
+          "right": "The great fish",
+          "rightMotif": "poisson",
+          "explanation": "The LORD prepared a great fish to preserve Jonah."
+        },
+        {
+          "id": "p_pierre_filet",
+          "left": "Peter",
+          "leftPortrait": "pierre",
+          "right": "Net full of fish",
+          "rightMotif": "poisson",
+          "explanation": "At Jesus' word, Peter pulled in a net teeming with fish."
+        },
+        {
+          "id": "p_jean_vagues",
+          "left": "John",
+          "leftPortrait": "jean",
+          "right": "Waves on the lake",
+          "rightMotif": "vagues",
+          "explanation": "John was fishing in Galilee when Jesus called him to follow."
+        },
+        {
+          "id": "p_noe_colombe",
+          "left": "Noah",
+          "leftPortrait": "noe",
+          "right": "The returning dove",
+          "rightMotif": "colombe",
+          "explanation": "The dove brought Noah a sign that the earth was drying."
+        }
+      ]
+    },
+    {
+      "id": "lien_harpe_psaumes",
+      "title": "Songs and Wisdom",
+      "constellation": "harpe",
+      "pairs": [
+        {
+          "id": "p_david_harpe",
+          "left": "David",
+          "leftPortrait": "david",
+          "right": "The harp of praise",
+          "rightMotif": "harpe",
+          "explanation": "David praised the LORD on the harp and wrote many psalms."
+        },
+        {
+          "id": "p_timothee_livre",
+          "left": "Timothy",
+          "leftPortrait": "timothee",
+          "right": "Sacred Scriptures",
+          "rightMotif": "livre",
+          "explanation": "From childhood, Timothy knew the holy Scriptures well."
+        },
+        {
+          "id": "p_salomon_lampe",
+          "left": "Solomon",
+          "leftPortrait": "salomon",
+          "right": "Lamp of wisdom",
+          "rightMotif": "lampe",
+          "explanation": "Solomon taught that God's commandment is a lamp for life."
+        },
+        {
+          "id": "p_samuel_onction",
+          "left": "Samuel",
+          "leftPortrait": "samuel",
+          "right": "Anointing oil",
+          "rightMotif": "couronne",
+          "explanation": "Samuel poured oil on David's head to anoint the future king."
+        }
+      ]
+    },
+    {
+      "id": "lien_table_partage",
+      "title": "Shared Bread and Shelter",
+      "constellation": "couronne",
+      "pairs": [
+        {
+          "id": "p_marthe_pain",
+          "left": "Martha",
+          "leftPortrait": "marthe",
+          "right": "Bread at the meal",
+          "rightMotif": "pain",
+          "explanation": "Martha served eagerly when she welcomed Jesus at Bethany."
+        },
+        {
+          "id": "p_lydie_maison",
+          "left": "Lydia",
+          "leftPortrait": "lydie",
+          "right": "An open home",
+          "rightMotif": "tente",
+          "explanation": "In Philippi, Lydia opened her home to the messengers of the Gospel."
+        },
+        {
+          "id": "p_elie_pain",
+          "left": "Elijah",
+          "leftPortrait": "elie",
+          "right": "Bread in the desert",
+          "rightMotif": "pain",
+          "explanation": "Beside the brook and at Zarephath, God fed Elijah with bread."
+        },
+        {
+          "id": "p_ruth_moisson",
+          "left": "Ruth",
+          "leftPortrait": "ruth",
+          "right": "Faithful harvest",
+          "rightMotif": "soleil",
+          "explanation": "Ruth gleaned under Bethlehem's sun to care for Naomi."
+        }
+      ]
+    },
+    {
+      "id": "lien_lumieres_nuit",
+      "title": "Watchers in Trial",
+      "constellation": "arche",
+      "pairs": [
+        {
+          "id": "p_joseph_etoiles",
+          "left": "Joseph",
+          "leftPortrait": "joseph",
+          "right": "Stars in a dream",
+          "rightMotif": "etoiles",
+          "explanation": "As a youth, Joseph dreamed of the sun, moon, and stars."
+        },
+        {
+          "id": "p_daniel_coeur",
+          "left": "Daniel",
+          "leftPortrait": "daniel",
+          "right": "Faithful prayer",
+          "rightMotif": "coeur",
+          "explanation": "Three times every day, Daniel prayed faithfully to God."
+        },
+        {
+          "id": "p_paul_lettres",
+          "left": "Paul",
+          "leftPortrait": "paul",
+          "right": "Letters to churches",
+          "rightMotif": "livre",
+          "explanation": "Paul's epistles strengthen believers across distant cities."
+        },
+        {
+          "id": "p_esther_couronne",
+          "left": "Esther",
+          "leftPortrait": "esther",
+          "right": "The royal crown",
+          "rightMotif": "couronne",
+          "explanation": "Queen Esther spoke boldly at the right moment to save Israel."
+        }
+      ]
+    }
+  ]
+}

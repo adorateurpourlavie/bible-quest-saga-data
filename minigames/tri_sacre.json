@@ -1,0 +1,1288 @@
+{
+  "gameId": "tri_sacre",
+  "review": true,
+  "fr": [
+    {
+      "id": "tri_testaments",
+      "title": "Ancien ou Nouveau Testament ?",
+      "categories": [
+        { "id": "at", "label": "Ancien Testament" },
+        { "id": "nt", "label": "Nouveau Testament" }
+      ],
+      "cards": [
+        {
+          "id": "at_moise",
+          "label": "Moïse",
+          "categoryId": "at",
+          "portrait": "moise",
+          "fact": "Reçut la Loi au Sinaï",
+          "rarity": 2,
+          "explanation": "Moïse conduisit Israël hors d'Égypte dans l'Exode."
+        },
+        {
+          "id": "at_david",
+          "label": "David",
+          "categoryId": "at",
+          "portrait": "david",
+          "fact": "Berger devenu roi",
+          "rarity": 2,
+          "explanation": "David fut roi d'Israël et auteur de nombreux psaumes."
+        },
+        {
+          "id": "at_ruth",
+          "label": "Ruth",
+          "categoryId": "at",
+          "portrait": "ruth",
+          "fact": "Fidèle à Naomi",
+          "rarity": 1,
+          "explanation": "Le livre de Ruth appartient aux livres historiques de l'Ancien Testament."
+        },
+        {
+          "id": "nt_pierre",
+          "label": "Pierre",
+          "categoryId": "nt",
+          "portrait": "pierre",
+          "fact": "Pêcheur de Galilée",
+          "rarity": 2,
+          "explanation": "Pierre fut appelé par Jésus comme apôtre dans les Évangiles."
+        },
+        {
+          "id": "nt_marie",
+          "label": "Marie",
+          "categoryId": "nt",
+          "portrait": "marie",
+          "fact": "Mère de Jésus",
+          "rarity": 3,
+          "explanation": "Marie accueillit avec foi l'annonce de la naissance de Jésus."
+        },
+        {
+          "id": "nt_paul",
+          "label": "Paul",
+          "categoryId": "nt",
+          "portrait": "paul",
+          "fact": "Apôtre des nations",
+          "rarity": 3,
+          "explanation": "Paul annonça l'Évangile et écrivit de nombreuses épîtres."
+        }
+      ]
+    },
+    {
+      "id": "tri_rois_prophetes",
+      "title": "Souverains ou prophètes ?",
+      "categories": [
+        { "id": "rois", "label": "Rois & Reines" },
+        { "id": "prophetes", "label": "Prophètes" }
+      ],
+      "cards": [
+        {
+          "id": "rp_david",
+          "label": "David",
+          "categoryId": "rois",
+          "portrait": "david",
+          "fact": "Oint roi d'Israël",
+          "rarity": 2,
+          "explanation": "David régna à Hébron puis à Jérusalem pendant quarante ans."
+        },
+        {
+          "id": "rp_salomon",
+          "label": "Salomon",
+          "categoryId": "rois",
+          "portrait": "salomon",
+          "fact": "Bâtit le premier Temple",
+          "rarity": 3,
+          "explanation": "Salomon succéda à David et demanda la sagesse à Dieu."
+        },
+        {
+          "id": "rp_esther",
+          "label": "Esther",
+          "categoryId": "rois",
+          "portrait": "esther",
+          "fact": "Reine qui sauva Israël",
+          "rarity": 3,
+          "explanation": "La reine Esther intercéda courageusement pour préserver son peuple."
+        },
+        {
+          "id": "rp_moise",
+          "label": "Moïse",
+          "categoryId": "prophetes",
+          "portrait": "moise",
+          "fact": "Parla avec Dieu face à face",
+          "rarity": 2,
+          "explanation": "Deutéronome 34:10 souligne qu'il ne parut plus de prophète comme Moïse."
+        },
+        {
+          "id": "rp_elie",
+          "label": "Élie",
+          "categoryId": "prophetes",
+          "portrait": "elie",
+          "fact": "Prophète au mont Carmel",
+          "rarity": 2,
+          "explanation": "Élie témoigna du Dieu vivant sur le mont Carmel."
+        },
+        {
+          "id": "rp_jonas",
+          "label": "Jonas",
+          "categoryId": "prophetes",
+          "portrait": "jonas",
+          "fact": "Envoyé à Ninive",
+          "rarity": 1,
+          "explanation": "Dieu envoya le prophète Jonas appeler Ninive à la repentance."
+        }
+      ]
+    },
+    {
+      "id": "tri_femmes_patriarches",
+      "title": "Femmes de foi ou patriarches ?",
+      "categories": [
+        { "id": "femmes", "label": "Femmes de foi" },
+        { "id": "patriarches", "label": "Patriarches" }
+      ],
+      "cards": [
+        {
+          "id": "fp_sara",
+          "label": "Sara",
+          "categoryId": "femmes",
+          "portrait": "sara",
+          "fact": "Mère d'Isaac",
+          "rarity": 2,
+          "explanation": "Sara mit au monde Isaac dans sa vieillesse, selon la promesse."
+        },
+        {
+          "id": "fp_myriam",
+          "label": "Myriam",
+          "categoryId": "femmes",
+          "portrait": "myriam",
+          "fact": "Chanta près de la mer",
+          "rarity": 1,
+          "explanation": "Myriam loua l'Éternel après la traversée de la mer Rouge."
+        },
+        {
+          "id": "fp_lydie",
+          "label": "Lydie",
+          "categoryId": "femmes",
+          "portrait": "lydie",
+          "fact": "Ouvrit sa maison à Paul",
+          "rarity": 2,
+          "explanation": "À Philippes, Lydie crut à l'Évangile et accueillit les apôtres."
+        },
+        {
+          "id": "fp_abraham",
+          "label": "Abraham",
+          "categoryId": "patriarches",
+          "portrait": "abraham",
+          "fact": "Père des croyants",
+          "rarity": 3,
+          "explanation": "Abraham partit par la foi vers le pays promis par Dieu."
+        },
+        {
+          "id": "fp_isaac",
+          "label": "Isaac",
+          "categoryId": "patriarches",
+          "portrait": "isaac",
+          "fact": "Fils de la promesse",
+          "rarity": 1,
+          "explanation": "Isaac hérita de l'alliance conclue avec son père Abraham."
+        },
+        {
+          "id": "fp_jacob",
+          "label": "Jacob",
+          "categoryId": "patriarches",
+          "portrait": "jacob",
+          "fact": "Songea d'une échelle",
+          "rarity": 2,
+          "explanation": "Jacob reçut le nom d'Israël et fut père des douze tribus."
+        }
+      ]
+    },
+    {
+      "id": "tri_anciens_temoins",
+      "title": "Anciens héros ou premiers témoins ?",
+      "categories": [
+        { "id": "anciens", "label": "Anciens héros" },
+        { "id": "temoins", "label": "Premiers témoins" }
+      ],
+      "cards": [
+        {
+          "id": "at_noe",
+          "label": "Noé",
+          "categoryId": "anciens",
+          "portrait": "noe",
+          "fact": "Construisit l'arche",
+          "rarity": 3,
+          "explanation": "Noé trouva grâce aux yeux de l'Éternel et bâtit l'arche."
+        },
+        {
+          "id": "at_joseph",
+          "label": "Joseph",
+          "categoryId": "anciens",
+          "portrait": "joseph",
+          "fact": "Expliqua les songes",
+          "rarity": 2,
+          "explanation": "Dieu se servit de Joseph en Égypte pour sauver sa famille."
+        },
+        {
+          "id": "at_daniel",
+          "label": "Daniel",
+          "categoryId": "anciens",
+          "portrait": "daniel",
+          "fact": "Fidèle dans la fosse",
+          "rarity": 3,
+          "explanation": "Daniel pria avec fidélité et fut gardé parmi les lions."
+        },
+        {
+          "id": "nt_jean",
+          "label": "Jean",
+          "categoryId": "temoins",
+          "portrait": "jean",
+          "fact": "Le disciple bien-aimé",
+          "rarity": 2,
+          "explanation": "Jean témoigna dans son Évangile que Dieu est lumière et amour."
+        },
+        {
+          "id": "nt_marthe",
+          "label": "Marthe",
+          "categoryId": "temoins",
+          "portrait": "marthe",
+          "fact": "Accueillit Jésus",
+          "rarity": 1,
+          "explanation": "À Béthanie, Marthe confessa sa foi en Jésus devant ses amis."
+        },
+        {
+          "id": "nt_zachee",
+          "label": "Zachée",
+          "categoryId": "temoins",
+          "portrait": "zachee",
+          "fact": "Monta sur un sycomore",
+          "rarity": 1,
+          "explanation": "Zachée reçut Jésus avec joie et répara ses torts."
+        }
+      ]
+    },
+    {
+      "id": "tri_signes_alliance",
+      "title": "Création ou foi & Parole ?",
+      "categories": [
+        { "id": "creation", "label": "Création & Déluge" },
+        { "id": "parole", "label": "Foi & Parole" }
+      ],
+      "cards": [
+        {
+          "id": "sa_soleil",
+          "label": "Soleil",
+          "categoryId": "creation",
+          "motif": "soleil",
+          "fact": "Créé au quatrième jour",
+          "rarity": 2,
+          "explanation": "Genèse 1:16 raconte la création du grand luminaire pour le jour."
+        },
+        {
+          "id": "sa_arche",
+          "label": "Arche",
+          "categoryId": "creation",
+          "motif": "arche",
+          "fact": "Refuge bâti par Noé",
+          "rarity": 3,
+          "explanation": "L'arche préserva Noé, sa famille et les animaux pendant le déluge."
+        },
+        {
+          "id": "sa_arc",
+          "label": "Arc-en-ciel",
+          "categoryId": "creation",
+          "motif": "arc_en_ciel",
+          "fact": "Signe de l'alliance",
+          "rarity": 2,
+          "explanation": "Dieu plaça l'arc dans les nuées en signe d'alliance avec la terre."
+        },
+        {
+          "id": "sa_lampe",
+          "label": "Lampe",
+          "categoryId": "parole",
+          "motif": "lampe",
+          "fact": "Parole qui éclaire",
+          "rarity": 1,
+          "explanation": "Le Psaume 119:105 compare la Parole de Dieu à une lampe."
+        },
+        {
+          "id": "sa_livre",
+          "label": "Écritures",
+          "categoryId": "parole",
+          "motif": "livre",
+          "fact": "Parole de Dieu écrite",
+          "rarity": 2,
+          "explanation": "Les Écritures témoignent de Dieu de la Genèse à l'Apocalypse."
+        },
+        {
+          "id": "sa_couronne",
+          "label": "Couronne",
+          "categoryId": "parole",
+          "motif": "couronne",
+          "fact": "Prix de la fidélité",
+          "rarity": 3,
+          "explanation": "Le Nouveau Testament évoque la couronne promise aux fidèles."
+        }
+      ]
+    },
+    {
+      "id": "tri_serviteurs_disciples",
+      "title": "Guides d'hier ou témoins ?",
+      "categories": [
+        { "id": "guides", "label": "Anciens guides" },
+        { "id": "temoins", "label": "Nouveaux témoins" }
+      ],
+      "cards": [
+        {
+          "id": "sd_samuel",
+          "label": "Samuel",
+          "categoryId": "guides",
+          "portrait": "samuel",
+          "fact": "Écouta la voix de Dieu",
+          "rarity": 2,
+          "explanation": "Samuel servit comme juge et prophète en Israël."
+        },
+        {
+          "id": "sd_josue",
+          "label": "Josué",
+          "categoryId": "guides",
+          "portrait": "josue",
+          "fact": "Conduisit Israël en Canaan",
+          "rarity": 2,
+          "explanation": "Josué succéda à Moïse et guida le peuple à travers le Jourdain."
+        },
+        {
+          "id": "sd_elie",
+          "label": "Élie",
+          "categoryId": "guides",
+          "portrait": "elie",
+          "fact": "Pria sur le mont Carmel",
+          "rarity": 3,
+          "explanation": "Élie appela Israël à servir uniquement l'Éternel."
+        },
+        {
+          "id": "sd_timothee",
+          "label": "Timothée",
+          "categoryId": "temoins",
+          "portrait": "timothee",
+          "fact": "Jeune compagnon de Paul",
+          "rarity": 2,
+          "explanation": "Timothée connaissait les Écritures depuis son enfance et soutint les Églises."
+        },
+        {
+          "id": "sd_lydie",
+          "label": "Lydie",
+          "categoryId": "temoins",
+          "portrait": "lydie",
+          "fact": "Accueillit Paul à Philippes",
+          "rarity": 2,
+          "explanation": "Lydie ouvrit son cœur à la Parole et sa maison aux frères."
+        },
+        {
+          "id": "sd_jean",
+          "label": "Jean",
+          "categoryId": "temoins",
+          "portrait": "jean",
+          "fact": "Écrivit sur l'amour de Dieu",
+          "rarity": 3,
+          "explanation": "L'apôtre Jean témoigna que Dieu est lumière et amour."
+        }
+      ]
+    },
+    {
+      "id": "tri_exode_evangiles",
+      "title": "Exode ou Évangiles ?",
+      "categories": [
+        { "id": "exode", "label": "Exode & Désert" },
+        { "id": "evangiles", "label": "Évangiles" }
+      ],
+      "cards": [
+        {
+          "id": "ee_buisson",
+          "label": "Buisson ardent",
+          "categoryId": "exode",
+          "motif": "buisson",
+          "fact": "Brûlait sans se consumer",
+          "rarity": 3,
+          "explanation": "À Horeb, Dieu appela Moïse du milieu d'un buisson en feu."
+        },
+        {
+          "id": "ee_manne",
+          "label": "Manne du ciel",
+          "categoryId": "exode",
+          "motif": "pain",
+          "fact": "Pain donné au désert",
+          "rarity": 2,
+          "explanation": "L'Éternel nourrit Israël avec la manne durant la traversée du désert."
+        },
+        {
+          "id": "ee_mer",
+          "label": "Mer Rouge",
+          "categoryId": "exode",
+          "motif": "vagues",
+          "fact": "Les eaux s'ouvrirent",
+          "rarity": 2,
+          "explanation": "Israël traversa la mer à sec sous la conduite de Dieu."
+        },
+        {
+          "id": "ee_pains",
+          "label": "Pains partagés",
+          "categoryId": "evangiles",
+          "motif": "pain",
+          "fact": "Cinq pains pour la foule",
+          "rarity": 3,
+          "explanation": "Jésus rassasia la foule avec cinq pains et deux poissons."
+        },
+        {
+          "id": "ee_peche",
+          "label": "Grands filets",
+          "categoryId": "evangiles",
+          "motif": "poisson",
+          "fact": "Pêche sur le lac",
+          "rarity": 2,
+          "explanation": "Sur le lac de Galilée, les disciples ramenèrent des filets pleins."
+        },
+        {
+          "id": "ee_lampe",
+          "label": "Lampe allumée",
+          "categoryId": "evangiles",
+          "motif": "lampe",
+          "fact": "Lumière mise sur le support",
+          "rarity": 1,
+          "explanation": "Jésus enseigna qu'on allume une lampe pour qu'elle éclaire toute la maison."
+        }
+      ]
+    },
+    {
+      "id": "tri_louange_sagesse",
+      "title": "Louange ou Sagesse ?",
+      "categories": [
+        { "id": "louange", "label": "Louange & Chant" },
+        { "id": "sagesse", "label": "Sagesse & Paix" }
+      ],
+      "cards": [
+        {
+          "id": "ls_harpe",
+          "label": "Harpe",
+          "categoryId": "louange",
+          "motif": "harpe",
+          "fact": "Instrument des psaumes",
+          "rarity": 3,
+          "explanation": "Les psaumes appellent à louer l'Éternel avec la harpe et le luth."
+        },
+        {
+          "id": "ls_coeur",
+          "label": "Cœur joyeux",
+          "categoryId": "louange",
+          "motif": "coeur",
+          "fact": "Action de grâces sincère",
+          "rarity": 2,
+          "explanation": "Le Psaume 138 loue Dieu de tout son cœur devant les nations."
+        },
+        {
+          "id": "ls_couronne",
+          "label": "Chant royal",
+          "categoryId": "louange",
+          "motif": "couronne",
+          "fact": "Cantique de victoire",
+          "rarity": 2,
+          "explanation": "Les rois d'Israël chantaient les délivrances accordées par Dieu."
+        },
+        {
+          "id": "ls_olivier",
+          "label": "Olivier vert",
+          "categoryId": "sagesse",
+          "motif": "olivier",
+          "fact": "Signe de vie et de paix",
+          "rarity": 2,
+          "explanation": "L'olivier symbolise la bénédiction et la persévérance dans les Écritures."
+        },
+        {
+          "id": "ls_livre",
+          "label": "Proverbe",
+          "categoryId": "sagesse",
+          "motif": "livre",
+          "fact": "La crainte de Dieu instruit",
+          "rarity": 1,
+          "explanation": "Le livre des Proverbes enseigne que la crainte de l'Éternel est le commencement du savoir."
+        },
+        {
+          "id": "ls_colombe",
+          "label": "Douce colombe",
+          "categoryId": "sagesse",
+          "motif": "colombe",
+          "fact": "Rameau de paix annoncé",
+          "rarity": 1,
+          "explanation": "La colombe rapporta à Noé la feuille d'olivier, signe d'apaisement."
+        }
+      ]
+    },
+    {
+      "id": "tri_familles_foi",
+      "title": "Lignée d'Abraham ou de David ?",
+      "categories": [
+        { "id": "abraham", "label": "Famille Abraham" },
+        { "id": "david", "label": "Autour de David" }
+      ],
+      "cards": [
+        {
+          "id": "fd_abraham",
+          "label": "Abraham",
+          "categoryId": "abraham",
+          "portrait": "abraham",
+          "fact": "Quitta Ur par la foi",
+          "rarity": 3,
+          "explanation": "Abraham crut à l'Éternel et reçut la promesse d'une grande nation."
+        },
+        {
+          "id": "fd_sara",
+          "label": "Sara",
+          "categoryId": "abraham",
+          "portrait": "sara",
+          "fact": "Enfanta dans sa vieillesse",
+          "rarity": 2,
+          "explanation": "Dieu tint fidèlement sa promesse envers Abraham et Sara."
+        },
+        {
+          "id": "fd_isaac",
+          "label": "Isaac",
+          "categoryId": "abraham",
+          "portrait": "isaac",
+          "fact": "Héritier de l'alliance",
+          "rarity": 2,
+          "explanation": "Isaac creusa de nouveau les puits de son père en paix."
+        },
+        {
+          "id": "fd_ruth",
+          "label": "Ruth",
+          "categoryId": "david",
+          "portrait": "ruth",
+          "fact": "Bisaïeule de David",
+          "rarity": 2,
+          "explanation": "Par Boaz et Obed, Ruth devint l'aïeule du roi David."
+        },
+        {
+          "id": "fd_samuel",
+          "label": "Samuel",
+          "categoryId": "david",
+          "portrait": "samuel",
+          "fact": "Oignit David à Bethléem",
+          "rarity": 2,
+          "explanation": "Samuel choisit le jeune berger selon le cœur de Dieu."
+        },
+        {
+          "id": "fd_david",
+          "label": "David",
+          "categoryId": "david",
+          "portrait": "david",
+          "fact": "Roi selon le cœur de Dieu",
+          "rarity": 3,
+          "explanation": "David unifia Israël et plaça Jérusalem au centre du royaume."
+        }
+      ]
+    },
+    {
+      "id": "tri_voyageurs_galilee",
+      "title": "Voyageurs au loin ou en Judée ?",
+      "categories": [
+        { "id": "loin", "label": "Au loin" },
+        { "id": "judee", "label": "En Judée" }
+      ],
+      "cards": [
+        {
+          "id": "vj_jonas",
+          "label": "Jonas",
+          "categoryId": "loin",
+          "portrait": "jonas",
+          "fact": "Partit vers Ninive",
+          "rarity": 2,
+          "explanation": "Jonas traversa mers et déserts jusqu'à la grande ville de Ninive."
+        },
+        {
+          "id": "vj_paul",
+          "label": "Paul",
+          "categoryId": "loin",
+          "portrait": "paul",
+          "fact": "Voyagea vers Rome",
+          "rarity": 3,
+          "explanation": "Paul accomplit plusieurs voyages missionnaires en Méditerranée."
+        },
+        {
+          "id": "vj_joseph",
+          "label": "Joseph",
+          "categoryId": "loin",
+          "portrait": "joseph",
+          "fact": "Emmené en Égypte",
+          "rarity": 2,
+          "explanation": "Devenu gouverneur en Égypte, Joseph pardonna à ses frères."
+        },
+        {
+          "id": "vj_pierre",
+          "label": "Pierre",
+          "categoryId": "judee",
+          "portrait": "pierre",
+          "fact": "Prêcha à Jérusalem",
+          "rarity": 2,
+          "explanation": "Pierre annonça l'Évangile devant la foule à Jérusalem."
+        },
+        {
+          "id": "vj_marthe",
+          "label": "Marthe",
+          "categoryId": "judee",
+          "portrait": "marthe",
+          "fact": "Reçut Jésus à Béthanie",
+          "rarity": 1,
+          "explanation": "Marthe habitait Béthanie près de Jérusalem avec Marie et Lazare."
+        },
+        {
+          "id": "vj_zachee",
+          "label": "Zachée",
+          "categoryId": "judee",
+          "portrait": "zachee",
+          "fact": "Habitait à Jéricho",
+          "rarity": 1,
+          "explanation": "À Jéricho en Judée, Zachée reçut Jésus dans sa maison."
+        }
+      ]
+    }
+  ],
+  "en": [
+    {
+      "id": "tri_testaments",
+      "title": "Old or New Testament?",
+      "categories": [
+        { "id": "at", "label": "Old Testament" },
+        { "id": "nt", "label": "New Testament" }
+      ],
+      "cards": [
+        {
+          "id": "at_moise",
+          "label": "Moses",
+          "categoryId": "at",
+          "portrait": "moise",
+          "fact": "Received Law at Sinai",
+          "rarity": 2,
+          "explanation": "Moses led Israel out of Egypt in the book of Exodus."
+        },
+        {
+          "id": "at_david",
+          "label": "David",
+          "categoryId": "at",
+          "portrait": "david",
+          "fact": "Shepherd turned king",
+          "rarity": 2,
+          "explanation": "David ruled as king of Israel and wrote many psalms."
+        },
+        {
+          "id": "at_ruth",
+          "label": "Ruth",
+          "categoryId": "at",
+          "portrait": "ruth",
+          "fact": "Faithful to Naomi",
+          "rarity": 1,
+          "explanation": "The book of Ruth belongs to the Old Testament."
+        },
+        {
+          "id": "nt_pierre",
+          "label": "Peter",
+          "categoryId": "nt",
+          "portrait": "pierre",
+          "fact": "Fisherman of Galilee",
+          "rarity": 2,
+          "explanation": "Jesus called Peter as an apostle in the Gospels."
+        },
+        {
+          "id": "nt_marie",
+          "label": "Mary",
+          "categoryId": "nt",
+          "portrait": "marie",
+          "fact": "Mother of Jesus",
+          "rarity": 3,
+          "explanation": "Mary received the angel's message about the birth of Jesus."
+        },
+        {
+          "id": "nt_paul",
+          "label": "Paul",
+          "categoryId": "nt",
+          "portrait": "paul",
+          "fact": "Apostle to the nations",
+          "rarity": 3,
+          "explanation": "Paul preached the Gospel and wrote many epistles."
+        }
+      ]
+    },
+    {
+      "id": "tri_rois_prophetes",
+      "title": "Rulers or Prophets?",
+      "categories": [
+        { "id": "rois", "label": "Kings & Queens" },
+        { "id": "prophetes", "label": "Prophets" }
+      ],
+      "cards": [
+        {
+          "id": "rp_david",
+          "label": "David",
+          "categoryId": "rois",
+          "portrait": "david",
+          "fact": "Anointed king of Israel",
+          "rarity": 2,
+          "explanation": "David reigned in Hebron and then Jerusalem for forty years."
+        },
+        {
+          "id": "rp_salomon",
+          "label": "Solomon",
+          "categoryId": "rois",
+          "portrait": "salomon",
+          "fact": "Built the first Temple",
+          "rarity": 3,
+          "explanation": "Solomon succeeded David and asked God for wisdom."
+        },
+        {
+          "id": "rp_esther",
+          "label": "Esther",
+          "categoryId": "rois",
+          "portrait": "esther",
+          "fact": "Queen who saved Israel",
+          "rarity": 3,
+          "explanation": "Queen Esther boldly interceded to rescue her people."
+        },
+        {
+          "id": "rp_moise",
+          "label": "Moses",
+          "categoryId": "prophetes",
+          "portrait": "moise",
+          "fact": "Spoke with God directly",
+          "rarity": 2,
+          "explanation": "Deuteronomy 34:10 declares no prophet arose like Moses."
+        },
+        {
+          "id": "rp_elie",
+          "label": "Elijah",
+          "categoryId": "prophetes",
+          "portrait": "elie",
+          "fact": "Prophet on Mount Carmel",
+          "rarity": 2,
+          "explanation": "Elijah bore witness to the living God on Mount Carmel."
+        },
+        {
+          "id": "rp_jonas",
+          "label": "Jonah",
+          "categoryId": "prophetes",
+          "portrait": "jonas",
+          "fact": "Sent to Nineveh",
+          "rarity": 1,
+          "explanation": "God sent the prophet Jonah to call Nineveh to repentance."
+        }
+      ]
+    },
+    {
+      "id": "tri_femmes_patriarches",
+      "title": "Women of Faith or Patriarchs?",
+      "categories": [
+        { "id": "femmes", "label": "Women of Faith" },
+        { "id": "patriarches", "label": "Patriarchs" }
+      ],
+      "cards": [
+        {
+          "id": "fp_sara",
+          "label": "Sarah",
+          "categoryId": "femmes",
+          "portrait": "sara",
+          "fact": "Mother of Isaac",
+          "rarity": 2,
+          "explanation": "Sarah gave birth to Isaac in her old age, as God promised."
+        },
+        {
+          "id": "fp_myriam",
+          "label": "Miriam",
+          "categoryId": "femmes",
+          "portrait": "myriam",
+          "fact": "Sang beside the sea",
+          "rarity": 1,
+          "explanation": "Miriam praised the LORD after crossing the Red Sea."
+        },
+        {
+          "id": "fp_lydie",
+          "label": "Lydia",
+          "categoryId": "femmes",
+          "portrait": "lydie",
+          "fact": "Opened her home to Paul",
+          "rarity": 2,
+          "explanation": "In Philippi, Lydia believed the Gospel and hosted the apostles."
+        },
+        {
+          "id": "fp_abraham",
+          "label": "Abraham",
+          "categoryId": "patriarches",
+          "portrait": "abraham",
+          "fact": "Father of believers",
+          "rarity": 3,
+          "explanation": "Abraham set out by faith toward the land God promised."
+        },
+        {
+          "id": "fp_isaac",
+          "label": "Isaac",
+          "categoryId": "patriarches",
+          "portrait": "isaac",
+          "fact": "Child of the promise",
+          "rarity": 1,
+          "explanation": "Isaac inherited the covenant made with his father Abraham."
+        },
+        {
+          "id": "fp_jacob",
+          "label": "Jacob",
+          "categoryId": "patriarches",
+          "portrait": "jacob",
+          "fact": "Dreamed of a ladder",
+          "rarity": 2,
+          "explanation": "Jacob received the name Israel and fathered twelve tribes."
+        }
+      ]
+    },
+    {
+      "id": "tri_anciens_temoins",
+      "title": "Early Heroes or Witnesses?",
+      "categories": [
+        { "id": "anciens", "label": "Early Heroes" },
+        { "id": "temoins", "label": "Early Witnesses" }
+      ],
+      "cards": [
+        {
+          "id": "at_noe",
+          "label": "Noah",
+          "categoryId": "anciens",
+          "portrait": "noe",
+          "fact": "Built the great ark",
+          "rarity": 3,
+          "explanation": "Noah found grace in the eyes of the LORD and built the ark."
+        },
+        {
+          "id": "at_joseph",
+          "label": "Joseph",
+          "categoryId": "anciens",
+          "portrait": "joseph",
+          "fact": "Interpreted dreams",
+          "rarity": 2,
+          "explanation": "God used Joseph in Egypt to preserve his family."
+        },
+        {
+          "id": "at_daniel",
+          "label": "Daniel",
+          "categoryId": "anciens",
+          "portrait": "daniel",
+          "fact": "Faithful in the lions' den",
+          "rarity": 3,
+          "explanation": "Daniel prayed faithfully and was kept safe among the lions."
+        },
+        {
+          "id": "nt_jean",
+          "label": "John",
+          "categoryId": "temoins",
+          "portrait": "jean",
+          "fact": "The beloved disciple",
+          "rarity": 2,
+          "explanation": "John bore witness in his Gospel that God is light and love."
+        },
+        {
+          "id": "nt_marthe",
+          "label": "Martha",
+          "categoryId": "temoins",
+          "portrait": "marthe",
+          "fact": "Welcomed Jesus",
+          "rarity": 1,
+          "explanation": "At Bethany, Martha confessed her faith in Jesus."
+        },
+        {
+          "id": "nt_zachee",
+          "label": "Zacchaeus",
+          "categoryId": "temoins",
+          "portrait": "zachee",
+          "fact": "Climbed a sycamore tree",
+          "rarity": 1,
+          "explanation": "Zacchaeus welcomed Jesus joyfully and made restitution."
+        }
+      ]
+    },
+    {
+      "id": "tri_signes_alliance",
+      "title": "Creation or Faith & Word?",
+      "categories": [
+        { "id": "creation", "label": "Creation & Flood" },
+        { "id": "parole", "label": "Faith & Word" }
+      ],
+      "cards": [
+        {
+          "id": "sa_soleil",
+          "label": "Sun",
+          "categoryId": "creation",
+          "motif": "soleil",
+          "fact": "Made on the fourth day",
+          "rarity": 2,
+          "explanation": "Genesis 1:16 records the greater light made to rule the day."
+        },
+        {
+          "id": "sa_arche",
+          "label": "Ark",
+          "categoryId": "creation",
+          "motif": "arche",
+          "fact": "Refuge built by Noah",
+          "rarity": 3,
+          "explanation": "The ark sheltered Noah, his family, and the animals during the flood."
+        },
+        {
+          "id": "sa_arc",
+          "label": "Rainbow",
+          "categoryId": "creation",
+          "motif": "arc_en_ciel",
+          "fact": "Sign of the covenant",
+          "rarity": 2,
+          "explanation": "God set the bow in the cloud as a token of His covenant."
+        },
+        {
+          "id": "sa_lampe",
+          "label": "Lamp",
+          "categoryId": "parole",
+          "motif": "lampe",
+          "fact": "Word that lights paths",
+          "rarity": 1,
+          "explanation": "Psalm 119:105 compares God's Word to a lamp unto our feet."
+        },
+        {
+          "id": "sa_livre",
+          "label": "Scriptures",
+          "categoryId": "parole",
+          "motif": "livre",
+          "fact": "God's written Word",
+          "rarity": 2,
+          "explanation": "The Scriptures bear witness to God from Genesis to Revelation."
+        },
+        {
+          "id": "sa_couronne",
+          "label": "Crown",
+          "categoryId": "parole",
+          "motif": "couronne",
+          "fact": "Prize of faithfulness",
+          "rarity": 3,
+          "explanation": "The New Testament speaks of the crown promised to the faithful."
+        }
+      ]
+    },
+    {
+      "id": "tri_serviteurs_disciples",
+      "title": "Early Guides or Witnesses?",
+      "categories": [
+        { "id": "guides", "label": "Early Guides" },
+        { "id": "temoins", "label": "New Witnesses" }
+      ],
+      "cards": [
+        {
+          "id": "sd_samuel",
+          "label": "Samuel",
+          "categoryId": "guides",
+          "portrait": "samuel",
+          "fact": "Listened to God's voice",
+          "rarity": 2,
+          "explanation": "Samuel served faithfully as prophet and judge in Israel."
+        },
+        {
+          "id": "sd_josue",
+          "label": "Joshua",
+          "categoryId": "guides",
+          "portrait": "josue",
+          "fact": "Led Israel into Canaan",
+          "rarity": 2,
+          "explanation": "Joshua succeeded Moses and led Israel across the Jordan."
+        },
+        {
+          "id": "sd_elie",
+          "label": "Elijah",
+          "categoryId": "guides",
+          "portrait": "elie",
+          "fact": "Prayed on Mount Carmel",
+          "rarity": 3,
+          "explanation": "Elijah called Israel back to worship the LORD alone."
+        },
+        {
+          "id": "sd_timothee",
+          "label": "Timothy",
+          "categoryId": "temoins",
+          "portrait": "timothee",
+          "fact": "Young coworker of Paul",
+          "rarity": 2,
+          "explanation": "Timothy knew the Scriptures from childhood and served the churches."
+        },
+        {
+          "id": "sd_lydie",
+          "label": "Lydia",
+          "categoryId": "temoins",
+          "portrait": "lydie",
+          "fact": "Hosted Paul in Philippi",
+          "rarity": 2,
+          "explanation": "Lydia opened her heart to God's Word and her home to believers."
+        },
+        {
+          "id": "sd_jean",
+          "label": "John",
+          "categoryId": "temoins",
+          "portrait": "jean",
+          "fact": "Wrote of God's love",
+          "rarity": 3,
+          "explanation": "The apostle John testified that God is light and love."
+        }
+      ]
+    },
+    {
+      "id": "tri_exode_evangiles",
+      "title": "Exodus or Gospels?",
+      "categories": [
+        { "id": "exode", "label": "Exodus & Desert" },
+        { "id": "evangiles", "label": "Gospels" }
+      ],
+      "cards": [
+        {
+          "id": "ee_buisson",
+          "label": "Burning bush",
+          "categoryId": "exode",
+          "motif": "buisson",
+          "fact": "Burned yet was not spent",
+          "rarity": 3,
+          "explanation": "At Horeb, God called Moses from inside a burning bush."
+        },
+        {
+          "id": "ee_manne",
+          "label": "Manna",
+          "categoryId": "exode",
+          "motif": "pain",
+          "fact": "Bread sent in the desert",
+          "rarity": 2,
+          "explanation": "The LORD fed Israel with manna during their desert journey."
+        },
+        {
+          "id": "ee_mer",
+          "label": "Red Sea",
+          "categoryId": "exode",
+          "motif": "vagues",
+          "fact": "The waters parted wide",
+          "rarity": 2,
+          "explanation": "Israel walked across dry ground through the parted sea."
+        },
+        {
+          "id": "ee_pains",
+          "label": "Loaves shared",
+          "categoryId": "evangiles",
+          "motif": "pain",
+          "fact": "Five loaves for the crowd",
+          "rarity": 3,
+          "explanation": "Jesus fed thousands starting with five loaves and two fish."
+        },
+        {
+          "id": "ee_peche",
+          "label": "Full nets",
+          "categoryId": "evangiles",
+          "motif": "poisson",
+          "fact": "Great catch on the lake",
+          "rarity": 2,
+          "explanation": "On the Sea of Galilee, the disciples hauled in overflowing nets."
+        },
+        {
+          "id": "ee_lampe",
+          "label": "Lit lamp",
+          "categoryId": "evangiles",
+          "motif": "lampe",
+          "fact": "Placed high to give light",
+          "rarity": 1,
+          "explanation": "Jesus taught that a lamp is set on a stand to light the house."
+        }
+      ]
+    },
+    {
+      "id": "tri_louange_sagesse",
+      "title": "Praise or Wisdom?",
+      "categories": [
+        { "id": "louange", "label": "Praise & Song" },
+        { "id": "sagesse", "label": "Wisdom & Peace" }
+      ],
+      "cards": [
+        {
+          "id": "ls_harpe",
+          "label": "Harp",
+          "categoryId": "louange",
+          "motif": "harpe",
+          "fact": "Instrument of the psalms",
+          "rarity": 3,
+          "explanation": "The psalms call believers to praise the LORD with harp and lyre."
+        },
+        {
+          "id": "ls_coeur",
+          "label": "Joyful heart",
+          "categoryId": "louange",
+          "motif": "coeur",
+          "fact": "Wholehearted thanksgiving",
+          "rarity": 2,
+          "explanation": "Psalm 138 gives thanks to the LORD with all the heart."
+        },
+        {
+          "id": "ls_couronne",
+          "label": "King's song",
+          "categoryId": "louange",
+          "motif": "couronne",
+          "fact": "Anthem of deliverance",
+          "rarity": 2,
+          "explanation": "Israel's kings sang hymns praising God's rescue in battle."
+        },
+        {
+          "id": "ls_olivier",
+          "label": "Olive branch",
+          "categoryId": "sagesse",
+          "motif": "olivier",
+          "fact": "Sign of life and peace",
+          "rarity": 2,
+          "explanation": "The olive tree pictures blessing and endurance in Scripture."
+        },
+        {
+          "id": "ls_livre",
+          "label": "Proverb",
+          "categoryId": "sagesse",
+          "motif": "livre",
+          "fact": "Fear of God teaches well",
+          "rarity": 1,
+          "explanation": "Proverbs teaches that the fear of the LORD is the beginning of wisdom."
+        },
+        {
+          "id": "ls_colombe",
+          "label": "Gentle dove",
+          "categoryId": "sagesse",
+          "motif": "colombe",
+          "fact": "Brought leaf of peace",
+          "rarity": 1,
+          "explanation": "The dove brought Noah a fresh olive leaf when waters subsided."
+        }
+      ]
+    },
+    {
+      "id": "tri_familles_foi",
+      "title": "Abraham's or David's Line?",
+      "categories": [
+        { "id": "abraham", "label": "Abraham's Line" },
+        { "id": "david", "label": "Around David" }
+      ],
+      "cards": [
+        {
+          "id": "fd_abraham",
+          "label": "Abraham",
+          "categoryId": "abraham",
+          "portrait": "abraham",
+          "fact": "Left Ur by faith",
+          "rarity": 3,
+          "explanation": "Abraham believed God and received the promise of a great nation."
+        },
+        {
+          "id": "fd_sara",
+          "label": "Sarah",
+          "categoryId": "abraham",
+          "portrait": "sara",
+          "fact": "Bore a son in old age",
+          "rarity": 2,
+          "explanation": "God kept His promise to Abraham and Sarah in due season."
+        },
+        {
+          "id": "fd_isaac",
+          "label": "Isaac",
+          "categoryId": "abraham",
+          "portrait": "isaac",
+          "fact": "Heir to the covenant",
+          "rarity": 2,
+          "explanation": "Isaac dug his father's wells again and pursued peace."
+        },
+        {
+          "id": "fd_ruth",
+          "label": "Ruth",
+          "categoryId": "david",
+          "portrait": "ruth",
+          "fact": "Great-grandmother of David",
+          "rarity": 2,
+          "explanation": "Through Boaz and Obed, Ruth became an ancestor of King David."
+        },
+        {
+          "id": "fd_samuel",
+          "label": "Samuel",
+          "categoryId": "david",
+          "portrait": "samuel",
+          "fact": "Anointed David in town",
+          "rarity": 2,
+          "explanation": "Samuel anointed the young shepherd chosen by God."
+        },
+        {
+          "id": "fd_david",
+          "label": "David",
+          "categoryId": "david",
+          "portrait": "david",
+          "fact": "King after God's heart",
+          "rarity": 3,
+          "explanation": "David united Israel and made Jerusalem the royal capital."
+        }
+      ]
+    },
+    {
+      "id": "tri_voyageurs_galilee",
+      "title": "Sent Afar or in Judea?",
+      "categories": [
+        { "id": "loin", "label": "Sent Afar" },
+        { "id": "judee", "label": "In Judea" }
+      ],
+      "cards": [
+        {
+          "id": "vj_jonas",
+          "label": "Jonah",
+          "categoryId": "loin",
+          "portrait": "jonas",
+          "fact": "Sent toward Nineveh",
+          "rarity": 2,
+          "explanation": "Jonah journeyed across sea and land to the great city of Nineveh."
+        },
+        {
+          "id": "vj_paul",
+          "label": "Paul",
+          "categoryId": "loin",
+          "portrait": "paul",
+          "fact": "Traveled to Rome",
+          "rarity": 3,
+          "explanation": "Paul made several missionary journeys across the Mediterranean."
+        },
+        {
+          "id": "vj_joseph",
+          "label": "Joseph",
+          "categoryId": "loin",
+          "portrait": "joseph",
+          "fact": "Taken into Egypt",
+          "rarity": 2,
+          "explanation": "Raised to rule in Egypt, Joseph forgave his brothers."
+        },
+        {
+          "id": "vj_pierre",
+          "label": "Peter",
+          "categoryId": "judee",
+          "portrait": "pierre",
+          "fact": "Preached in Jerusalem",
+          "rarity": 2,
+          "explanation": "Peter proclaimed the Gospel before crowds in Jerusalem."
+        },
+        {
+          "id": "vj_marthe",
+          "label": "Martha",
+          "categoryId": "judee",
+          "portrait": "marthe",
+          "fact": "Hosted Jesus in Bethany",
+          "rarity": 1,
+          "explanation": "Martha lived in Bethany near Jerusalem with Mary and Lazarus."
+        },
+        {
+          "id": "vj_zachee",
+          "label": "Zacchaeus",
+          "categoryId": "judee",
+          "portrait": "zachee",
+          "fact": "Lived in Jericho",
+          "rarity": 1,
+          "explanation": "In Jericho in Judea, Zacchaeus welcomed Jesus into his home."
+        }
+      ]
+    }
+  ]
+}

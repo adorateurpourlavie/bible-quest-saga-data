@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Bible Quest Saga Manifest",
+  "type": "object",
+  "required": ["schema", "feeds"],
+  "properties": {
+    "schema": { "type": "integer", "minimum": 1 },
+    "feeds": {
+      "type": "object",
+      "required": ["questions", "verses", "events", "articles", "config"],
+      "properties": {
+        "questions": { "$ref": "#/$defs/localizedFeed" },
+        "verses": { "$ref": "#/$defs/singleFileFeed" },
+        "events": { "$ref": "#/$defs/singleFileFeed" },
+        "articles": { "$ref": "#/$defs/localizedFeed" },
+        "config": { "$ref": "#/$defs/singleFileFeed" }
+      }
+    }
+  },
+  "$defs": {
+    "singleFileFeed": {
+      "type": "object",
+      "required": ["version", "file"],
+      "properties": {
+        "version": { "type": "integer", "minimum": 1 },
+        "file": { "type": "string", "minLength": 1 }
+      }
+    },
+    "localizedFeed": {
+      "type": "object",
+      "required": ["version", "files"],
+      "properties": {
+        "version": { "type": "integer", "minimum": 1 },
+        "files": {
+          "type": "object",
+          "required": ["fr", "en"],
+          "properties": {
+            "fr": { "type": "string", "minLength": 1 },
+            "en": { "type": "string", "minLength": 1 }
+          }
+        }
+      }
+    }
+  }
+}

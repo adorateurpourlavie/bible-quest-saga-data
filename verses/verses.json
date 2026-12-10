@@ -1,0 +1,6224 @@
+[
+  {
+    "id": "verse_01_01",
+    "date": "01-01",
+    "reference": {
+      "fr": "Genèse 1:1",
+      "en": "Genesis 1:1"
+    },
+    "text": {
+      "fr": "Au commencement, Dieu créa les cieux et la terre.",
+      "en": "In the beginning God created the heaven and the earth."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_01_02",
+    "date": "01-02",
+    "reference": {
+      "fr": "Psaume 23:1",
+      "en": "Psalm 23:1"
+    },
+    "text": {
+      "fr": "L'Éternel est mon berger: je ne manquerai de rien.",
+      "en": "The LORD is my shepherd; I shall not want."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_01_03",
+    "date": "01-03",
+    "reference": {
+      "fr": "Jean 3:16",
+      "en": "John 3:16"
+    },
+    "text": {
+      "fr": "Car Dieu a tant aimé le monde qu'il a donné son Fils unique, afin que quiconque croit en lui ne périsse point, mais qu'il ait la vie éternelle.",
+      "en": "For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_01_04",
+    "date": "01-04",
+    "reference": {
+      "fr": "Jean 14:6",
+      "en": "John 14:6"
+    },
+    "text": {
+      "fr": "Jésus lui dit: Je suis le chemin, la vérité, et la vie. Nul ne vient au Père que par moi.",
+      "en": "Jesus saith unto him, I am the way, the truth, and the life: no man cometh unto the Father, but by me."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_01_05",
+    "date": "01-05",
+    "reference": {
+      "fr": "Philippiens 4:13",
+      "en": "Philippians 4:13"
+    },
+    "text": {
+      "fr": "Je puis tout par celui qui me fortifie.",
+      "en": "I can do all things through Christ which strengtheneth me."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_01_06",
+    "date": "01-06",
+    "reference": {
+      "fr": "Romains 8:28",
+      "en": "Romans 8:28"
+    },
+    "text": {
+      "fr": "Nous savons, du reste, que toutes choses concourent au bien de ceux qui aiment Dieu, de ceux qui sont appelés selon son dessein.",
+      "en": "And we know that all things work together for good to them that love God, to them who are the called according to his purpose."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_01_07",
+    "date": "01-07",
+    "reference": {
+      "fr": "Proverbes 3:5",
+      "en": "Proverbs 3:5"
+    },
+    "text": {
+      "fr": "Confie-toi en l'Éternel de tout ton cœur, Et ne t'appuie pas sur ta sagesse;",
+      "en": "Trust in the LORD with all thine heart; and lean not unto thine own understanding."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_01_08",
+    "date": "01-08",
+    "reference": {
+      "fr": "Proverbes 3:6",
+      "en": "Proverbs 3:6"
+    },
+    "text": {
+      "fr": "Reconnais-le dans toutes tes voies, Et il aplanira tes sentiers.",
+      "en": "In all thy ways acknowledge him, and he shall direct thy paths."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_01_09",
+    "date": "01-09",
+    "reference": {
+      "fr": "Josué 1:9",
+      "en": "Joshua 1:9"
+    },
+    "text": {
+      "fr": "Ne t'ai-je pas donné cet ordre: Fortifie-toi et prends courage? Ne t'effraie point et ne t'épouvante point, car l'Éternel, ton Dieu, est avec toi dans tout ce que tu entreprendras.",
+      "en": "Have not I commanded thee? Be strong and of a good courage; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou goest."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_01_10",
+    "date": "01-10",
+    "reference": {
+      "fr": "Psaume 119:105",
+      "en": "Psalm 119:105"
+    },
+    "text": {
+      "fr": "Ta parole est une lampe à mes pieds, Et une lumière sur mon sentier.",
+      "en": "Thy word is a lamp unto my feet, and a light unto my path."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_01_11",
+    "date": "01-11",
+    "reference": {
+      "fr": "Matthieu 5:14",
+      "en": "Matthew 5:14"
+    },
+    "text": {
+      "fr": "Vous êtes la lumière du monde. Une ville située sur une montagne ne peut être cachée;",
+      "en": "Ye are the light of the world. A city that is set on an hill cannot be hid."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_01_12",
+    "date": "01-12",
+    "reference": {
+      "fr": "Matthieu 7:7",
+      "en": "Matthew 7:7"
+    },
+    "text": {
+      "fr": "Demandez, et l'on vous donnera; cherchez, et vous trouverez; frappez, et l'on vous ouvrira.",
+      "en": "Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you:"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_01_13",
+    "date": "01-13",
+    "reference": {
+      "fr": "Matthieu 11:28",
+      "en": "Matthew 11:28"
+    },
+    "text": {
+      "fr": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos.",
+      "en": "Come unto me, all ye that labour and are heavy laden, and I will give you rest."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_01_14",
+    "date": "01-14",
+    "reference": {
+      "fr": "Psaume 118:24",
+      "en": "Psalm 118:24"
+    },
+    "text": {
+      "fr": "C'est ici la journée que l'Éternel a faite: Qu'elle soit pour nous un sujet d'allégresse et de joie!",
+      "en": "This is the day which the LORD hath made; we will rejoice and be glad in it."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_01_15",
+    "date": "01-15",
+    "reference": {
+      "fr": "Psaume 121:1",
+      "en": "Psalm 121:1"
+    },
+    "text": {
+      "fr": "Je lève mes yeux vers les montagnes... D'où me viendra le secours?",
+      "en": "I will lift up mine eyes unto the hills, from whence cometh my help."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_01_16",
+    "date": "01-16",
+    "reference": {
+      "fr": "Psaume 121:2",
+      "en": "Psalm 121:2"
+    },
+    "text": {
+      "fr": "Le secours me vient de l'Éternel, Qui a fait les cieux et la terre.",
+      "en": "My help cometh from the LORD, which made heaven and earth."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_01_17",
+    "date": "01-17",
+    "reference": {
+      "fr": "Psaume 100:5",
+      "en": "Psalm 100:5"
+    },
+    "text": {
+      "fr": "Car l'Éternel est bon; sa bonté dure toujours, Et sa fidélité de génération en génération.",
+      "en": "For the LORD is good; his mercy is everlasting; and his truth endureth to all generations."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_01_18",
+    "date": "01-18",
+    "reference": {
+      "fr": "Psaume 27:1",
+      "en": "Psalm 27:1"
+    },
+    "text": {
+      "fr": "L'Éternel est ma lumière et mon salut: De qui aurais-je crainte? L'Éternel est le soutien de ma vie: De qui aurais-je peur?",
+      "en": "The LORD is my light and my salvation; whom shall I fear? the LORD is the strength of my life; of whom shall I be afraid?"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_01_19",
+    "date": "01-19",
+    "reference": {
+      "fr": "Psaume 150:6",
+      "en": "Psalm 150:6"
+    },
+    "text": {
+      "fr": "Que tout ce qui respire loue l'Éternel! Louez l'Éternel!",
+      "en": "Let every thing that hath breath praise the LORD. Praise ye the LORD."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_01_20",
+    "date": "01-20",
+    "reference": {
+      "fr": "Romains 6:23",
+      "en": "Romans 6:23"
+    },
+    "text": {
+      "fr": "Car le salaire du péché, c'est la mort; mais le don gratuit de Dieu, c'est la vie éternelle en Jésus-Christ notre Seigneur.",
+      "en": "For the wages of sin is death; but the gift of God is eternal life through Jesus Christ our Lord."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_01_21",
+    "date": "01-21",
+    "reference": {
+      "fr": "Romains 10:17",
+      "en": "Romans 10:17"
+    },
+    "text": {
+      "fr": "Ainsi la foi vient de ce qu'on entend, et ce qu'on entend vient de la parole de Christ.",
+      "en": "So then faith cometh by hearing, and hearing by the word of God."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_01_22",
+    "date": "01-22",
+    "reference": {
+      "fr": "1 Corinthiens 13:13",
+      "en": "1 Corinthians 13:13"
+    },
+    "text": {
+      "fr": "Maintenant donc ces trois choses demeurent: la foi, l'espérance, la charité; mais la plus grande de ces choses, c'est la charité.",
+      "en": "And now abideth faith, hope, charity, these three; but the greatest of these is charity."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_01_23",
+    "date": "01-23",
+    "reference": {
+      "fr": "1 Jean 4:8",
+      "en": "1 John 4:8"
+    },
+    "text": {
+      "fr": "Celui qui n'aime pas n'a pas connu Dieu, car Dieu est amour.",
+      "en": "He that loveth not knoweth not God; for God is love."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_01_24",
+    "date": "01-24",
+    "reference": {
+      "fr": "1 Jean 4:19",
+      "en": "1 John 4:19"
+    },
+    "text": {
+      "fr": "Pour nous, nous l'aimons, parce qu'il nous a aimés le premier.",
+      "en": "We love him, because he first loved us."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_01_25",
+    "date": "01-25",
+    "reference": {
+      "fr": "Éphésiens 2:8",
+      "en": "Ephesians 2:8"
+    },
+    "text": {
+      "fr": "Car c'est par la grâce que vous êtes sauvés, par le moyen de la foi. Et cela ne vient pas de vous, c'est le don de Dieu.",
+      "en": "For by grace are ye saved through faith; and that not of yourselves: it is the gift of God:"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_01_26",
+    "date": "01-26",
+    "reference": {
+      "fr": "Éphésiens 6:11",
+      "en": "Ephesians 6:11"
+    },
+    "text": {
+      "fr": "Revêtez-vous de toutes les armes de Dieu, afin de pouvoir tenir ferme contre les ruses du diable.",
+      "en": "Put on the whole armour of God, that ye may be able to stand against the wiles of the devil."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_01_27",
+    "date": "01-27",
+    "reference": {
+      "fr": "Philippiens 4:4",
+      "en": "Philippians 4:4"
+    },
+    "text": {
+      "fr": "Réjouissez-vous toujours dans le Seigneur; je le répète, réjouissez-vous.",
+      "en": "Rejoice in the Lord alway: and again I say, Rejoice."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_01_28",
+    "date": "01-28",
+    "reference": {
+      "fr": "1 Thessaloniciens 5:18",
+      "en": "1 Thessalonians 5:18"
+    },
+    "text": {
+      "fr": "Rendez grâces en toutes choses, car c'est à votre égard la volonté de Dieu en Jésus-Christ.",
+      "en": "In every thing give thanks: for this is the will of God in Christ Jesus concerning you."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_01_29",
+    "date": "01-29",
+    "reference": {
+      "fr": "Hébreux 11:1",
+      "en": "Hebrews 11:1"
+    },
+    "text": {
+      "fr": "Or la foi est une ferme assurance des choses qu'on espère, une démonstration de celles qu'on ne voit pas.",
+      "en": "Now faith is the substance of things hoped for, the evidence of things not seen."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_01_30",
+    "date": "01-30",
+    "reference": {
+      "fr": "Hébreux 13:8",
+      "en": "Hebrews 13:8"
+    },
+    "text": {
+      "fr": "Jésus-Christ est le même hier, aujourd'hui, et éternellement.",
+      "en": "Jesus Christ the same yesterday, and to day, and for ever."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_01_31",
+    "date": "01-31",
+    "reference": {
+      "fr": "Jean 8:12",
+      "en": "John 8:12"
+    },
+    "text": {
+      "fr": "Jésus leur parla de nouveau, et dit: Je suis la lumière du monde; celui qui me suit ne marchera pas dans les ténèbres, mais il aura la lumière de la vie.",
+      "en": "Then spake Jesus again unto them, saying, I am the light of the world: he that followeth me shall not walk in darkness, but shall have the light of life."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_02_01",
+    "date": "02-01",
+    "reference": {
+      "fr": "Psaume 1:1",
+      "en": "Psalm 1:1"
+    },
+    "text": {
+      "fr": "Heureux l'homme qui ne marche pas selon le conseil des méchants, Qui ne s'arrête pas sur la voie des pécheurs, Et qui ne s'assied pas en compagnie des moqueurs,",
+      "en": "Blessed is the man that walketh not in the counsel of the ungodly, nor standeth in the way of sinners, nor sitteth in the seat of the scornful."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_02_02",
+    "date": "02-02",
+    "reference": {
+      "fr": "Psaume 23:4",
+      "en": "Psalm 23:4"
+    },
+    "text": {
+      "fr": "Quand je marche dans la vallée de l'ombre de la mort, Je ne crains aucun mal, car tu es avec moi: Ta houlette et ton bâton me rassurent.",
+      "en": "Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_02_03",
+    "date": "02-03",
+    "reference": {
+      "fr": "Psaume 27:14",
+      "en": "Psalm 27:14"
+    },
+    "text": {
+      "fr": "Espère en l'Éternel! Fortifie-toi et que ton cœur s'affermisse! Espère en l'Éternel!",
+      "en": "Wait on the LORD: be of good courage, and he shall strengthen thine heart: wait, I say, on the LORD."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_02_04",
+    "date": "02-04",
+    "reference": {
+      "fr": "Psaume 37:4",
+      "en": "Psalm 37:4"
+    },
+    "text": {
+      "fr": "Fais de l'Éternel tes délices, Et il te donnera ce que ton cœur désire.",
+      "en": "Delight thyself also in the LORD; and he shall give thee the desires of thine heart."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_02_05",
+    "date": "02-05",
+    "reference": {
+      "fr": "Psaume 37:5",
+      "en": "Psalm 37:5"
+    },
+    "text": {
+      "fr": "Recommande ton sort à l'Éternel, Mets en lui ta confiance, et il agira.",
+      "en": "Commit thy way unto the LORD; trust also in him; and he shall bring it to pass."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_02_06",
+    "date": "02-06",
+    "reference": {
+      "fr": "Psaume 91:1",
+      "en": "Psalm 91:1"
+    },
+    "text": {
+      "fr": "Celui qui demeure sous l'abri du Très-Haut Repose à l'ombre du Tout-Puissant.",
+      "en": "He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_02_07",
+    "date": "02-07",
+    "reference": {
+      "fr": "Psaume 91:2",
+      "en": "Psalm 91:2"
+    },
+    "text": {
+      "fr": "Je dis à l'Éternel: Mon refuge et ma forteresse, Mon Dieu en qui je me confie!",
+      "en": "I will say of the LORD, He is my refuge and my fortress: my God; in him will I trust."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_02_08",
+    "date": "02-08",
+    "reference": {
+      "fr": "Psaume 95:1",
+      "en": "Psalm 95:1"
+    },
+    "text": {
+      "fr": "Venez, chantons avec allégresse à l'Éternel! Poussons des cris de joie vers le rocher de notre salut.",
+      "en": "O come, let us sing unto the LORD: let us make a joyful noise to the rock of our salvation."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_02_09",
+    "date": "02-09",
+    "reference": {
+      "fr": "Psaume 103:1",
+      "en": "Psalm 103:1"
+    },
+    "text": {
+      "fr": "Mon âme, bénis l'Éternel! Que tout ce qui est en moi bénisse son saint nom!",
+      "en": "Bless the LORD, O my soul: and all that is within me, bless his holy name."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_02_10",
+    "date": "02-10",
+    "reference": {
+      "fr": "Psaume 103:2",
+      "en": "Psalm 103:2"
+    },
+    "text": {
+      "fr": "Mon âme, bénis l'Éternel, Et n'oublie aucun de ses bienfaits!",
+      "en": "Bless the LORD, O my soul, and forget not all his benefits:"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_02_11",
+    "date": "02-11",
+    "reference": {
+      "fr": "Psaume 118:1",
+      "en": "Psalm 118:1"
+    },
+    "text": {
+      "fr": "Louez l'Éternel, car il est bon, Car sa miséricorde dure à toujours!",
+      "en": "O give thanks unto the LORD; for he is good: because his mercy endureth for ever."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_02_12",
+    "date": "02-12",
+    "reference": {
+      "fr": "Psaume 118:6",
+      "en": "Psalm 118:6"
+    },
+    "text": {
+      "fr": "L'Éternel est pour moi, je ne crains rien: Que peuvent me faire des hommes?",
+      "en": "The LORD is on my side; I will not fear: what can man do unto me?"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_02_13",
+    "date": "02-13",
+    "reference": {
+      "fr": "Psaume 119:11",
+      "en": "Psalm 119:11"
+    },
+    "text": {
+      "fr": "Je serre ta parole dans mon cœur, Afin de ne pas pécher contre toi.",
+      "en": "Thy word have I hid in mine heart, that I might not sin against thee."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_02_14",
+    "date": "02-14",
+    "reference": {
+      "fr": "Psaume 119:89",
+      "en": "Psalm 119:89"
+    },
+    "text": {
+      "fr": "À toujours, ô Éternel! Ta parole subsiste dans les cieux.",
+      "en": "For ever, O LORD, thy word is settled in heaven."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_02_15",
+    "date": "02-15",
+    "reference": {
+      "fr": "Psaume 127:1",
+      "en": "Psalm 127:1"
+    },
+    "text": {
+      "fr": "Si l'Éternel ne bâtit la maison, Ceux qui la bâtissent travaillent en vain; Si l'Éternel ne garde la ville, Celui qui la garde veille en vain.",
+      "en": "Except the LORD build the house, they labour in vain that build it: except the LORD keep the city, the watchman waketh but in vain."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_02_16",
+    "date": "02-16",
+    "reference": {
+      "fr": "Psaume 136:1",
+      "en": "Psalm 136:1"
+    },
+    "text": {
+      "fr": "Louez l'Éternel, car il est bon, Car sa miséricorde dure à toujours!",
+      "en": "O give thanks unto the LORD; for he is good: for his mercy endureth for ever."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_02_17",
+    "date": "02-17",
+    "reference": {
+      "fr": "Psaume 139:14",
+      "en": "Psalm 139:14"
+    },
+    "text": {
+      "fr": "Je te loue de ce que je suis une créature si merveilleuse. Tes œuvres sont admirables, Et mon âme le reconnaît bien.",
+      "en": "I will praise thee; for I am fearfully and wonderfully made: marvellous are thy works; and that my soul knoweth right well."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_02_18",
+    "date": "02-18",
+    "reference": {
+      "fr": "Psaume 145:18",
+      "en": "Psalm 145:18"
+    },
+    "text": {
+      "fr": "L'Éternel est près de tous ceux qui l'invoquent, De tous ceux qui l'invoquent avec sincérité;",
+      "en": "The LORD is nigh unto all them that call upon him, to all that call upon him in truth."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_02_19",
+    "date": "02-19",
+    "reference": {
+      "fr": "Proverbes 4:23",
+      "en": "Proverbs 4:23"
+    },
+    "text": {
+      "fr": "Garde ton cœur plus que toute autre chose, Car de lui viennent les sources de la vie.",
+      "en": "Keep thy heart with all diligence; for out of it are the issues of life."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_02_20",
+    "date": "02-20",
+    "reference": {
+      "fr": "Proverbes 16:3",
+      "en": "Proverbs 16:3"
+    },
+    "text": {
+      "fr": "Recommande à l'Éternel tes œuvres, Et tes projets réussiront.",
+      "en": "Commit thy works unto the LORD, and thy thoughts shall be established."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_02_21",
+    "date": "02-21",
+    "reference": {
+      "fr": "Proverbes 18:10",
+      "en": "Proverbs 18:10"
+    },
+    "text": {
+      "fr": "Le nom de l'Éternel est une tour forte; Le juste s'y réfugie, et se trouve en sûreté.",
+      "en": "The name of the LORD is a strong tower: the righteous runneth into it, and is safe."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_02_22",
+    "date": "02-22",
+    "reference": {
+      "fr": "Proverbes 22:6",
+      "en": "Proverbs 22:6"
+    },
+    "text": {
+      "fr": "Instruis l'enfant selon la voie qu'il doit suivre; Et quand il sera vieux, il ne s'en détournera pas.",
+      "en": "Train up a child in the way he should go: and when he is old, he will not depart from it."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_02_23",
+    "date": "02-23",
+    "reference": {
+      "fr": "Ésaïe 40:31",
+      "en": "Isaiah 40:31"
+    },
+    "text": {
+      "fr": "Mais ceux qui se confient en l'Éternel renouvellent leur force. Ils prennent le vol comme les aigles; Ils courent, et ne se lassent point, Ils marchent, et ne se fatiguent point.",
+      "en": "But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_02_24",
+    "date": "02-24",
+    "reference": {
+      "fr": "Ésaïe 41:10",
+      "en": "Isaiah 41:10"
+    },
+    "text": {
+      "fr": "Ne crains rien, car je suis avec toi; Ne promène pas des regards inquiets, car je suis ton Dieu; Je te fortifie, je viens à ton secours, Je te soutiens de ma droite triomphante.",
+      "en": "Fear thou not; for I am with thee: be not dismayed; for I am thy God: I will strengthen thee; yea, I will help thee; yea, I will uphold thee with the right hand of my righteousness."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_02_25",
+    "date": "02-25",
+    "reference": {
+      "fr": "Jérémie 29:11",
+      "en": "Jeremiah 29:11"
+    },
+    "text": {
+      "fr": "Car je connais les projets que j'ai formés sur vous, dit l'Éternel, projets de paix et non de malheur, afin de vous donner un avenir et de l'espérance.",
+      "en": "For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_02_26",
+    "date": "02-26",
+    "reference": {
+      "fr": "Michée 6:8",
+      "en": "Micah 6:8"
+    },
+    "text": {
+      "fr": "On t'a fait connaître, ô homme, ce qui est bien; Et ce que l'Éternel demande de toi, C'est que tu pratiques la justice, Que tu aimes la miséricorde, Et que tu marches humblement avec ton Dieu.",
+      "en": "He hath shewed thee, O man, what is good; and what doth the LORD require of thee, but to do justly, and to love mercy, and to walk humbly with thy God?"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_02_27",
+    "date": "02-27",
+    "reference": {
+      "fr": "Deutéronome 31:6",
+      "en": "Deuteronomy 31:6"
+    },
+    "text": {
+      "fr": "Fortifiez-vous et ayez du courage! Ne craignez point et ne soyez point effrayés devant eux; car l'Éternel, ton Dieu, marchera lui-même avec toi, il ne te délaissera point, il ne t'abandonnera point.",
+      "en": "Be strong and of a good courage, fear not, nor be afraid of them: for the LORD thy God, he it is that doth go with thee; he will not fail thee, nor forsake thee."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_02_28",
+    "date": "02-28",
+    "reference": {
+      "fr": "Lamentations 3:23",
+      "en": "Lamentations 3:23"
+    },
+    "text": {
+      "fr": "Elles se renouvellent chaque matin. Oh! que ta fidélité est grande!",
+      "en": "They are new every morning: great is thy faithfulness."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_02_29",
+    "date": "02-29",
+    "reference": {
+      "fr": "Psaume 1:2",
+      "en": "Psalm 1:2"
+    },
+    "text": {
+      "fr": "Mais qui trouve son plaisir dans la loi de l'Éternel, Et qui la médite jour et nuit!",
+      "en": "But his delight is in the law of the LORD; and in his law doth he meditate day and night."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_03_01",
+    "date": "03-01",
+    "reference": {
+      "fr": "Matthieu 4:4",
+      "en": "Matthew 4:4"
+    },
+    "text": {
+      "fr": "Jésus répondit: Il est écrit: L'homme ne vivra pas de pain seulement, mais de toute parole qui sort de la bouche de Dieu.",
+      "en": "But he answered and said, It is written, Man shall not live by bread alone, but by every word that proceedeth out of the mouth of God."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_03_02",
+    "date": "03-02",
+    "reference": {
+      "fr": "Matthieu 5:16",
+      "en": "Matthew 5:16"
+    },
+    "text": {
+      "fr": "Que votre lumière luise ainsi devant les hommes, afin qu'ils voient vos bonnes œuvres, et qu'ils glorifient votre Père qui est dans les cieux.",
+      "en": "Let your light so shine before men, that they may see your good works, and glorify your Father which is in heaven."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_03_03",
+    "date": "03-03",
+    "reference": {
+      "fr": "Matthieu 6:33",
+      "en": "Matthew 6:33"
+    },
+    "text": {
+      "fr": "Cherchez premièrement le royaume et la justice de Dieu; et toutes ces choses vous seront données par-dessus.",
+      "en": "But seek ye first the kingdom of God, and his righteousness; and all these things shall be added unto you."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_03_04",
+    "date": "03-04",
+    "reference": {
+      "fr": "Matthieu 19:26",
+      "en": "Matthew 19:26"
+    },
+    "text": {
+      "fr": "Jésus les regarda, et leur dit: Aux hommes cela est impossible, mais à Dieu tout est possible.",
+      "en": "But Jesus beheld them, and said unto them, With men this is impossible; but with God all things are possible."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_03_05",
+    "date": "03-05",
+    "reference": {
+      "fr": "Matthieu 22:37",
+      "en": "Matthew 22:37"
+    },
+    "text": {
+      "fr": "Jésus lui répondit: Tu aimeras le Seigneur, ton Dieu, de tout ton cœur, de toute ton âme, et de toute ta pensée.",
+      "en": "Jesus said unto him, Thou shalt love the Lord thy God with all thy heart, and with all thy soul, and with all thy mind."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_03_06",
+    "date": "03-06",
+    "reference": {
+      "fr": "Matthieu 22:39",
+      "en": "Matthew 22:39"
+    },
+    "text": {
+      "fr": "Et voici le second, qui lui est semblable: Tu aimeras ton prochain comme toi-même.",
+      "en": "And the second is like unto it, Thou shalt love thy neighbour as thyself."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_03_07",
+    "date": "03-07",
+    "reference": {
+      "fr": "Marc 10:27",
+      "en": "Mark 10:27"
+    },
+    "text": {
+      "fr": "Jésus les regarda, et dit: Cela est impossible aux hommes, mais non à Dieu: car tout est possible à Dieu.",
+      "en": "And Jesus looking upon them saith, With men it is impossible, but not with God: for with God all things are possible."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_03_08",
+    "date": "03-08",
+    "reference": {
+      "fr": "Marc 11:24",
+      "en": "Mark 11:24"
+    },
+    "text": {
+      "fr": "C'est pourquoi je vous dis: Tout ce que vous demanderez en priant, croyez que vous l'avez reçu, et vous le verrez s'accomplir.",
+      "en": "Therefore I say unto you, What things soever ye desire, when ye pray, believe that ye receive them, and ye shall have them."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_03_09",
+    "date": "03-09",
+    "reference": {
+      "fr": "Luc 1:37",
+      "en": "Luke 1:37"
+    },
+    "text": {
+      "fr": "Car rien n'est impossible à Dieu.",
+      "en": "For with God nothing shall be impossible."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_03_10",
+    "date": "03-10",
+    "reference": {
+      "fr": "Luc 6:31",
+      "en": "Luke 6:31"
+    },
+    "text": {
+      "fr": "Ce que vous voulez que les hommes fassent pour vous, faites-le de même pour eux.",
+      "en": "And as ye would that men should do to you, do ye also to them likewise."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_03_11",
+    "date": "03-11",
+    "reference": {
+      "fr": "Jean 1:1",
+      "en": "John 1:1"
+    },
+    "text": {
+      "fr": "Au commencement était la Parole, et la Parole était avec Dieu, et la Parole était Dieu.",
+      "en": "In the beginning was the Word, and the Word was with God, and the Word was God."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_03_12",
+    "date": "03-12",
+    "reference": {
+      "fr": "Jean 1:12",
+      "en": "John 1:12"
+    },
+    "text": {
+      "fr": "Mais à tous ceux qui l'ont reçue, à ceux qui croient en son nom, elle a donné le pouvoir de devenir enfants de Dieu,",
+      "en": "But as many as received him, to them gave he power to become the sons of God, even to them that believe on his name:"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_03_13",
+    "date": "03-13",
+    "reference": {
+      "fr": "Jean 10:11",
+      "en": "John 10:11"
+    },
+    "text": {
+      "fr": "Je suis le bon berger. Le bon berger donne sa vie pour ses brebis.",
+      "en": "I am the good shepherd: the good shepherd giveth his life for the sheep."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_03_14",
+    "date": "03-14",
+    "reference": {
+      "fr": "Jean 11:25",
+      "en": "John 11:25"
+    },
+    "text": {
+      "fr": "Jésus lui dit: Je suis la résurrection et la vie. Celui qui croit en moi vivra, quand même il serait mort;",
+      "en": "Jesus said unto her, I am the resurrection, and the life: he that believeth in me, though he were dead, yet shall he live:"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_03_15",
+    "date": "03-15",
+    "reference": {
+      "fr": "Jean 13:34",
+      "en": "John 13:34"
+    },
+    "text": {
+      "fr": "Je vous donne un commandement nouveau: Aimez-vous les uns les autres; comme je vous ai aimés, vous aussi, aimez-vous les uns les autres.",
+      "en": "A new commandment I give unto you, That ye love one another; as I have loved you, that ye also love one another."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_03_16",
+    "date": "03-16",
+    "reference": {
+      "fr": "Jean 14:27",
+      "en": "John 14:27"
+    },
+    "text": {
+      "fr": "Je vous laisse la paix, je vous donne ma paix. Je ne vous donne pas comme le monde donne. Que votre cœur ne se trouble point, et ne s'alarme point.",
+      "en": "Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled, neither let it be afraid."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_03_17",
+    "date": "03-17",
+    "reference": {
+      "fr": "Jean 15:5",
+      "en": "John 15:5"
+    },
+    "text": {
+      "fr": "Je suis le cep, vous êtes les sarments. Celui qui demeure en moi et en qui je demeure porte beaucoup de fruit, car sans moi vous ne pouvez rien faire.",
+      "en": "I am the vine, ye are the branches: He that abideth in me, and I in him, the same bringeth forth much fruit: for without me ye can do nothing."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_03_18",
+    "date": "03-18",
+    "reference": {
+      "fr": "Jean 16:33",
+      "en": "John 16:33"
+    },
+    "text": {
+      "fr": "Je vous ai dit ces choses, afin que vous ayez la paix en moi. Vous aurez des tribulations dans le monde; mais prenez courage, j'ai vaincu le monde.",
+      "en": "These things I have spoken unto you, that in me ye might have peace. In the world ye shall have tribulation: but be of good cheer; I have overcome the world."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_03_19",
+    "date": "03-19",
+    "reference": {
+      "fr": "Actes 1:8",
+      "en": "Acts 1:8"
+    },
+    "text": {
+      "fr": "Mais vous recevrez une puissance, le Saint-Esprit survenant sur vous, et vous serez mes témoins à Jérusalem, dans toute la Judée, dans la Samarie, et jusqu'aux extrémités de la terre.",
+      "en": "But ye shall receive power, after that the Holy Ghost is come upon you: and ye shall be witnesses unto me both in Jerusalem, and in all Judaea, and in Samaria, and unto the uttermost part of the earth."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_03_20",
+    "date": "03-20",
+    "reference": {
+      "fr": "Romains 3:23",
+      "en": "Romans 3:23"
+    },
+    "text": {
+      "fr": "Car tous ont péché et sont privés de la gloire de Dieu;",
+      "en": "For all have sinned, and come short of the glory of God;"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_03_21",
+    "date": "03-21",
+    "reference": {
+      "fr": "Romains 5:8",
+      "en": "Romans 5:8"
+    },
+    "text": {
+      "fr": "Mais Dieu prouve son amour envers nous, en ce que, lorsque nous étions encore des pécheurs, Christ est mort pour nous.",
+      "en": "But God commendeth his love toward us, in that, while we were yet sinners, Christ died for us."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_03_22",
+    "date": "03-22",
+    "reference": {
+      "fr": "Romains 12:2",
+      "en": "Romans 12:2"
+    },
+    "text": {
+      "fr": "Ne vous conformez pas au siècle présent, mais soyez transformés par le renouvellement de l'intelligence, afin que vous discerniez quelle est la volonté de Dieu, ce qui est bon, agréable et parfait.",
+      "en": "And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_03_23",
+    "date": "03-23",
+    "reference": {
+      "fr": "Romains 15:13",
+      "en": "Romans 15:13"
+    },
+    "text": {
+      "fr": "Que le Dieu de l'espérance vous remplisse de toute joie et de toute paix dans la foi, pour que vous abondiez en espérance, par la puissance du Saint-Esprit!",
+      "en": "Now the God of hope fill you with all joy and peace in believing, that ye may abound in hope, through the power of the Holy Ghost."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_03_24",
+    "date": "03-24",
+    "reference": {
+      "fr": "2 Corinthiens 5:7",
+      "en": "2 Corinthians 5:7"
+    },
+    "text": {
+      "fr": "(car nous marchons par la foi et non par la vue),",
+      "en": "(For we walk by faith, not by sight:)"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_03_25",
+    "date": "03-25",
+    "reference": {
+      "fr": "2 Corinthiens 5:17",
+      "en": "2 Corinthians 5:17"
+    },
+    "text": {
+      "fr": "Si quelqu'un est en Christ, il est une nouvelle créature. Les choses anciennes sont passées; voici, toutes choses sont devenues nouvelles.",
+      "en": "Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_03_26",
+    "date": "03-26",
+    "reference": {
+      "fr": "2 Corinthiens 12:9",
+      "en": "2 Corinthians 12:9"
+    },
+    "text": {
+      "fr": "et il m'a dit: Ma grâce te suffit, car ma puissance s'accomplit dans la faiblesse. Je me glorifierai donc bien plus volontiers de mes faiblesses, afin que la puissance de Christ repose sur moi.",
+      "en": "And he said unto me, My grace is sufficient for thee: for my strength is made perfect in weakness. Most gladly therefore will I rather glory in my infirmities, that the power of Christ may rest upon me."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_03_27",
+    "date": "03-27",
+    "reference": {
+      "fr": "Galates 2:20",
+      "en": "Galatians 2:20"
+    },
+    "text": {
+      "fr": "J'ai été crucifié avec Christ; et si je vis, ce n'est plus moi qui vis, c'est Christ qui vit en moi; si je vis maintenant dans la chair, je vis dans la foi au Fils de Dieu, qui m'a aimé et qui s'est livré lui-même pour moi.",
+      "en": "I am crucified with Christ: nevertheless I live; yet not I, but Christ liveth in me: and the life which I now live in the flesh I live by the faith of the Son of God, who loved me, and gave himself for me."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_03_28",
+    "date": "03-28",
+    "reference": {
+      "fr": "Galates 5:22",
+      "en": "Galatians 5:22"
+    },
+    "text": {
+      "fr": "Mais le fruit de l'Esprit, c'est l'amour, la joie, la paix, la patience, la bonté, la bénignité, la fidélité, la douceur, la tempérance;",
+      "en": "But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith,"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_03_29",
+    "date": "03-29",
+    "reference": {
+      "fr": "Philippiens 4:6",
+      "en": "Philippians 4:6"
+    },
+    "text": {
+      "fr": "Ne vous inquiétez de rien; mais en toute chose faites connaître vos besoins à Dieu par des prières et des supplications, avec des actions de grâces.",
+      "en": "Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_03_30",
+    "date": "03-30",
+    "reference": {
+      "fr": "Philippiens 4:7",
+      "en": "Philippians 4:7"
+    },
+    "text": {
+      "fr": "Et la paix de Dieu, qui surpasse toute intelligence, gardera vos cœurs et vos pensées en Jésus-Christ.",
+      "en": "And the peace of God, which passeth all understanding, shall keep your hearts and minds through Christ Jesus."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_03_31",
+    "date": "03-31",
+    "reference": {
+      "fr": "2 Timothée 1:7",
+      "en": "2 Timothy 1:7"
+    },
+    "text": {
+      "fr": "Car ce n'est pas un esprit de timidité que Dieu nous a donné, mais un esprit de force, d'amour et de sagesse.",
+      "en": "For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_04_01",
+    "date": "04-01",
+    "reference": {
+      "fr": "Matthieu 28:6",
+      "en": "Matthew 28:6"
+    },
+    "text": {
+      "fr": "Il n'est point ici; il est ressuscité, comme il l'avait dit. Venez, voyez le lieu où il était couché.",
+      "en": "He is not here: for he is risen, as he said. Come, see the place where the Lord lay."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_04_02",
+    "date": "04-02",
+    "reference": {
+      "fr": "Luc 24:34",
+      "en": "Luke 24:34"
+    },
+    "text": {
+      "fr": "et disant: Le Seigneur est réellement ressuscité, et il est apparu à Simon.",
+      "en": "Saying, The Lord is risen indeed, and hath appeared to Simon."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_04_03",
+    "date": "04-03",
+    "reference": {
+      "fr": "Luc 24:46",
+      "en": "Luke 24:46"
+    },
+    "text": {
+      "fr": "Et il leur dit: Ainsi il est écrit que le Christ souffrirait, et qu'il ressusciterait des morts le troisième jour,",
+      "en": "And said unto them, Thus it is written, and thus it behoved Christ to suffer, and to rise from the dead the third day:"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_04_04",
+    "date": "04-04",
+    "reference": {
+      "fr": "Jean 19:30",
+      "en": "John 19:30"
+    },
+    "text": {
+      "fr": "Quand Jésus eut pris le vinaigre, il dit: Tout est accompli. Et, baissant la tête, il rendit l'esprit.",
+      "en": "When Jesus therefore had received the vinegar, he said, It is finished: and he bowed his head, and gave up the ghost."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_04_05",
+    "date": "04-05",
+    "reference": {
+      "fr": "Jean 20:28",
+      "en": "John 20:28"
+    },
+    "text": {
+      "fr": "Thomas lui répondit: Mon Seigneur et mon Dieu!",
+      "en": "And Thomas answered and said unto him, My Lord and my God."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_04_06",
+    "date": "04-06",
+    "reference": {
+      "fr": "Jean 20:29",
+      "en": "John 20:29"
+    },
+    "text": {
+      "fr": "Jésus lui dit: Parce que tu m'as vu, tu as cru. Heureux ceux qui n'ont pas vu, et qui ont cru!",
+      "en": "Jesus saith unto him, Thomas, because thou hast seen me, thou hast believed: blessed are they that have not seen, and yet have believed."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_04_07",
+    "date": "04-07",
+    "reference": {
+      "fr": "1 Corinthiens 15:3",
+      "en": "1 Corinthians 15:3"
+    },
+    "text": {
+      "fr": "Je vous ai enseigné avant tout, comme je l'avais aussi reçu, que Christ est mort pour nos péchés, selon les Écritures;",
+      "en": "For I delivered unto you first of all that which I also received, how that Christ died for our sins according to the scriptures;"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_04_08",
+    "date": "04-08",
+    "reference": {
+      "fr": "1 Corinthiens 15:4",
+      "en": "1 Corinthians 15:4"
+    },
+    "text": {
+      "fr": "qu'il a été enseveli, et qu'il est ressuscité le troisième jour, selon les Écritures;",
+      "en": "And that he was buried, and that he rose again the third day according to the scriptures:"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_04_09",
+    "date": "04-09",
+    "reference": {
+      "fr": "1 Corinthiens 15:20",
+      "en": "1 Corinthians 15:20"
+    },
+    "text": {
+      "fr": "Mais maintenant, Christ est ressuscité des morts, il est les prémices de ceux qui sont morts.",
+      "en": "But now is Christ risen from the dead, and become the firstfruits of them that slept."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_04_10",
+    "date": "04-10",
+    "reference": {
+      "fr": "1 Corinthiens 15:57",
+      "en": "1 Corinthians 15:57"
+    },
+    "text": {
+      "fr": "Mais grâces soient rendues à Dieu, qui nous donne la victoire par notre Seigneur Jésus-Christ!",
+      "en": "But thanks be to God, which giveth us the victory through our Lord Jesus Christ."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_04_11",
+    "date": "04-11",
+    "reference": {
+      "fr": "Romains 4:25",
+      "en": "Romans 4:25"
+    },
+    "text": {
+      "fr": "lequel a été livré pour nos offenses, et est ressuscité pour notre justification.",
+      "en": "Who was delivered for our offences, and was raised again for our justification."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_04_12",
+    "date": "04-12",
+    "reference": {
+      "fr": "Romains 5:6",
+      "en": "Romans 5:6"
+    },
+    "text": {
+      "fr": "Car, lorsque nous étions encore sans force, Christ, au temps marqué, est mort pour des impies.",
+      "en": "For when we were yet without strength, in due time Christ died for the ungodly."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_04_13",
+    "date": "04-13",
+    "reference": {
+      "fr": "Romains 6:9",
+      "en": "Romans 6:9"
+    },
+    "text": {
+      "fr": "sachant que Christ ressuscité des morts ne meurt plus; la mort n'a plus de pouvoir sur lui.",
+      "en": "Knowing that Christ being raised from the dead dieth no more; death hath no more dominion over him."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_04_14",
+    "date": "04-14",
+    "reference": {
+      "fr": "2 Corinthiens 5:21",
+      "en": "2 Corinthians 5:21"
+    },
+    "text": {
+      "fr": "Celui qui n'a point connu le péché, il l'a fait devenir péché pour nous, afin que nous devenions en lui justice de Dieu.",
+      "en": "For he hath made him to be sin for us, who knew no sin; that we might be made the righteousness of God in him."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_04_15",
+    "date": "04-15",
+    "reference": {
+      "fr": "1 Corinthiens 1:18",
+      "en": "1 Corinthians 1:18"
+    },
+    "text": {
+      "fr": "Car la prédication de la croix est une folie pour ceux qui périssent; mais pour nous qui sommes sauvés, elle est une puissance de Dieu.",
+      "en": "For the preaching of the cross is to them that perish foolishness; but unto us which are saved it is the power of God."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_04_16",
+    "date": "04-16",
+    "reference": {
+      "fr": "Jean 14:19",
+      "en": "John 14:19"
+    },
+    "text": {
+      "fr": "Encore un peu de temps, et le monde ne me verra plus; mais vous, vous me verrez, car je vis, et vous vivrez aussi.",
+      "en": "Yet a little while, and the world seeth me no more; but ye see me: because I live, ye shall live also."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_04_17",
+    "date": "04-17",
+    "reference": {
+      "fr": "Job 19:25",
+      "en": "Job 19:25"
+    },
+    "text": {
+      "fr": "Mais je sais que mon rédempteur est vivant, Et qu'il se lèvera le dernier sur la terre.",
+      "en": "For I know that my redeemer liveth, and that he shall stand at the latter day upon the earth:"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_04_18",
+    "date": "04-18",
+    "reference": {
+      "fr": "Éphésiens 2:4",
+      "en": "Ephesians 2:4"
+    },
+    "text": {
+      "fr": "Mais Dieu, qui est riche en miséricorde, à cause du grand amour dont il nous a aimés,",
+      "en": "But God, who is rich in mercy, for his great love wherewith he loved us,"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_04_19",
+    "date": "04-19",
+    "reference": {
+      "fr": "Éphésiens 2:5",
+      "en": "Ephesians 2:5"
+    },
+    "text": {
+      "fr": "nous qui étions morts par nos offenses, nous a rendus à la vie avec Christ (c'est par grâce que vous êtes sauvés).",
+      "en": "Even when we were dead in sins, hath quickened us together with Christ, (by grace ye are saved;)"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_04_20",
+    "date": "04-20",
+    "reference": {
+      "fr": "Colossiens 3:1",
+      "en": "Colossians 3:1"
+    },
+    "text": {
+      "fr": "Si donc vous êtes ressuscités avec Christ, cherchez les choses d'en haut, où Christ est assis à la droite de Dieu.",
+      "en": "If ye then be risen with Christ, seek those things which are above, where Christ sitteth on the right hand of God."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_04_21",
+    "date": "04-21",
+    "reference": {
+      "fr": "Psaume 16:8",
+      "en": "Psalm 16:8"
+    },
+    "text": {
+      "fr": "J'ai constamment l'Éternel sous mes yeux; Quand il est à ma droite, je ne chancelle pas.",
+      "en": "I have set the LORD always before me: because he is at my right hand, I shall not be moved."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_04_22",
+    "date": "04-22",
+    "reference": {
+      "fr": "Psaume 16:11",
+      "en": "Psalm 16:11"
+    },
+    "text": {
+      "fr": "Tu me feras connaître le sentier de la vie; Il y a d'abondantes joies devant ta face, Des délices éternelles à ta droite.",
+      "en": "Thou wilt shew me the path of life: in thy presence is fulness of joy; at thy right hand there are pleasures for evermore."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_04_23",
+    "date": "04-23",
+    "reference": {
+      "fr": "Psaume 23:2",
+      "en": "Psalm 23:2"
+    },
+    "text": {
+      "fr": "Il me fait reposer dans de verts pâturages, Il me dirige près des eaux paisibles.",
+      "en": "He maketh me to lie down in green pastures: he leadeth me beside the still waters."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_04_24",
+    "date": "04-24",
+    "reference": {
+      "fr": "Psaume 23:3",
+      "en": "Psalm 23:3"
+    },
+    "text": {
+      "fr": "Il restaure mon âme, Il me conduit dans les sentiers de la justice, A cause de son nom.",
+      "en": "He restoreth my soul: he leadeth me in the paths of righteousness for his name's sake."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_04_25",
+    "date": "04-25",
+    "reference": {
+      "fr": "Psaume 23:5",
+      "en": "Psalm 23:5"
+    },
+    "text": {
+      "fr": "Tu dresses devant moi une table, En face de mes adversaires; Tu oins d'huile ma tête, Et ma coupe déborde.",
+      "en": "Thou preparest a table before me in the presence of mine enemies: thou anointest my head with oil; my cup runneth over."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_04_26",
+    "date": "04-26",
+    "reference": {
+      "fr": "Psaume 25:4",
+      "en": "Psalm 25:4"
+    },
+    "text": {
+      "fr": "Éternel! fais-moi connaître tes voies, Enseigne-moi tes sentiers.",
+      "en": "Shew me thy ways, O LORD; teach me thy paths."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_04_27",
+    "date": "04-27",
+    "reference": {
+      "fr": "Psaume 25:5",
+      "en": "Psalm 25:5"
+    },
+    "text": {
+      "fr": "Conduis-moi dans ta vérité, et instruis-moi; Car tu es le Dieu de mon salut, Tu es toujours mon espérance.",
+      "en": "Lead me in thy truth, and teach me: for thou art the God of my salvation; on thee do I wait all the day."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_04_28",
+    "date": "04-28",
+    "reference": {
+      "fr": "Psaume 29:11",
+      "en": "Psalm 29:11"
+    },
+    "text": {
+      "fr": "L'Éternel donne la force à son peuple; L'Éternel bénit son peuple et le rend heureux.",
+      "en": "The LORD will give strength unto his people; the LORD will bless his people with peace."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_04_29",
+    "date": "04-29",
+    "reference": {
+      "fr": "Psaume 31:24",
+      "en": "Psalm 31:24"
+    },
+    "text": {
+      "fr": "Fortifiez-vous et que votre cœur s'affermisse, Vous tous qui espérez en l'Éternel!",
+      "en": "Be of good courage, and he shall strengthen your heart, all ye that hope in the LORD."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_04_30",
+    "date": "04-30",
+    "reference": {
+      "fr": "Psaume 32:8",
+      "en": "Psalm 32:8"
+    },
+    "text": {
+      "fr": "Je t'instruirai et te montrerai la voie que tu dois suivre; Je te conseillerai, j'aurai le regard sur toi.",
+      "en": "I will instruct thee and teach thee in the way which thou shalt go: I will guide thee with mine eye."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_05_01",
+    "date": "05-01",
+    "reference": {
+      "fr": "Psaume 33:4",
+      "en": "Psalm 33:4"
+    },
+    "text": {
+      "fr": "Car la parole de l'Éternel est droite, Et toutes ses œuvres s'accomplissent avec fidélité;",
+      "en": "For the word of the LORD is right; and all his works are done in truth."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_05_02",
+    "date": "05-02",
+    "reference": {
+      "fr": "Psaume 33:5",
+      "en": "Psalm 33:5"
+    },
+    "text": {
+      "fr": "Il aime la justice et la droiture; La bonté de l'Éternel remplit la terre.",
+      "en": "He loveth righteousness and judgment: the earth is full of the goodness of the LORD."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_05_03",
+    "date": "05-03",
+    "reference": {
+      "fr": "Psaume 37:3",
+      "en": "Psalm 37:3"
+    },
+    "text": {
+      "fr": "Confie-toi en l'Éternel, et pratique le bien; Aie le pays pour demeure et la fidélité pour pâture.",
+      "en": "Trust in the LORD, and do good; so shalt thou dwell in the land, and verily thou shalt be fed."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_05_04",
+    "date": "05-04",
+    "reference": {
+      "fr": "Psaume 37:23",
+      "en": "Psalm 37:23"
+    },
+    "text": {
+      "fr": "L'Éternel affermit les pas de l'homme, Et il prend plaisir à sa voie.",
+      "en": "The steps of a good man are ordered by the LORD: and he delighteth in his way."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_05_05",
+    "date": "05-05",
+    "reference": {
+      "fr": "Psaume 37:25",
+      "en": "Psalm 37:25"
+    },
+    "text": {
+      "fr": "J'ai été jeune, j'ai vieilli; Et je n'ai point vu le juste abandonné, Ni sa postérité mendiant son pain.",
+      "en": "I have been young, and now am old; yet have I not seen the righteous forsaken, nor his seed begging bread."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_05_06",
+    "date": "05-06",
+    "reference": {
+      "fr": "Psaume 73:26",
+      "en": "Psalm 73:26"
+    },
+    "text": {
+      "fr": "Ma chair et mon cœur peuvent se consumer: Dieu sera toujours le rocher de mon cœur et mon partage.",
+      "en": "My flesh and my heart faileth: but God is the strength of my heart, and my portion for ever."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_05_07",
+    "date": "05-07",
+    "reference": {
+      "fr": "Psaume 86:5",
+      "en": "Psalm 86:5"
+    },
+    "text": {
+      "fr": "Car tu es bon, Seigneur, tu pardonnes, Tu es plein d'amour pour tous ceux qui t'invoquent.",
+      "en": "For thou, Lord, art good, and ready to forgive; and plenteous in mercy unto all them that call upon thee."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_05_08",
+    "date": "05-08",
+    "reference": {
+      "fr": "Psaume 86:11",
+      "en": "Psalm 86:11"
+    },
+    "text": {
+      "fr": "Enseigne-moi tes voies, ô Éternel! Je marcherai dans ta fidélité. Dispose mon cœur à la crainte de ton nom.",
+      "en": "Teach me thy way, O LORD; I will walk in thy truth: unite my heart to fear thy name."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_05_09",
+    "date": "05-09",
+    "reference": {
+      "fr": "Psaume 90:12",
+      "en": "Psalm 90:12"
+    },
+    "text": {
+      "fr": "Enseigne-nous à bien compter nos jours, Afin que nous appliquions notre cœur à la sagesse.",
+      "en": "So teach us to number our days, that we may apply our hearts unto wisdom."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_05_10",
+    "date": "05-10",
+    "reference": {
+      "fr": "Psaume 91:4",
+      "en": "Psalm 91:4"
+    },
+    "text": {
+      "fr": "Il te couvrira de ses plumes, Et tu trouveras un refuge sous ses ailes; Sa fidélité est un bouclier et une cuirasse.",
+      "en": "He shall cover thee with his feathers, and under his wings shalt thou trust: his truth shall be thy shield and buckler."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_05_11",
+    "date": "05-11",
+    "reference": {
+      "fr": "Psaume 96:1",
+      "en": "Psalm 96:1"
+    },
+    "text": {
+      "fr": "Chantez à l'Éternel un cantique nouveau! Chantez à l'Éternel, vous tous, habitants de la terre!",
+      "en": "O sing unto the LORD a new song: sing unto the LORD, all the earth."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_05_12",
+    "date": "05-12",
+    "reference": {
+      "fr": "Psaume 100:2",
+      "en": "Psalm 100:2"
+    },
+    "text": {
+      "fr": "Servez l'Éternel, avec joie, Venez avec allégresse en sa présence!",
+      "en": "Serve the LORD with gladness: come before his presence with singing."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_05_13",
+    "date": "05-13",
+    "reference": {
+      "fr": "Psaume 103:8",
+      "en": "Psalm 103:8"
+    },
+    "text": {
+      "fr": "L'Éternel est miséricordieux et compatissant, Lent à la colère et riche en bonté.",
+      "en": "The LORD is merciful and gracious, slow to anger, and plenteous in mercy."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_05_14",
+    "date": "05-14",
+    "reference": {
+      "fr": "Psaume 103:12",
+      "en": "Psalm 103:12"
+    },
+    "text": {
+      "fr": "Autant l'orient est éloigné de l'occident, Autant il éloigne de nous nos transgressions.",
+      "en": "As far as the east is from the west, so far hath he removed our transgressions from us."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_05_15",
+    "date": "05-15",
+    "reference": {
+      "fr": "Psaume 103:13",
+      "en": "Psalm 103:13"
+    },
+    "text": {
+      "fr": "Comme un père a compassion de ses enfants, L'Éternel a compassion de ceux qui le craignent.",
+      "en": "Like as a father pitieth his children, so the LORD pitieth them that fear him."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_05_16",
+    "date": "05-16",
+    "reference": {
+      "fr": "Psaume 103:20",
+      "en": "Psalm 103:20"
+    },
+    "text": {
+      "fr": "Bénissez l'Éternel, vous ses anges, Qui êtes puissants en force, et qui exécutez ses ordres, En obéissant à la voix de sa parole!",
+      "en": "Bless the LORD, ye his angels, that excel in strength, that do his commandments, hearkening unto the voice of his word."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_05_17",
+    "date": "05-17",
+    "reference": {
+      "fr": "Psaume 107:1",
+      "en": "Psalm 107:1"
+    },
+    "text": {
+      "fr": "Louez l'Éternel, car il est bon, Car sa miséricorde dure à toujours!",
+      "en": "O give thanks unto the LORD, for he is good: for his mercy endureth for ever."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_05_18",
+    "date": "05-18",
+    "reference": {
+      "fr": "Psaume 116:1",
+      "en": "Psalm 116:1"
+    },
+    "text": {
+      "fr": "J'aime l'Éternel, car il entend Ma voix, mes supplications;",
+      "en": "I love the LORD, because he hath heard my voice and my supplications."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_05_19",
+    "date": "05-19",
+    "reference": {
+      "fr": "Psaume 117:1",
+      "en": "Psalm 117:1"
+    },
+    "text": {
+      "fr": "Louez l'Éternel, vous toutes les nations, Célébrez-le, vous tous les peuples!",
+      "en": "O praise the LORD, all ye nations: praise him, all ye people."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_05_20",
+    "date": "05-20",
+    "reference": {
+      "fr": "Psaume 117:2",
+      "en": "Psalm 117:2"
+    },
+    "text": {
+      "fr": "Car sa bonté pour nous est grande, Et sa fidélité dure à toujours. Louez l'Éternel!",
+      "en": "For his merciful kindness is great toward us: and the truth of the LORD endureth for ever. Praise ye the LORD."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_05_21",
+    "date": "05-21",
+    "reference": {
+      "fr": "Psaume 118:8",
+      "en": "Psalm 118:8"
+    },
+    "text": {
+      "fr": "Mieux vaut chercher un refuge en l'Éternel Que de se confier à l'homme;",
+      "en": "It is better to trust in the LORD than to put confidence in man."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_05_22",
+    "date": "05-22",
+    "reference": {
+      "fr": "Psaume 118:14",
+      "en": "Psalm 118:14"
+    },
+    "text": {
+      "fr": "L'Éternel est ma force et le sujet de mes louanges; C'est lui qui m'a sauvé.",
+      "en": "The LORD is my strength and song, and is become my salvation."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_05_23",
+    "date": "05-23",
+    "reference": {
+      "fr": "Psaume 118:28",
+      "en": "Psalm 118:28"
+    },
+    "text": {
+      "fr": "Tu es mon Dieu, et je te louerai; Mon Dieu! je t'exalterai.",
+      "en": "Thou art my God, and I will praise thee: thou art my God, I will exalt thee."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_05_24",
+    "date": "05-24",
+    "reference": {
+      "fr": "Psaume 118:29",
+      "en": "Psalm 118:29"
+    },
+    "text": {
+      "fr": "Louez l'Éternel, car il est bon, Car sa miséricorde dure à toujours!",
+      "en": "O give thanks unto the LORD; for he is good: for his mercy endureth for ever."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_05_25",
+    "date": "05-25",
+    "reference": {
+      "fr": "Psaume 119:1",
+      "en": "Psalm 119:1"
+    },
+    "text": {
+      "fr": "Heureux ceux qui sont intègres dans leur voie, Qui marchent selon la loi de l'Éternel!",
+      "en": "Blessed are the undefiled in the way, who walk in the law of the LORD."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_05_26",
+    "date": "05-26",
+    "reference": {
+      "fr": "Psaume 119:9",
+      "en": "Psalm 119:9"
+    },
+    "text": {
+      "fr": "Comment le jeune homme rendra-t-il pur son sentier? En se dirigeant d'après ta parole.",
+      "en": "Wherewithal shall a young man cleanse his way? by taking heed thereto according to thy word."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_05_27",
+    "date": "05-27",
+    "reference": {
+      "fr": "Psaume 119:18",
+      "en": "Psalm 119:18"
+    },
+    "text": {
+      "fr": "Ouvre mes yeux, pour que je contemple Les merveilles de ta loi!",
+      "en": "Open thou mine eyes, that I may behold wondrous things out of thy law."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_05_28",
+    "date": "05-28",
+    "reference": {
+      "fr": "Psaume 119:50",
+      "en": "Psalm 119:50"
+    },
+    "text": {
+      "fr": "C'est ma consolation dans ma misère, Car ta promesse me rend la vie.",
+      "en": "This is my comfort in my affliction: for thy word hath quickened me."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_05_29",
+    "date": "05-29",
+    "reference": {
+      "fr": "Psaume 119:103",
+      "en": "Psalm 119:103"
+    },
+    "text": {
+      "fr": "Que tes paroles sont douces à mon palais, Plus que le miel à ma bouche!",
+      "en": "How sweet are thy words unto my taste! yea, sweeter than honey to my mouth!"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_05_30",
+    "date": "05-30",
+    "reference": {
+      "fr": "Psaume 119:114",
+      "en": "Psalm 119:114"
+    },
+    "text": {
+      "fr": "Tu es mon asile et mon bouclier; J'espère en ta promesse.",
+      "en": "Thou art my hiding place and my shield: I hope in thy word."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_05_31",
+    "date": "05-31",
+    "reference": {
+      "fr": "Psaume 119:130",
+      "en": "Psalm 119:130"
+    },
+    "text": {
+      "fr": "La révélation de tes paroles éclaire, Elle donne de l'intelligence aux simples.",
+      "en": "The entrance of thy words giveth light; it giveth understanding unto the simple."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_06_01",
+    "date": "06-01",
+    "reference": {
+      "fr": "Psaume 119:133",
+      "en": "Psalm 119:133"
+    },
+    "text": {
+      "fr": "Affermis mes pas dans ta parole, Et ne laisse aucune iniquité dominer sur moi!",
+      "en": "Order my steps in thy word: and let not any iniquity have dominion over me."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_06_02",
+    "date": "06-02",
+    "reference": {
+      "fr": "Psaume 119:135",
+      "en": "Psalm 119:135"
+    },
+    "text": {
+      "fr": "Fais luire ta face sur ton serviteur, Et enseigne-moi tes statuts!",
+      "en": "Make thy face to shine upon thy servant; and teach me thy statutes."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_06_03",
+    "date": "06-03",
+    "reference": {
+      "fr": "Psaume 119:165",
+      "en": "Psalm 119:165"
+    },
+    "text": {
+      "fr": "Il y a beaucoup de paix pour ceux qui aiment ta loi, Et il ne leur arrive aucun malheur.",
+      "en": "Great peace have they which love thy law: and nothing shall offend them."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_06_04",
+    "date": "06-04",
+    "reference": {
+      "fr": "Psaume 121:3",
+      "en": "Psalm 121:3"
+    },
+    "text": {
+      "fr": "Il ne permettra point que ton pied chancelle; Celui qui te garde ne sommeillera point.",
+      "en": "He will not suffer thy foot to be moved: he that keepeth thee will not slumber."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_06_05",
+    "date": "06-05",
+    "reference": {
+      "fr": "Psaume 121:4",
+      "en": "Psalm 121:4"
+    },
+    "text": {
+      "fr": "Voici, il ne sommeille ni ne dort, Celui qui garde Israël.",
+      "en": "Behold, he that keepeth Israel shall neither slumber nor sleep."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_06_06",
+    "date": "06-06",
+    "reference": {
+      "fr": "Psaume 121:5",
+      "en": "Psalm 121:5"
+    },
+    "text": {
+      "fr": "L'Éternel est celui qui te garde, L'Éternel est ton ombre à ta main droite.",
+      "en": "The LORD is thy keeper: the LORD is thy shade upon thy right hand."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_06_07",
+    "date": "06-07",
+    "reference": {
+      "fr": "Psaume 121:7",
+      "en": "Psalm 121:7"
+    },
+    "text": {
+      "fr": "L'Éternel te gardera de tout mal, Il gardera ton âme;",
+      "en": "The LORD shall preserve thee from all evil: he shall preserve thy soul."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_06_08",
+    "date": "06-08",
+    "reference": {
+      "fr": "Psaume 121:8",
+      "en": "Psalm 121:8"
+    },
+    "text": {
+      "fr": "L'Éternel gardera ton départ et ton arrivée, Dès maintenant et à jamais.",
+      "en": "The LORD shall preserve thy going out and thy coming in from this time forth, and even for evermore."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_06_09",
+    "date": "06-09",
+    "reference": {
+      "fr": "Psaume 126:3",
+      "en": "Psalm 126:3"
+    },
+    "text": {
+      "fr": "L'Éternel a fait pour nous de grandes choses; Nous sommes dans la joie.",
+      "en": "The LORD hath done great things for us; whereof we are glad."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_06_10",
+    "date": "06-10",
+    "reference": {
+      "fr": "Psaume 136:26",
+      "en": "Psalm 136:26"
+    },
+    "text": {
+      "fr": "Louez le Dieu des cieux, Car sa miséricorde dure à toujours!",
+      "en": "O give thanks unto the God of heaven: for his mercy endureth for ever."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_06_11",
+    "date": "06-11",
+    "reference": {
+      "fr": "Psaume 138:8",
+      "en": "Psalm 138:8"
+    },
+    "text": {
+      "fr": "L'Éternel agira en ma faveur. Éternel, ta bonté dure toujours, N'abandonne pas les œuvres de tes mains!",
+      "en": "The LORD will perfect that which concerneth me: thy mercy, O LORD, endureth for ever: forsake not the works of thine own hands."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_06_12",
+    "date": "06-12",
+    "reference": {
+      "fr": "Psaume 139:23",
+      "en": "Psalm 139:23"
+    },
+    "text": {
+      "fr": "Sonde-moi, ô Dieu, et connais mon cœur! Éprouve-moi, et connais mes pensées!",
+      "en": "Search me, O God, and know my heart: try me, and know my thoughts:"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_06_13",
+    "date": "06-13",
+    "reference": {
+      "fr": "Psaume 143:10",
+      "en": "Psalm 143:10"
+    },
+    "text": {
+      "fr": "Enseigne-moi à faire ta volonté! Car tu es mon Dieu. Que ton bon esprit me conduise sur la voie droite!",
+      "en": "Teach me to do thy will; for thou art my God: thy spirit is good; lead me into the land of uprightness."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_06_14",
+    "date": "06-14",
+    "reference": {
+      "fr": "Psaume 145:3",
+      "en": "Psalm 145:3"
+    },
+    "text": {
+      "fr": "L'Éternel est grand et très digne de louange, Et sa grandeur est insondable.",
+      "en": "Great is the LORD, and greatly to be praised; and his greatness is unsearchable."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_06_15",
+    "date": "06-15",
+    "reference": {
+      "fr": "Psaume 145:8",
+      "en": "Psalm 145:8"
+    },
+    "text": {
+      "fr": "L'Éternel est miséricordieux et compatissant, Lent à la colère et plein de bonté.",
+      "en": "The LORD is gracious, and full of compassion; slow to anger, and of great mercy."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_06_16",
+    "date": "06-16",
+    "reference": {
+      "fr": "Psaume 145:9",
+      "en": "Psalm 145:9"
+    },
+    "text": {
+      "fr": "L'Éternel est bon envers tous, Et ses compassions s'étendent sur toutes ses œuvres.",
+      "en": "The LORD is good to all: and his tender mercies are over all his works."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_06_17",
+    "date": "06-17",
+    "reference": {
+      "fr": "Psaume 145:13",
+      "en": "Psalm 145:13"
+    },
+    "text": {
+      "fr": "Ton règne est un règne de tous les siècles, Et ta domination subsiste dans tous les âges.",
+      "en": "Thy kingdom is an everlasting kingdom, and thy dominion endureth throughout all generations."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_06_18",
+    "date": "06-18",
+    "reference": {
+      "fr": "Psaume 145:14",
+      "en": "Psalm 145:14"
+    },
+    "text": {
+      "fr": "L'Éternel soutient tous ceux qui tombent, Et il redresse tous ceux qui sont courbés.",
+      "en": "The LORD upholdeth all that fall, and raiseth up all those that be bowed down."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_06_19",
+    "date": "06-19",
+    "reference": {
+      "fr": "Psaume 145:17",
+      "en": "Psalm 145:17"
+    },
+    "text": {
+      "fr": "L'Éternel est juste dans toutes ses voies, Et miséricordieux dans toutes ses œuvres.",
+      "en": "The LORD is righteous in all his ways, and holy in all his works."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_06_20",
+    "date": "06-20",
+    "reference": {
+      "fr": "Psaume 147:3",
+      "en": "Psalm 147:3"
+    },
+    "text": {
+      "fr": "Il guérit ceux qui ont le cœur brisé, Et il panse leurs blessures.",
+      "en": "He healeth the broken in heart, and bindeth up their wounds."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_06_21",
+    "date": "06-21",
+    "reference": {
+      "fr": "Psaume 147:5",
+      "en": "Psalm 147:5"
+    },
+    "text": {
+      "fr": "Notre Seigneur est grand, puissant par sa force, Son intelligence n'a point de limite.",
+      "en": "Great is our Lord, and of great power: his understanding is infinite."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_06_22",
+    "date": "06-22",
+    "reference": {
+      "fr": "Psaume 149:4",
+      "en": "Psalm 149:4"
+    },
+    "text": {
+      "fr": "Car l'Éternel prend plaisir à son peuple, Il glorifie les malheureux en les sauvant.",
+      "en": "For the LORD taketh pleasure in his people: he will beautify the meek with salvation."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_06_23",
+    "date": "06-23",
+    "reference": {
+      "fr": "Psaume 150:1",
+      "en": "Psalm 150:1"
+    },
+    "text": {
+      "fr": "Louez l'Éternel! Louez Dieu dans son sanctuaire!",
+      "en": "Praise ye the LORD. Praise God in his sanctuary: praise him in the firmament of his power."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_06_24",
+    "date": "06-24",
+    "reference": {
+      "fr": "Psaume 150:2",
+      "en": "Psalm 150:2"
+    },
+    "text": {
+      "fr": "Louez-le pour ses hauts faits! Louez-le selon l'immensité de sa grandeur!",
+      "en": "Praise him for his mighty acts: praise him according to his excellent greatness."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_06_25",
+    "date": "06-25",
+    "reference": {
+      "fr": "Proverbes 1:7",
+      "en": "Proverbs 1:7"
+    },
+    "text": {
+      "fr": "La crainte de l'Éternel est le commencement de la science; Les insensés méprisent la sagesse et l'instruction.",
+      "en": "The fear of the LORD is the beginning of knowledge: but fools despise wisdom and instruction."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_06_26",
+    "date": "06-26",
+    "reference": {
+      "fr": "Proverbes 2:6",
+      "en": "Proverbs 2:6"
+    },
+    "text": {
+      "fr": "Car l'Éternel donne la sagesse; De sa bouche sortent la connaissance et l'intelligence.",
+      "en": "For the LORD giveth wisdom: out of his mouth cometh knowledge and understanding."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_06_27",
+    "date": "06-27",
+    "reference": {
+      "fr": "Proverbes 3:3",
+      "en": "Proverbs 3:3"
+    },
+    "text": {
+      "fr": "Que la bonté et la fidélité ne t'abandonnent pas; Lie-les à ton cou, écris-les sur la table de ton cœur.",
+      "en": "Let not mercy and truth forsake thee: bind them about thy neck; write them upon the table of thine heart:"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_06_28",
+    "date": "06-28",
+    "reference": {
+      "fr": "Proverbes 3:7",
+      "en": "Proverbs 3:7"
+    },
+    "text": {
+      "fr": "Ne sois point sage à tes propres yeux, Crains l'Éternel, et détourne-toi du mal:",
+      "en": "Be not wise in thine own eyes: fear the LORD, and depart from evil."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_06_29",
+    "date": "06-29",
+    "reference": {
+      "fr": "Proverbes 3:9",
+      "en": "Proverbs 3:9"
+    },
+    "text": {
+      "fr": "Honore l'Éternel avec tes biens, Et avec les prémices de tout ton revenu:",
+      "en": "Honour the LORD with thy substance, and with the firstfruits of all thine increase:"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_06_30",
+    "date": "06-30",
+    "reference": {
+      "fr": "Proverbes 4:18",
+      "en": "Proverbs 4:18"
+    },
+    "text": {
+      "fr": "Le sentier des justes est comme la lumière resplendissante, Dont l'éclat va croissant jusqu'au milieu du jour.",
+      "en": "But the path of the just is as the shining light, that shineth more and more unto the perfect day."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_07_01",
+    "date": "07-01",
+    "reference": {
+      "fr": "Proverbes 4:20",
+      "en": "Proverbs 4:20"
+    },
+    "text": {
+      "fr": "Mon fils, sois attentif à mes paroles, Prête l'oreille à mes discours.",
+      "en": "My son, attend to my words; incline thine ear unto my sayings."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_07_02",
+    "date": "07-02",
+    "reference": {
+      "fr": "Proverbes 8:17",
+      "en": "Proverbs 8:17"
+    },
+    "text": {
+      "fr": "J'aime ceux qui m'aiment, Et ceux qui me cherchent me trouvent.",
+      "en": "I love them that love me; and those that seek me early shall find me."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_07_03",
+    "date": "07-03",
+    "reference": {
+      "fr": "Proverbes 8:35",
+      "en": "Proverbs 8:35"
+    },
+    "text": {
+      "fr": "Car celui qui me trouve a trouvé la vie, Et il obtient la faveur de l'Éternel.",
+      "en": "For whoso findeth me findeth life, and shall obtain favour of the LORD."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_07_04",
+    "date": "07-04",
+    "reference": {
+      "fr": "Proverbes 9:10",
+      "en": "Proverbs 9:10"
+    },
+    "text": {
+      "fr": "Le commencement de la sagesse, c'est la crainte de l'Éternel; Et la science des saints, c'est l'intelligence.",
+      "en": "The fear of the LORD is the beginning of wisdom: and the knowledge of the holy is understanding."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_07_05",
+    "date": "07-05",
+    "reference": {
+      "fr": "Proverbes 10:9",
+      "en": "Proverbs 10:9"
+    },
+    "text": {
+      "fr": "Celui qui marche dans l'intégrité marche avec assurance, Mais celui qui prend des voies tortueuses sera découvert.",
+      "en": "He that walketh uprightly walketh surely: but he that perverteth his ways shall be known."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_07_06",
+    "date": "07-06",
+    "reference": {
+      "fr": "Proverbes 10:12",
+      "en": "Proverbs 10:12"
+    },
+    "text": {
+      "fr": "La haine excite des querelles, Mais l'amour couvre toutes les fautes.",
+      "en": "Hatred stirreth up strifes: but love covereth all sins."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_07_07",
+    "date": "07-07",
+    "reference": {
+      "fr": "Proverbes 11:2",
+      "en": "Proverbs 11:2"
+    },
+    "text": {
+      "fr": "Quand vient l'orgueil, vient aussi l'ignominie; Mais la sagesse est avec les humbles.",
+      "en": "When pride cometh, then cometh shame: but with the lowly is wisdom."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_07_08",
+    "date": "07-08",
+    "reference": {
+      "fr": "Proverbes 11:25",
+      "en": "Proverbs 11:25"
+    },
+    "text": {
+      "fr": "L'âme bienfaisante sera rassasiée, Et celui qui arrose sera lui-même arrosé.",
+      "en": "The liberal soul shall be made fat: and he that watereth shall be watered also himself."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_07_09",
+    "date": "07-09",
+    "reference": {
+      "fr": "Proverbes 12:15",
+      "en": "Proverbs 12:15"
+    },
+    "text": {
+      "fr": "La voie de l'insensé est droite à ses yeux, Mais celui qui écoute les conseils est sage.",
+      "en": "The way of a fool is right in his own eyes: but he that hearkeneth unto counsel is wise."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_07_10",
+    "date": "07-10",
+    "reference": {
+      "fr": "Proverbes 12:25",
+      "en": "Proverbs 12:25"
+    },
+    "text": {
+      "fr": "L'inquiétude dans le cœur de l'homme l'abat, Mais une bonne parole le réjouit.",
+      "en": "Heaviness in the heart of man maketh it stoop: but a good word maketh it glad."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_07_11",
+    "date": "07-11",
+    "reference": {
+      "fr": "Proverbes 13:10",
+      "en": "Proverbs 13:10"
+    },
+    "text": {
+      "fr": "C'est seulement par orgueil qu'on excite des querelles, Mais la sagesse est avec ceux qui écoutent les conseils.",
+      "en": "Only by pride cometh contention: but with the well advised is wisdom."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_07_12",
+    "date": "07-12",
+    "reference": {
+      "fr": "Proverbes 13:20",
+      "en": "Proverbs 13:20"
+    },
+    "text": {
+      "fr": "Celui qui fréquente les sages devient sage, Mais celui qui se plaît avec les insensés s'en trouve mal.",
+      "en": "He that walketh with wise men shall be wise: but a companion of fools shall be destroyed."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_07_13",
+    "date": "07-13",
+    "reference": {
+      "fr": "Proverbes 14:26",
+      "en": "Proverbs 14:26"
+    },
+    "text": {
+      "fr": "Celui qui craint l'Éternel possède un appui ferme, Et ses enfants ont un refuge auprès de lui.",
+      "en": "In the fear of the LORD is strong confidence: and his children shall have a place of refuge."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_07_14",
+    "date": "07-14",
+    "reference": {
+      "fr": "Proverbes 14:29",
+      "en": "Proverbs 14:29"
+    },
+    "text": {
+      "fr": "Celui qui est lent à la colère a une grande intelligence, Mais celui qui est prompt à s'emporter proclame sa folie.",
+      "en": "He that is slow to wrath is of great understanding: but he that is hasty of spirit exalteth folly."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_07_15",
+    "date": "07-15",
+    "reference": {
+      "fr": "Proverbes 15:1",
+      "en": "Proverbs 15:1"
+    },
+    "text": {
+      "fr": "Une réponse douce calme la fureur, Mais une parole dure excite la colère.",
+      "en": "A soft answer turneth away wrath: but grievous words stir up anger."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_07_16",
+    "date": "07-16",
+    "reference": {
+      "fr": "Proverbes 15:3",
+      "en": "Proverbs 15:3"
+    },
+    "text": {
+      "fr": "Les yeux de l'Éternel sont en tout lieu, Observant les méchants et les bons.",
+      "en": "The eyes of the LORD are in every place, beholding the evil and the good."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_07_17",
+    "date": "07-17",
+    "reference": {
+      "fr": "Proverbes 15:13",
+      "en": "Proverbs 15:13"
+    },
+    "text": {
+      "fr": "Un cœur joyeux rend le visage serein; Mais quand le cœur est triste, l'esprit est abattu.",
+      "en": "A merry heart maketh a cheerful countenance: but by sorrow of the heart the spirit is broken."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_07_18",
+    "date": "07-18",
+    "reference": {
+      "fr": "Proverbes 15:23",
+      "en": "Proverbs 15:23"
+    },
+    "text": {
+      "fr": "On éprouve de la joie à donner une réponse de sa bouche; Et combien est agréable une parole dite à propos!",
+      "en": "A man hath joy by the answer of his mouth: and a word spoken in due season, how good is it!"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_07_19",
+    "date": "07-19",
+    "reference": {
+      "fr": "Proverbes 16:7",
+      "en": "Proverbs 16:7"
+    },
+    "text": {
+      "fr": "Quand l'Éternel approuve les voies d'un homme, Il dispose favorablement à son égard même ses ennemis.",
+      "en": "When a man's ways please the LORD, he maketh even his enemies to be at peace with him."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_07_20",
+    "date": "07-20",
+    "reference": {
+      "fr": "Proverbes 16:9",
+      "en": "Proverbs 16:9"
+    },
+    "text": {
+      "fr": "Le cœur de l'homme médite sa voie, Mais c'est l'Éternel qui dirige ses pas.",
+      "en": "A man's heart deviseth his way: but the LORD directeth his steps."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_07_21",
+    "date": "07-21",
+    "reference": {
+      "fr": "Proverbes 16:18",
+      "en": "Proverbs 16:18"
+    },
+    "text": {
+      "fr": "L'arrogance précède la ruine, Et l'orgueil précède la chute.",
+      "en": "Pride goeth before destruction, and an haughty spirit before a fall."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_07_22",
+    "date": "07-22",
+    "reference": {
+      "fr": "Proverbes 16:24",
+      "en": "Proverbs 16:24"
+    },
+    "text": {
+      "fr": "Les paroles agréables sont un rayon de miel, Douces pour l'âme et salutaires pour le corps.",
+      "en": "Pleasant words are as an honeycomb, sweet to the soul, and health to the bones."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_07_23",
+    "date": "07-23",
+    "reference": {
+      "fr": "Proverbes 16:32",
+      "en": "Proverbs 16:32"
+    },
+    "text": {
+      "fr": "Celui qui est lent à la colère vaut mieux qu'un héros, Et celui qui est maître de lui-même, que celui qui prend des villes.",
+      "en": "He that is slow to anger is better than the mighty; and he that ruleth his spirit than he that taketh a city."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_07_24",
+    "date": "07-24",
+    "reference": {
+      "fr": "Proverbes 17:9",
+      "en": "Proverbs 17:9"
+    },
+    "text": {
+      "fr": "Celui qui couvre une faute cherche l'amour, Et celui qui la rappelle dans ses discours divise les amis.",
+      "en": "He that covereth a transgression seeketh love; but he that repeateth a matter separateth very friends."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_07_25",
+    "date": "07-25",
+    "reference": {
+      "fr": "Proverbes 17:17",
+      "en": "Proverbs 17:17"
+    },
+    "text": {
+      "fr": "L'ami aime en tout temps, Et dans le malheur il se montre un frère.",
+      "en": "A friend loveth at all times, and a brother is born for adversity."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_07_26",
+    "date": "07-26",
+    "reference": {
+      "fr": "Proverbes 17:22",
+      "en": "Proverbs 17:22"
+    },
+    "text": {
+      "fr": "Un cœur joyeux est un bon remède, Mais un esprit abattu dessèche les os.",
+      "en": "A merry heart doeth good like a medicine: but a broken spirit drieth the bones."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_07_27",
+    "date": "07-27",
+    "reference": {
+      "fr": "Proverbes 18:24",
+      "en": "Proverbs 18:24"
+    },
+    "text": {
+      "fr": "Celui qui a beaucoup d'amis les a pour son malheur, Mais il est tel ami plus attaché qu'un frère.",
+      "en": "A man that hath friends must shew himself friendly: and there is a friend that sticketh closer than a brother."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_07_28",
+    "date": "07-28",
+    "reference": {
+      "fr": "Proverbes 19:17",
+      "en": "Proverbs 19:17"
+    },
+    "text": {
+      "fr": "Celui qui a pitié du pauvre prête à l'Éternel, Qui lui rendra selon son œuvre.",
+      "en": "He that hath pity upon the poor lendeth unto the LORD; and that which he hath given will he pay him again."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_07_29",
+    "date": "07-29",
+    "reference": {
+      "fr": "Proverbes 19:21",
+      "en": "Proverbs 19:21"
+    },
+    "text": {
+      "fr": "Il y a dans le cœur de l'homme beaucoup de projets, Mais c'est le dessein de l'Éternel qui s'accomplit.",
+      "en": "There are many devices in a man's heart; nevertheless the counsel of the LORD, that shall stand."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_07_30",
+    "date": "07-30",
+    "reference": {
+      "fr": "Proverbes 20:7",
+      "en": "Proverbs 20:7"
+    },
+    "text": {
+      "fr": "Le juste marche dans son intégrité; Heureux ses enfants après lui!",
+      "en": "The just man walketh in his integrity: his children are blessed after him."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_07_31",
+    "date": "07-31",
+    "reference": {
+      "fr": "Proverbes 21:3",
+      "en": "Proverbs 21:3"
+    },
+    "text": {
+      "fr": "La pratique de la justice et de l'équité, Voilà ce que l'Éternel préfère aux sacrifices.",
+      "en": "To do justice and judgment is more acceptable to the LORD than sacrifice."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_08_01",
+    "date": "08-01",
+    "reference": {
+      "fr": "Proverbes 21:21",
+      "en": "Proverbs 21:21"
+    },
+    "text": {
+      "fr": "Celui qui poursuit la justice et la bonté Trouve la vie, la justice et la gloire.",
+      "en": "He that followeth after righteousness and mercy findeth life, righteousness, and honour."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_08_02",
+    "date": "08-02",
+    "reference": {
+      "fr": "Proverbes 22:1",
+      "en": "Proverbs 22:1"
+    },
+    "text": {
+      "fr": "La réputation est préférable à de grandes richesses, Et la grâce vaut mieux que l'argent et que l'or.",
+      "en": "A good name is rather to be chosen than great riches, and loving favour rather than silver and gold."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_08_03",
+    "date": "08-03",
+    "reference": {
+      "fr": "Proverbes 22:9",
+      "en": "Proverbs 22:9"
+    },
+    "text": {
+      "fr": "L'homme dont le regard est bienveillant sera béni, Parce qu'il donne de son pain au pauvre.",
+      "en": "He that hath a bountiful eye shall be blessed; for he giveth of his bread to the poor."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_08_04",
+    "date": "08-04",
+    "reference": {
+      "fr": "Proverbes 25:11",
+      "en": "Proverbs 25:11"
+    },
+    "text": {
+      "fr": "Comme des pommes d'or sur des ciselures d'argent, Ainsi est une parole dite à propos.",
+      "en": "A word fitly spoken is like apples of gold in pictures of silver."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_08_05",
+    "date": "08-05",
+    "reference": {
+      "fr": "Proverbes 27:1",
+      "en": "Proverbs 27:1"
+    },
+    "text": {
+      "fr": "Ne te vante pas du lendemain, Car tu ne sais pas ce qu'un jour peut enfanter.",
+      "en": "Boast not thyself of to morrow; for thou knowest not what a day may bring forth."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_08_06",
+    "date": "08-06",
+    "reference": {
+      "fr": "Proverbes 28:13",
+      "en": "Proverbs 28:13"
+    },
+    "text": {
+      "fr": "Celui qui cache ses transgressions ne prospère point, Mais celui qui les avoue et les délaisse obtient miséricorde.",
+      "en": "He that covereth his sins shall not prosper: but whoso confesseth and forsaketh them shall have mercy."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_08_07",
+    "date": "08-07",
+    "reference": {
+      "fr": "Proverbes 28:20",
+      "en": "Proverbs 28:20"
+    },
+    "text": {
+      "fr": "Un homme fidèle est comblé de bénédictions, Mais celui qui a hâte de s'enrichir ne reste pas impuni.",
+      "en": "A faithful man shall abound with blessings: but he that maketh haste to be rich shall not be innocent."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_08_08",
+    "date": "08-08",
+    "reference": {
+      "fr": "Proverbes 29:18",
+      "en": "Proverbs 29:18"
+    },
+    "text": {
+      "fr": "Quand il n'y a pas de révélation, le peuple est sans frein; Heureux s'il observe la loi!",
+      "en": "Where there is no vision, the people perish: but he that keepeth the law, happy is he."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_08_09",
+    "date": "08-09",
+    "reference": {
+      "fr": "Proverbes 29:25",
+      "en": "Proverbs 29:25"
+    },
+    "text": {
+      "fr": "La crainte des hommes tend un piège, Mais celui qui se confie en l'Éternel est protégé.",
+      "en": "The fear of man bringeth a snare: but whoso putteth his trust in the LORD shall be safe."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_08_10",
+    "date": "08-10",
+    "reference": {
+      "fr": "Proverbes 30:5",
+      "en": "Proverbs 30:5"
+    },
+    "text": {
+      "fr": "Toute parole de Dieu est éprouvée. Il est un bouclier pour ceux qui cherchent en lui un refuge.",
+      "en": "Every word of God is pure: he is a shield unto them that put their trust in him."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_08_11",
+    "date": "08-11",
+    "reference": {
+      "fr": "Ecclésiaste 3:1",
+      "en": "Ecclesiastes 3:1"
+    },
+    "text": {
+      "fr": "Il y a un temps pour tout, un temps pour toute chose sous les cieux.",
+      "en": "To every thing there is a season, and a time to every purpose under the heaven:"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_08_12",
+    "date": "08-12",
+    "reference": {
+      "fr": "Ecclésiaste 4:9",
+      "en": "Ecclesiastes 4:9"
+    },
+    "text": {
+      "fr": "Deux valent mieux qu'un, parce qu'ils retirent un bon salaire de leur travail.",
+      "en": "Two are better than one; because they have a good reward for their labour."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_08_13",
+    "date": "08-13",
+    "reference": {
+      "fr": "Ésaïe 26:3",
+      "en": "Isaiah 26:3"
+    },
+    "text": {
+      "fr": "À celui qui est ferme dans ses sentiments Tu assures la paix, la paix, Parce qu'il se confie en toi.",
+      "en": "Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_08_14",
+    "date": "08-14",
+    "reference": {
+      "fr": "Ésaïe 26:4",
+      "en": "Isaiah 26:4"
+    },
+    "text": {
+      "fr": "Confiez-vous en l'Éternel à perpétuité, Car l'Éternel, l'Éternel est le rocher des siècles.",
+      "en": "Trust ye in the LORD for ever: for in the LORD JEHOVAH is everlasting strength:"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_08_15",
+    "date": "08-15",
+    "reference": {
+      "fr": "Ésaïe 40:8",
+      "en": "Isaiah 40:8"
+    },
+    "text": {
+      "fr": "L'herbe sèche, la fleur tombe; Mais la parole de notre Dieu subsiste éternellement.",
+      "en": "The grass withereth, the flower fadeth: but the word of our God shall stand for ever."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_08_16",
+    "date": "08-16",
+    "reference": {
+      "fr": "Ésaïe 40:29",
+      "en": "Isaiah 40:29"
+    },
+    "text": {
+      "fr": "Il donne de la force à celui qui est fatigué, Et il augmente la vigueur de celui qui tombe en défaillance.",
+      "en": "He giveth power to the faint; and to them that have no might he increaseth strength."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_08_17",
+    "date": "08-17",
+    "reference": {
+      "fr": "Ésaïe 41:13",
+      "en": "Isaiah 41:13"
+    },
+    "text": {
+      "fr": "Car je suis l'Éternel, ton Dieu, Qui fortifie ta droite, Qui te dis: Ne crains rien, Je viens à ton secours.",
+      "en": "For I the LORD thy God will hold thy right hand, saying unto thee, Fear not; I will help thee."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_08_18",
+    "date": "08-18",
+    "reference": {
+      "fr": "Ésaïe 55:6",
+      "en": "Isaiah 55:6"
+    },
+    "text": {
+      "fr": "Cherchez l'Éternel pendant qu'il se trouve; Invoquez-le, tandis qu'il est près.",
+      "en": "Seek ye the LORD while he may be found, call ye upon him while he is near:"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_08_19",
+    "date": "08-19",
+    "reference": {
+      "fr": "Ésaïe 55:8",
+      "en": "Isaiah 55:8"
+    },
+    "text": {
+      "fr": "Car mes pensées ne sont pas vos pensées, Et vos voies ne sont pas mes voies, Dit l'Éternel.",
+      "en": "For my thoughts are not your thoughts, neither are your ways my ways, saith the LORD."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_08_20",
+    "date": "08-20",
+    "reference": {
+      "fr": "Jérémie 17:7",
+      "en": "Jeremiah 17:7"
+    },
+    "text": {
+      "fr": "Béni soit l'homme qui se confie dans l'Éternel, Et dont l'Éternel est l'espérance!",
+      "en": "Blessed is the man that trusteth in the LORD, and whose hope the LORD is."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_08_21",
+    "date": "08-21",
+    "reference": {
+      "fr": "Jérémie 31:3",
+      "en": "Jeremiah 31:3"
+    },
+    "text": {
+      "fr": "De loin l'Éternel se montre à moi: Je t'aime d'un amour éternel; C'est pourquoi je te conserve ma bonté.",
+      "en": "The LORD hath appeared of old unto me, saying, Yea, I have loved thee with an everlasting love: therefore with lovingkindness have I drawn thee."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_08_22",
+    "date": "08-22",
+    "reference": {
+      "fr": "Jérémie 33:3",
+      "en": "Jeremiah 33:3"
+    },
+    "text": {
+      "fr": "Invoque-moi, et je te répondrai; Je t'annoncerai de grandes choses, des choses cachées, Que tu ne connais pas.",
+      "en": "Call unto me, and I will answer thee, and shew thee great and mighty things, which thou knowest not."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_08_23",
+    "date": "08-23",
+    "reference": {
+      "fr": "Lamentations 3:22",
+      "en": "Lamentations 3:22"
+    },
+    "text": {
+      "fr": "Les bontés de l'Éternel ne sont pas épuisées, Ses compassions ne sont pas à leur terme;",
+      "en": "It is of the LORD'S mercies that we are not consumed, because his compassions fail not."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_08_24",
+    "date": "08-24",
+    "reference": {
+      "fr": "Lamentations 3:24",
+      "en": "Lamentations 3:24"
+    },
+    "text": {
+      "fr": "L'Éternel est mon partage, dit mon âme; C'est pourquoi je veux espérer en lui.",
+      "en": "The LORD is my portion, saith my soul; therefore will I hope in him."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_08_25",
+    "date": "08-25",
+    "reference": {
+      "fr": "Lamentations 3:25",
+      "en": "Lamentations 3:25"
+    },
+    "text": {
+      "fr": "L'Éternel a de la bonté pour qui espère en lui, Pour l'âme qui le cherche.",
+      "en": "The LORD is good unto them that wait for him, to the soul that seeketh him."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_08_26",
+    "date": "08-26",
+    "reference": {
+      "fr": "Habacuc 3:18",
+      "en": "Habakkuk 3:18"
+    },
+    "text": {
+      "fr": "Toutefois, je veux me réjouir en l'Éternel, Je veux me réjouir dans le Dieu de mon salut.",
+      "en": "Yet I will rejoice in the LORD, I will joy in the God of my salvation."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_08_27",
+    "date": "08-27",
+    "reference": {
+      "fr": "Nahum 1:7",
+      "en": "Nahum 1:7"
+    },
+    "text": {
+      "fr": "L'Éternel est bon, Il est un refuge au jour de la détresse; Il connaît ceux qui se confient en lui.",
+      "en": "The LORD is good, a strong hold in the day of trouble; and he knoweth them that trust in him."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_08_28",
+    "date": "08-28",
+    "reference": {
+      "fr": "Exode 14:14",
+      "en": "Exodus 14:14"
+    },
+    "text": {
+      "fr": "L'Éternel combattra pour vous; et vous, gardez le silence.",
+      "en": "The LORD shall fight for you, and ye shall hold your peace."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_08_29",
+    "date": "08-29",
+    "reference": {
+      "fr": "Nombres 6:24",
+      "en": "Numbers 6:24"
+    },
+    "text": {
+      "fr": "Que l'Éternel te bénisse, et qu'il te garde!",
+      "en": "The LORD bless thee, and keep thee:"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_08_30",
+    "date": "08-30",
+    "reference": {
+      "fr": "Nombres 6:25",
+      "en": "Numbers 6:25"
+    },
+    "text": {
+      "fr": "Que l'Éternel fasse luire sa face sur toi, et qu'il t'accorde sa grâce!",
+      "en": "The LORD make his face shine upon thee, and be gracious unto thee:"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_08_31",
+    "date": "08-31",
+    "reference": {
+      "fr": "Nombres 6:26",
+      "en": "Numbers 6:26"
+    },
+    "text": {
+      "fr": "Que l'Éternel tourne sa face vers toi, et qu'il te donne la paix!",
+      "en": "The LORD lift up his countenance upon thee, and give thee peace."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_09_01",
+    "date": "09-01",
+    "reference": {
+      "fr": "Deutéronome 6:5",
+      "en": "Deuteronomy 6:5"
+    },
+    "text": {
+      "fr": "Tu aimeras l'Éternel, ton Dieu, de tout ton cœur, de toute ton âme et de toute ta force.",
+      "en": "And thou shalt love the LORD thy God with all thine heart, and with all thy soul, and with all thy might."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_09_02",
+    "date": "09-02",
+    "reference": {
+      "fr": "1 Rois 8:57",
+      "en": "1 Kings 8:57"
+    },
+    "text": {
+      "fr": "Que l'Éternel, notre Dieu, soit avec nous, comme il a été avec nos pères; qu'il ne nous abandonne point et ne nous délaisse point!",
+      "en": "The LORD our God be with us, as he was with our fathers: let him not leave us, nor forsake us:"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_09_03",
+    "date": "09-03",
+    "reference": {
+      "fr": "1 Chroniques 16:11",
+      "en": "1 Chronicles 16:11"
+    },
+    "text": {
+      "fr": "Ayez recours à l'Éternel et à son appui, Cherchez continuellement sa face!",
+      "en": "Seek the LORD and his strength, seek his face continually."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_09_04",
+    "date": "09-04",
+    "reference": {
+      "fr": "Matthieu 5:3",
+      "en": "Matthew 5:3"
+    },
+    "text": {
+      "fr": "Heureux les pauvres en esprit, car le royaume des cieux est à eux!",
+      "en": "Blessed are the poor in spirit: for theirs is the kingdom of heaven."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_09_05",
+    "date": "09-05",
+    "reference": {
+      "fr": "Matthieu 5:4",
+      "en": "Matthew 5:4"
+    },
+    "text": {
+      "fr": "Heureux les affligés, car ils seront consolés!",
+      "en": "Blessed are they that mourn: for they shall be comforted."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_09_06",
+    "date": "09-06",
+    "reference": {
+      "fr": "Matthieu 5:5",
+      "en": "Matthew 5:5"
+    },
+    "text": {
+      "fr": "Heureux les débonnaires, car ils hériteront la terre!",
+      "en": "Blessed are the meek: for they shall inherit the earth."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_09_07",
+    "date": "09-07",
+    "reference": {
+      "fr": "Matthieu 5:6",
+      "en": "Matthew 5:6"
+    },
+    "text": {
+      "fr": "Heureux ceux qui ont faim et soif de la justice, car ils seront rassasiés!",
+      "en": "Blessed are they which do hunger and thirst after righteousness: for they shall be filled."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_09_08",
+    "date": "09-08",
+    "reference": {
+      "fr": "Matthieu 5:7",
+      "en": "Matthew 5:7"
+    },
+    "text": {
+      "fr": "Heureux les miséricordieux, car ils obtiendront miséricorde!",
+      "en": "Blessed are the merciful: for they shall obtain mercy."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_09_09",
+    "date": "09-09",
+    "reference": {
+      "fr": "Matthieu 5:8",
+      "en": "Matthew 5:8"
+    },
+    "text": {
+      "fr": "Heureux ceux qui ont le cœur pur, car ils verront Dieu!",
+      "en": "Blessed are the pure in heart: for they shall see God."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_09_10",
+    "date": "09-10",
+    "reference": {
+      "fr": "Matthieu 5:9",
+      "en": "Matthew 5:9"
+    },
+    "text": {
+      "fr": "Heureux ceux qui procurent la paix, car ils seront appelés fils de Dieu!",
+      "en": "Blessed are the peacemakers: for they shall be called the children of God."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_09_11",
+    "date": "09-11",
+    "reference": {
+      "fr": "Matthieu 6:20",
+      "en": "Matthew 6:20"
+    },
+    "text": {
+      "fr": "Mais amassez-vous des trésors dans le ciel, où la teigne et la rouille ne détruisent point, et où les voleurs ne percent ni ne dérobent.",
+      "en": "But lay up for yourselves treasures in heaven, where neither moth nor rust doth corrupt, and where thieves do not break through nor steal:"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_09_12",
+    "date": "09-12",
+    "reference": {
+      "fr": "Matthieu 6:21",
+      "en": "Matthew 6:21"
+    },
+    "text": {
+      "fr": "Car là où est ton trésor, là aussi sera ton cœur.",
+      "en": "For where your treasure is, there will your heart be also."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_09_13",
+    "date": "09-13",
+    "reference": {
+      "fr": "Matthieu 7:8",
+      "en": "Matthew 7:8"
+    },
+    "text": {
+      "fr": "Car quiconque demande reçoit, celui qui cherche trouve, et l'on ouvre à celui qui frappe.",
+      "en": "For every one that asketh receiveth; and he that seeketh findeth; and to him that knocketh it shall be opened."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_09_14",
+    "date": "09-14",
+    "reference": {
+      "fr": "Matthieu 9:37",
+      "en": "Matthew 9:37"
+    },
+    "text": {
+      "fr": "Alors il dit à ses disciples: La moisson est grande, mais il y a peu d'ouvriers.",
+      "en": "Then saith he unto his disciples, The harvest truly is plenteous, but the labourers are few;"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_09_15",
+    "date": "09-15",
+    "reference": {
+      "fr": "Matthieu 10:30",
+      "en": "Matthew 10:30"
+    },
+    "text": {
+      "fr": "Et même les cheveux de votre tête sont tous comptés.",
+      "en": "But the very hairs of your head are all numbered."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_09_16",
+    "date": "09-16",
+    "reference": {
+      "fr": "Matthieu 11:29",
+      "en": "Matthew 11:29"
+    },
+    "text": {
+      "fr": "Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur; et vous trouverez du repos pour vos âmes.",
+      "en": "Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_09_17",
+    "date": "09-17",
+    "reference": {
+      "fr": "Matthieu 11:30",
+      "en": "Matthew 11:30"
+    },
+    "text": {
+      "fr": "Car mon joug est doux, et mon fardeau léger.",
+      "en": "For my yoke is easy, and my burden is light."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_09_18",
+    "date": "09-18",
+    "reference": {
+      "fr": "Matthieu 18:20",
+      "en": "Matthew 18:20"
+    },
+    "text": {
+      "fr": "Car là où deux ou trois sont assemblés en mon nom, je suis au milieu d'eux.",
+      "en": "For where two or three are gathered together in my name, there am I in the midst of them."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_09_19",
+    "date": "09-19",
+    "reference": {
+      "fr": "Matthieu 22:38",
+      "en": "Matthew 22:38"
+    },
+    "text": {
+      "fr": "C'est le premier et le plus grand commandement.",
+      "en": "This is the first and great commandment."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_09_20",
+    "date": "09-20",
+    "reference": {
+      "fr": "Matthieu 24:35",
+      "en": "Matthew 24:35"
+    },
+    "text": {
+      "fr": "Le ciel et la terre passeront, mais mes paroles ne passeront point.",
+      "en": "Heaven and earth shall pass away, but my words shall not pass away."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_09_21",
+    "date": "09-21",
+    "reference": {
+      "fr": "Marc 1:15",
+      "en": "Mark 1:15"
+    },
+    "text": {
+      "fr": "Il disait: Le temps est accompli, et le royaume de Dieu est proche. Repentez-vous, et croyez à la bonne nouvelle.",
+      "en": "And saying, The time is fulfilled, and the kingdom of God is at hand: repent ye, and believe the gospel."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_09_22",
+    "date": "09-22",
+    "reference": {
+      "fr": "Marc 8:36",
+      "en": "Mark 8:36"
+    },
+    "text": {
+      "fr": "Et que sert-il à un homme de gagner tout le monde, s'il perd son âme?",
+      "en": "For what shall it profit a man, if he shall gain the whole world, and lose his own soul?"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_09_23",
+    "date": "09-23",
+    "reference": {
+      "fr": "Marc 9:23",
+      "en": "Mark 9:23"
+    },
+    "text": {
+      "fr": "Jésus lui dit: Si tu peux!... Tout est possible à celui qui croit.",
+      "en": "Jesus said unto him, If thou canst believe, all things are possible to him that believeth."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_09_24",
+    "date": "09-24",
+    "reference": {
+      "fr": "Marc 11:22",
+      "en": "Mark 11:22"
+    },
+    "text": {
+      "fr": "Jésus prit la parole, et leur dit: Ayez foi en Dieu.",
+      "en": "And Jesus answering saith unto them, Have faith in God."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_09_25",
+    "date": "09-25",
+    "reference": {
+      "fr": "Marc 12:31",
+      "en": "Mark 12:31"
+    },
+    "text": {
+      "fr": "Voici le second: Tu aimeras ton prochain comme toi-même. Il n'y a pas d'autre commandement plus grand que ceux-là.",
+      "en": "And the second is like, namely this, Thou shalt love thy neighbour as thyself. There is none other commandment greater than these."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_09_26",
+    "date": "09-26",
+    "reference": {
+      "fr": "Luc 6:27",
+      "en": "Luke 6:27"
+    },
+    "text": {
+      "fr": "Mais je vous dis, à vous qui m'écoutez: Aimez vos ennemis, faites du bien à ceux qui vous haïssent,",
+      "en": "But I say unto you which hear, Love your enemies, do good to them which hate you,"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_09_27",
+    "date": "09-27",
+    "reference": {
+      "fr": "Luc 11:9",
+      "en": "Luke 11:9"
+    },
+    "text": {
+      "fr": "Et moi, je vous dis: Demandez, et l'on vous donnera; cherchez, et vous trouverez; frappez, et l'on vous ouvrira.",
+      "en": "And I say unto you, Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_09_28",
+    "date": "09-28",
+    "reference": {
+      "fr": "Luc 12:32",
+      "en": "Luke 12:32"
+    },
+    "text": {
+      "fr": "Ne crains point, petit troupeau; car votre Père a trouvé bon de vous donner le royaume.",
+      "en": "Fear not, little flock; for it is your Father's good pleasure to give you the kingdom."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_09_29",
+    "date": "09-29",
+    "reference": {
+      "fr": "Luc 18:27",
+      "en": "Luke 18:27"
+    },
+    "text": {
+      "fr": "Jésus répondit: Ce qui est impossible aux hommes est possible à Dieu.",
+      "en": "And he said, The things which are impossible with men are possible with God."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_09_30",
+    "date": "09-30",
+    "reference": {
+      "fr": "Luc 19:10",
+      "en": "Luke 19:10"
+    },
+    "text": {
+      "fr": "Car le Fils de l'homme est venu chercher et sauver ce qui était perdu.",
+      "en": "For the Son of man is come to seek and to save that which was lost."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_10_01",
+    "date": "10-01",
+    "reference": {
+      "fr": "Luc 21:33",
+      "en": "Luke 21:33"
+    },
+    "text": {
+      "fr": "Le ciel et la terre passeront, mais mes paroles ne passeront point.",
+      "en": "Heaven and earth shall pass away: but my words shall not pass away."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_10_02",
+    "date": "10-02",
+    "reference": {
+      "fr": "Jean 1:16",
+      "en": "John 1:16"
+    },
+    "text": {
+      "fr": "Et nous avons tous reçu de sa plénitude, et grâce pour grâce;",
+      "en": "And of his fulness have all we received, and grace for grace."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_10_03",
+    "date": "10-03",
+    "reference": {
+      "fr": "Jean 1:17",
+      "en": "John 1:17"
+    },
+    "text": {
+      "fr": "car la loi a été donnée par Moïse, la grâce et la vérité sont venues par Jésus Christ.",
+      "en": "For the law was given by Moses, but grace and truth came by Jesus Christ."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_10_04",
+    "date": "10-04",
+    "reference": {
+      "fr": "Jean 4:24",
+      "en": "John 4:24"
+    },
+    "text": {
+      "fr": "Dieu est Esprit, et il faut que ceux qui l'adorent l'adorent en esprit et en vérité.",
+      "en": "God is a Spirit: and they that worship him must worship him in spirit and in truth."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_10_05",
+    "date": "10-05",
+    "reference": {
+      "fr": "Jean 6:47",
+      "en": "John 6:47"
+    },
+    "text": {
+      "fr": "En vérité, en vérité, je vous le dis, celui qui croit en moi a la vie éternelle.",
+      "en": "Verily, verily, I say unto you, He that believeth on me hath everlasting life."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_10_06",
+    "date": "10-06",
+    "reference": {
+      "fr": "Jean 8:31",
+      "en": "John 8:31"
+    },
+    "text": {
+      "fr": "Et il dit aux Juifs qui avaient cru en lui: Si vous demeurez dans ma parole, vous êtes vraiment mes disciples;",
+      "en": "Then said Jesus to those Jews which believed on him, If ye continue in my word, then are ye my disciples indeed;"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_10_07",
+    "date": "10-07",
+    "reference": {
+      "fr": "Jean 8:32",
+      "en": "John 8:32"
+    },
+    "text": {
+      "fr": "vous connaîtrez la vérité, et la vérité vous affranchira.",
+      "en": "And ye shall know the truth, and the truth shall make you free."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_10_08",
+    "date": "10-08",
+    "reference": {
+      "fr": "Jean 8:36",
+      "en": "John 8:36"
+    },
+    "text": {
+      "fr": "Si donc le Fils vous affranchit, vous serez réellement libres.",
+      "en": "If the Son therefore shall make you free, ye shall be free indeed."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_10_09",
+    "date": "10-09",
+    "reference": {
+      "fr": "Jean 10:9",
+      "en": "John 10:9"
+    },
+    "text": {
+      "fr": "Je suis la porte. Si quelqu'un entre par moi, il sera sauvé; il entrera et il sortira, et il trouvera des pâturages.",
+      "en": "I am the door: by me if any man enter in, he shall be saved, and shall go in and out, and find pasture."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_10_10",
+    "date": "10-10",
+    "reference": {
+      "fr": "Jean 10:27",
+      "en": "John 10:27"
+    },
+    "text": {
+      "fr": "Mes brebis entendent ma voix; je les connais, et elles me suivent.",
+      "en": "My sheep hear my voice, and I know them, and they follow me:"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_10_11",
+    "date": "10-11",
+    "reference": {
+      "fr": "Jean 10:28",
+      "en": "John 10:28"
+    },
+    "text": {
+      "fr": "Je leur donne la vie éternelle; et elles ne périront jamais, et personne ne les ravira de ma main.",
+      "en": "And I give unto them eternal life; and they shall never perish, neither shall any man pluck them out of my hand."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_10_12",
+    "date": "10-12",
+    "reference": {
+      "fr": "Jean 11:40",
+      "en": "John 11:40"
+    },
+    "text": {
+      "fr": "Jésus lui dit: Ne t'ai-je pas dit que, si tu crois, tu verras la gloire de Dieu?",
+      "en": "Jesus saith unto her, Said I not unto thee, that, if thou wouldest believe, thou shouldest see the glory of God?"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_10_13",
+    "date": "10-13",
+    "reference": {
+      "fr": "Jean 13:35",
+      "en": "John 13:35"
+    },
+    "text": {
+      "fr": "A ceci tous connaîtront que vous êtes mes disciples, si vous avez de l'amour les uns pour les autres.",
+      "en": "By this shall all men know that ye are my disciples, if ye have love one to another."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_10_14",
+    "date": "10-14",
+    "reference": {
+      "fr": "Jean 14:1",
+      "en": "John 14:1"
+    },
+    "text": {
+      "fr": "Que votre cœur ne se trouble point. Croyez en Dieu, et croyez en moi.",
+      "en": "Let not your heart be troubled: ye believe in God, believe also in me."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_10_15",
+    "date": "10-15",
+    "reference": {
+      "fr": "Jean 14:2",
+      "en": "John 14:2"
+    },
+    "text": {
+      "fr": "Il y a plusieurs demeures dans la maison de mon Père. Si cela n'était pas, je vous l'aurais dit. Je vais vous préparer une place.",
+      "en": "In my Father's house are many mansions: if it were not so, I would have told you. I go to prepare a place for you."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_10_16",
+    "date": "10-16",
+    "reference": {
+      "fr": "Jean 14:15",
+      "en": "John 14:15"
+    },
+    "text": {
+      "fr": "Si vous m'aimez, gardez mes commandements.",
+      "en": "If ye love me, keep my commandments."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_10_17",
+    "date": "10-17",
+    "reference": {
+      "fr": "Jean 15:7",
+      "en": "John 15:7"
+    },
+    "text": {
+      "fr": "Si vous demeurez en moi, et que mes paroles demeurent en vous, demandez ce que vous voudrez, et cela vous sera accordé.",
+      "en": "If ye abide in me, and my words abide in you, ye shall ask what ye will, and it shall be done unto you."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_10_18",
+    "date": "10-18",
+    "reference": {
+      "fr": "Jean 15:9",
+      "en": "John 15:9"
+    },
+    "text": {
+      "fr": "Comme le Père m'a aimé, je vous ai aussi aimés. Demeurez dans mon amour.",
+      "en": "As the Father hath loved me, so have I loved you: continue ye in my love."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_10_19",
+    "date": "10-19",
+    "reference": {
+      "fr": "Jean 15:11",
+      "en": "John 15:11"
+    },
+    "text": {
+      "fr": "Je vous ai dit ces choses, afin que ma joie soit en vous, et que votre joie soit parfaite.",
+      "en": "These things have I spoken unto you, that my joy might remain in you, and that your joy might be full."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_10_20",
+    "date": "10-20",
+    "reference": {
+      "fr": "Jean 15:12",
+      "en": "John 15:12"
+    },
+    "text": {
+      "fr": "C'est ici mon commandement: Aimez-vous les uns les autres, comme je vous ai aimés.",
+      "en": "This is my commandment, That ye love one another, as I have loved you."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_10_21",
+    "date": "10-21",
+    "reference": {
+      "fr": "Romains 3:24",
+      "en": "Romans 3:24"
+    },
+    "text": {
+      "fr": "et ils sont gratuitement justifiés par sa grâce, par le moyen de la rédemption qui est en Jésus-Christ.",
+      "en": "Being justified freely by his grace through the redemption that is in Christ Jesus:"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_10_22",
+    "date": "10-22",
+    "reference": {
+      "fr": "Romains 5:20",
+      "en": "Romans 5:20"
+    },
+    "text": {
+      "fr": "Or, la loi est intervenue pour que l'offense abondât, mais là où le péché a abondé, la grâce a surabondé,",
+      "en": "Moreover the law entered, that the offence might abound. But where sin abounded, grace did much more abound:"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_10_23",
+    "date": "10-23",
+    "reference": {
+      "fr": "Romains 6:14",
+      "en": "Romans 6:14"
+    },
+    "text": {
+      "fr": "Car le péché n'aura point de pouvoir sur vous, puisque vous êtes, non sous la loi, mais sous la grâce.",
+      "en": "For sin shall not have dominion over you: for ye are not under the law, but under grace."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_10_24",
+    "date": "10-24",
+    "reference": {
+      "fr": "Romains 6:22",
+      "en": "Romans 6:22"
+    },
+    "text": {
+      "fr": "Mais maintenant, étant affranchis du péché et devenus esclaves de Dieu, vous avez pour fruit la sainteté et pour fin la vie éternelle.",
+      "en": "But now being made free from sin, and become servants to God, ye have your fruit unto holiness, and the end everlasting life."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_10_25",
+    "date": "10-25",
+    "reference": {
+      "fr": "Romains 8:1",
+      "en": "Romans 8:1"
+    },
+    "text": {
+      "fr": "Il n'y a donc maintenant aucune condamnation pour ceux qui sont en Jésus Christ.",
+      "en": "There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_10_26",
+    "date": "10-26",
+    "reference": {
+      "fr": "Romains 8:2",
+      "en": "Romans 8:2"
+    },
+    "text": {
+      "fr": "En effet, la loi de l'esprit de vie en Jésus-Christ m'a affranchi de la loi du péché et de la mort.",
+      "en": "For the law of the Spirit of life in Christ Jesus hath made me free from the law of sin and death."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_10_27",
+    "date": "10-27",
+    "reference": {
+      "fr": "Romains 8:14",
+      "en": "Romans 8:14"
+    },
+    "text": {
+      "fr": "car tous ceux qui sont conduits par l'Esprit de Dieu sont fils de Dieu.",
+      "en": "For as many as are led by the Spirit of God, they are the sons of God."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_10_28",
+    "date": "10-28",
+    "reference": {
+      "fr": "Romains 8:18",
+      "en": "Romans 8:18"
+    },
+    "text": {
+      "fr": "J'estime que les souffrances du temps présent ne sauraient être comparées à la gloire à venir qui sera révélée pour nous.",
+      "en": "For I reckon that the sufferings of this present time are not worthy to be compared with the glory which shall be revealed in us."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_10_29",
+    "date": "10-29",
+    "reference": {
+      "fr": "Romains 8:31",
+      "en": "Romans 8:31"
+    },
+    "text": {
+      "fr": "Que dirons-nous donc à l'égard de ces choses? Si Dieu est pour nous, qui sera contre nous?",
+      "en": "What shall we then say to these things? If God be for us, who can be against us?"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_10_30",
+    "date": "10-30",
+    "reference": {
+      "fr": "Romains 8:37",
+      "en": "Romans 8:37"
+    },
+    "text": {
+      "fr": "Mais dans toutes ces choses nous sommes plus que vainqueurs par celui qui nous a aimés.",
+      "en": "Nay, in all these things we are more than conquerors through him that loved us."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_10_31",
+    "date": "10-31",
+    "reference": {
+      "fr": "Romains 8:38",
+      "en": "Romans 8:38"
+    },
+    "text": {
+      "fr": "Car j'ai l'assurance que ni la mort ni la vie, ni les anges ni les dominations, ni les choses présentes ni les choses à venir,",
+      "en": "For I am persuaded, that neither death, nor life, nor angels, nor principalities, nor powers, nor things present, nor things to come,"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_11_01",
+    "date": "11-01",
+    "reference": {
+      "fr": "Romains 10:10",
+      "en": "Romans 10:10"
+    },
+    "text": {
+      "fr": "Car c'est en croyant du cœur qu'on parvient à la justice, et c'est en confessant de la bouche qu'on parvient au salut,",
+      "en": "For with the heart man believeth unto righteousness; and with the mouth confession is made unto salvation."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_11_02",
+    "date": "11-02",
+    "reference": {
+      "fr": "Romains 10:13",
+      "en": "Romans 10:13"
+    },
+    "text": {
+      "fr": "Car quiconque invoquera le nom du Seigneur sera sauvé.",
+      "en": "For whosoever shall call upon the name of the Lord shall be saved."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_11_03",
+    "date": "11-03",
+    "reference": {
+      "fr": "Romains 12:9",
+      "en": "Romans 12:9"
+    },
+    "text": {
+      "fr": "Que la charité soit sans hypocrisie. Ayez le mal en horreur; attachez-vous fortement au bien.",
+      "en": "Let love be without dissimulation. Abhor that which is evil; cleave to that which is good."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_11_04",
+    "date": "11-04",
+    "reference": {
+      "fr": "Romains 12:10",
+      "en": "Romans 12:10"
+    },
+    "text": {
+      "fr": "Par amour fraternel, soyez pleins d'affection les uns pour les autres; par honneur, usez de prévenances réciproques.",
+      "en": "Be kindly affectioned one to another with brotherly love; in honour preferring one another;"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_11_05",
+    "date": "11-05",
+    "reference": {
+      "fr": "Romains 12:12",
+      "en": "Romans 12:12"
+    },
+    "text": {
+      "fr": "Réjouissez-vous en espérance. Soyez patients dans l'affliction. Persévérez dans la prière.",
+      "en": "Rejoicing in hope; patient in tribulation; continuing instant in prayer;"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_11_06",
+    "date": "11-06",
+    "reference": {
+      "fr": "Romains 12:15",
+      "en": "Romans 12:15"
+    },
+    "text": {
+      "fr": "Réjouissez-vous avec ceux qui se réjouissent; pleurez avec ceux qui pleurent.",
+      "en": "Rejoice with them that do rejoice, and weep with them that weep."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_11_07",
+    "date": "11-07",
+    "reference": {
+      "fr": "Romains 12:21",
+      "en": "Romans 12:21"
+    },
+    "text": {
+      "fr": "Ne te laisse pas vaincre par le mal, mais surmonte le mal par le bien.",
+      "en": "Be not overcome of evil, but overcome evil with good."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_11_08",
+    "date": "11-08",
+    "reference": {
+      "fr": "Romains 13:10",
+      "en": "Romans 13:10"
+    },
+    "text": {
+      "fr": "L'amour ne fait point de mal au prochain: l'amour est donc l'accomplissement de la loi.",
+      "en": "Love worketh no ill to his neighbour: therefore love is the fulfilling of the law."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_11_09",
+    "date": "11-09",
+    "reference": {
+      "fr": "Romains 14:17",
+      "en": "Romans 14:17"
+    },
+    "text": {
+      "fr": "Car le royaume de Dieu, ce n'est pas le manger et le boire, mais la justice, la paix et la joie, par le Saint-Esprit.",
+      "en": "For the kingdom of God is not meat and drink; but righteousness, and peace, and joy in the Holy Ghost."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_11_10",
+    "date": "11-10",
+    "reference": {
+      "fr": "Romains 14:19",
+      "en": "Romans 14:19"
+    },
+    "text": {
+      "fr": "Ainsi donc, recherchons ce qui contribue à la paix et à l'édification mutuelle.",
+      "en": "Let us therefore follow after the things which make for peace, and things wherewith one may edify another."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_11_11",
+    "date": "11-11",
+    "reference": {
+      "fr": "Romains 15:7",
+      "en": "Romans 15:7"
+    },
+    "text": {
+      "fr": "Accueillez-vous donc les uns les autres, comme Christ vous a accueillis, pour la gloire de Dieu.",
+      "en": "Wherefore receive ye one another, as Christ also received us to the glory of God."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_11_12",
+    "date": "11-12",
+    "reference": {
+      "fr": "1 Corinthiens 1:9",
+      "en": "1 Corinthians 1:9"
+    },
+    "text": {
+      "fr": "Dieu est fidèle, lui qui vous a appelés à la communion de son Fils, Jésus-Christ notre Seigneur.",
+      "en": "God is faithful, by whom ye were called unto the fellowship of his Son Jesus Christ our Lord."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_11_13",
+    "date": "11-13",
+    "reference": {
+      "fr": "1 Corinthiens 1:25",
+      "en": "1 Corinthians 1:25"
+    },
+    "text": {
+      "fr": "Car la folie de Dieu est plus sage que les hommes, et la faiblesse de Dieu est plus forte que les hommes.",
+      "en": "Because the foolishness of God is wiser than men; and the weakness of God is stronger than men."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_11_14",
+    "date": "11-14",
+    "reference": {
+      "fr": "1 Corinthiens 1:30",
+      "en": "1 Corinthians 1:30"
+    },
+    "text": {
+      "fr": "Or, c'est par lui que vous êtes en Jésus-Christ, lequel, de par Dieu, a été fait pour nous sagesse, justice et sanctification et rédemption,",
+      "en": "But of him are ye in Christ Jesus, who of God is made unto us wisdom, and righteousness, and sanctification, and redemption:"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_11_15",
+    "date": "11-15",
+    "reference": {
+      "fr": "1 Corinthiens 3:16",
+      "en": "1 Corinthians 3:16"
+    },
+    "text": {
+      "fr": "Ne savez-vous pas que vous êtes le temple de Dieu, et que l'Esprit de Dieu habite en vous?",
+      "en": "Know ye not that ye are the temple of God, and that the Spirit of God dwelleth in you?"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_11_16",
+    "date": "11-16",
+    "reference": {
+      "fr": "1 Corinthiens 10:31",
+      "en": "1 Corinthians 10:31"
+    },
+    "text": {
+      "fr": "Soit donc que vous mangiez, soit que vous buviez, soit que vous fassiez quelque autre chose, faites tout pour la gloire de Dieu.",
+      "en": "Whether therefore ye eat, or drink, or whatsoever ye do, do all to the glory of God."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_11_17",
+    "date": "11-17",
+    "reference": {
+      "fr": "1 Corinthiens 13:4",
+      "en": "1 Corinthians 13:4"
+    },
+    "text": {
+      "fr": "La charité est patiente, elle est pleine de bonté; la charité n'est point envieuse; la charité ne se vante point, elle ne s'enfle point d'orgueil,",
+      "en": "Charity suffereth long, and is kind; charity envieth not; charity vaunteth not itself, is not puffed up,"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_11_18",
+    "date": "11-18",
+    "reference": {
+      "fr": "1 Corinthiens 13:7",
+      "en": "1 Corinthians 13:7"
+    },
+    "text": {
+      "fr": "elle excuse tout, elle croit tout, elle espère tout, elle supporte tout.",
+      "en": "Beareth all things, believeth all things, hopeth all things, endureth all things."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_11_19",
+    "date": "11-19",
+    "reference": {
+      "fr": "1 Corinthiens 16:13",
+      "en": "1 Corinthians 16:13"
+    },
+    "text": {
+      "fr": "Veillez, demeurez fermes dans la foi, soyez des hommes, fortifiez-vous.",
+      "en": "Watch ye, stand fast in the faith, quit you like men, be strong."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_11_20",
+    "date": "11-20",
+    "reference": {
+      "fr": "1 Corinthiens 16:14",
+      "en": "1 Corinthians 16:14"
+    },
+    "text": {
+      "fr": "Que tout ce que vous faites se fasse avec charité!",
+      "en": "Let all your things be done with charity."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_11_21",
+    "date": "11-21",
+    "reference": {
+      "fr": "2 Corinthiens 1:3",
+      "en": "2 Corinthians 1:3"
+    },
+    "text": {
+      "fr": "Béni soit Dieu, le Père de notre Seigneur Jésus-Christ, le Père des miséricordes et le Dieu de toute consolation,",
+      "en": "Blessed be God, even the Father of our Lord Jesus Christ, the Father of mercies, and the God of all comfort;"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_11_22",
+    "date": "11-22",
+    "reference": {
+      "fr": "2 Corinthiens 3:17",
+      "en": "2 Corinthians 3:17"
+    },
+    "text": {
+      "fr": "Or, le Seigneur c'est l'Esprit; et là où est l'Esprit du Seigneur, là est la liberté.",
+      "en": "Now the Lord is that Spirit: and where the Spirit of the Lord is, there is liberty."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_11_23",
+    "date": "11-23",
+    "reference": {
+      "fr": "2 Corinthiens 4:16",
+      "en": "2 Corinthians 4:16"
+    },
+    "text": {
+      "fr": "C'est pourquoi nous ne perdons pas courage. Et lors même que notre homme extérieur se détruit, notre homme intérieur se renouvelle de jour en jour.",
+      "en": "For which cause we faint not; but though our outward man perish, yet the inward man is renewed day by day."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_11_24",
+    "date": "11-24",
+    "reference": {
+      "fr": "2 Corinthiens 5:14",
+      "en": "2 Corinthians 5:14"
+    },
+    "text": {
+      "fr": "Car l'amour de Christ nous presse, parce que nous estimons que, si un seul est mort pour tous, tous donc sont morts;",
+      "en": "For the love of Christ constraineth us; because we thus judge, that if one died for all, then were all dead:"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_11_25",
+    "date": "11-25",
+    "reference": {
+      "fr": "2 Corinthiens 9:7",
+      "en": "2 Corinthians 9:7"
+    },
+    "text": {
+      "fr": "Que chacun donne comme il l'a résolu en son cœur, sans tristesse ni contrainte; car Dieu aime celui qui donne avec joie.",
+      "en": "Every man according as he purposeth in his heart, so let him give; not grudgingly, or of necessity: for God loveth a cheerful giver."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_11_26",
+    "date": "11-26",
+    "reference": {
+      "fr": "Galates 3:26",
+      "en": "Galatians 3:26"
+    },
+    "text": {
+      "fr": "Car vous êtes tous fils de Dieu par la foi en Jésus Christ;",
+      "en": "For ye are all the children of God by faith in Christ Jesus."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_11_27",
+    "date": "11-27",
+    "reference": {
+      "fr": "Galates 6:2",
+      "en": "Galatians 6:2"
+    },
+    "text": {
+      "fr": "Portez les fardeaux les uns des autres, et vous accomplirez ainsi la loi de Christ.",
+      "en": "Bear ye one another's burdens, and so fulfil the law of Christ."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_11_28",
+    "date": "11-28",
+    "reference": {
+      "fr": "Galates 6:7",
+      "en": "Galatians 6:7"
+    },
+    "text": {
+      "fr": "Ne vous y trompez pas: on ne se moque pas de Dieu. Ce qu'un homme aura semé, il le moissonnera aussi.",
+      "en": "Be not deceived; God is not mocked: for whatsoever a man soweth, that shall he also reap."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_11_29",
+    "date": "11-29",
+    "reference": {
+      "fr": "Galates 6:9",
+      "en": "Galatians 6:9"
+    },
+    "text": {
+      "fr": "Ne nous lassons pas de faire le bien; car nous moissonnerons au temps convenable, si nous ne nous relâchons pas.",
+      "en": "And let us not be weary in well doing: for in due season we shall reap, if we faint not."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_11_30",
+    "date": "11-30",
+    "reference": {
+      "fr": "Éphésiens 2:10",
+      "en": "Ephesians 2:10"
+    },
+    "text": {
+      "fr": "Car nous sommes son ouvrage, ayant été créés en Jésus-Christ pour de bonnes œuvres, que Dieu a préparées d'avance, afin que nous les pratiquions.",
+      "en": "For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_12_01",
+    "date": "12-01",
+    "reference": {
+      "fr": "Luc 1:50",
+      "en": "Luke 1:50"
+    },
+    "text": {
+      "fr": "Et sa miséricorde s'étend d'âge en âge Sur ceux qui le craignent.",
+      "en": "And his mercy is on them that fear him from generation to generation."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_12_02",
+    "date": "12-02",
+    "reference": {
+      "fr": "Luc 2:19",
+      "en": "Luke 2:19"
+    },
+    "text": {
+      "fr": "Marie gardait toutes ces choses, et les repassait dans son cœur.",
+      "en": "But Mary kept all these things, and pondered them in her heart."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_12_03",
+    "date": "12-03",
+    "reference": {
+      "fr": "Luc 2:29",
+      "en": "Luke 2:29"
+    },
+    "text": {
+      "fr": "Maintenant, Seigneur, tu laisses ton serviteur S'en aller en paix, selon ta parole.",
+      "en": "Lord, now lettest thou thy servant depart in peace, according to thy word:"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_12_04",
+    "date": "12-04",
+    "reference": {
+      "fr": "Jean 1:10",
+      "en": "John 1:10"
+    },
+    "text": {
+      "fr": "Elle était dans le monde, et le monde a été fait par elle, et le monde ne l'a point connue.",
+      "en": "He was in the world, and the world was made by him, and the world knew him not."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_12_05",
+    "date": "12-05",
+    "reference": {
+      "fr": "Jean 1:11",
+      "en": "John 1:11"
+    },
+    "text": {
+      "fr": "Elle est venue chez les siens, et les siens ne l'ont point reçue.",
+      "en": "He came unto his own, and his own received him not."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_12_06",
+    "date": "12-06",
+    "reference": {
+      "fr": "Jean 12:46",
+      "en": "John 12:46"
+    },
+    "text": {
+      "fr": "Je suis venu comme une lumière dans le monde, afin que quiconque croit en moi ne demeure pas dans les ténèbres.",
+      "en": "I am come a light into the world, that whosoever believeth on me should not abide in darkness."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_12_07",
+    "date": "12-07",
+    "reference": {
+      "fr": "Matthieu 1:21",
+      "en": "Matthew 1:21"
+    },
+    "text": {
+      "fr": "elle enfantera un fils, et tu lui donneras le nom de Jésus; c'est lui qui sauvera son peuple de ses péchés.",
+      "en": "And she shall bring forth a son, and thou shalt call his name JESUS: for he shall save his people from their sins."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_12_08",
+    "date": "12-08",
+    "reference": {
+      "fr": "Matthieu 2:10",
+      "en": "Matthew 2:10"
+    },
+    "text": {
+      "fr": "Quand ils aperçurent l'étoile, ils furent saisis d'une très grande joie.",
+      "en": "When they saw the star, they rejoiced with exceeding great joy."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_12_09",
+    "date": "12-09",
+    "reference": {
+      "fr": "Luc 1:30",
+      "en": "Luke 1:30"
+    },
+    "text": {
+      "fr": "L'ange lui dit: Ne crains point, Marie; car tu as trouvé grâce devant Dieu.",
+      "en": "And the angel said unto her, Fear not, Mary: for thou hast found favour with God."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_12_10",
+    "date": "12-10",
+    "reference": {
+      "fr": "Luc 1:31",
+      "en": "Luke 1:31"
+    },
+    "text": {
+      "fr": "Et voici, tu deviendras enceinte, et tu enfanteras un fils, et tu lui donneras le nom de Jésus.",
+      "en": "And, behold, thou shalt conceive in thy womb, and bring forth a son, and shalt call his name JESUS."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_12_11",
+    "date": "12-11",
+    "reference": {
+      "fr": "Luc 1:33",
+      "en": "Luke 1:33"
+    },
+    "text": {
+      "fr": "Il régnera sur la maison de Jacob éternellement, et son règne n'aura point de fin.",
+      "en": "And he shall reign over the house of Jacob for ever; and of his kingdom there shall be no end."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_12_12",
+    "date": "12-12",
+    "reference": {
+      "fr": "Luc 1:38",
+      "en": "Luke 1:38"
+    },
+    "text": {
+      "fr": "Marie dit: Je suis la servante du Seigneur; qu'il me soit fait selon ta parole! Et l'ange la quitta.",
+      "en": "And Mary said, Behold the handmaid of the Lord; be it unto me according to thy word. And the angel departed from her."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_12_13",
+    "date": "12-13",
+    "reference": {
+      "fr": "Luc 1:46",
+      "en": "Luke 1:46"
+    },
+    "text": {
+      "fr": "Et Marie dit: Mon âme exalte le Seigneur,",
+      "en": "And Mary said, My soul doth magnify the Lord,"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_12_14",
+    "date": "12-14",
+    "reference": {
+      "fr": "Luc 1:47",
+      "en": "Luke 1:47"
+    },
+    "text": {
+      "fr": "Et mon esprit se réjouit en Dieu, mon Sauveur,",
+      "en": "And my spirit hath rejoiced in God my Saviour."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_12_15",
+    "date": "12-15",
+    "reference": {
+      "fr": "Luc 1:49",
+      "en": "Luke 1:49"
+    },
+    "text": {
+      "fr": "Parce que le Tout-Puissant a fait pour moi de grandes choses. Son nom est saint,",
+      "en": "For he that is mighty hath done to me great things; and holy is his name."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_12_16",
+    "date": "12-16",
+    "reference": {
+      "fr": "Luc 1:68",
+      "en": "Luke 1:68"
+    },
+    "text": {
+      "fr": "Béni soit le Seigneur, le Dieu d'Israël, De ce qu'il a visité et racheté son peuple,",
+      "en": "Blessed be the Lord God of Israel; for he hath visited and redeemed his people,"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_12_17",
+    "date": "12-17",
+    "reference": {
+      "fr": "Luc 1:78",
+      "en": "Luke 1:78"
+    },
+    "text": {
+      "fr": "Grâce aux entrailles de la miséricorde de notre Dieu, En vertu de laquelle le soleil levant nous a visités d'en haut,",
+      "en": "Through the tender mercy of our God; whereby the dayspring from on high hath visited us,"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_12_18",
+    "date": "12-18",
+    "reference": {
+      "fr": "Luc 2:11",
+      "en": "Luke 2:11"
+    },
+    "text": {
+      "fr": "c'est qu'aujourd'hui, dans la ville de David, il vous est né un Sauveur, qui est le Christ, le Seigneur.",
+      "en": "For unto you is born this day in the city of David a Saviour, which is Christ the Lord."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_12_19",
+    "date": "12-19",
+    "reference": {
+      "fr": "Luc 2:14",
+      "en": "Luke 2:14"
+    },
+    "text": {
+      "fr": "Gloire à Dieu dans les lieux très hauts, Et paix sur la terre parmi les hommes qu'il agrée!",
+      "en": "Glory to God in the highest, and on earth peace, good will toward men."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_12_20",
+    "date": "12-20",
+    "reference": {
+      "fr": "Luc 2:30",
+      "en": "Luke 2:30"
+    },
+    "text": {
+      "fr": "Car mes yeux ont vu ton salut,",
+      "en": "For mine eyes have seen thy salvation,"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_12_21",
+    "date": "12-21",
+    "reference": {
+      "fr": "Luc 2:32",
+      "en": "Luke 2:32"
+    },
+    "text": {
+      "fr": "Lumière pour éclairer les nations, Et gloire d'Israël, ton peuple.",
+      "en": "A light to lighten the Gentiles, and the glory of thy people Israel."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_12_22",
+    "date": "12-22",
+    "reference": {
+      "fr": "Galates 4:4",
+      "en": "Galatians 4:4"
+    },
+    "text": {
+      "fr": "mais, lorsque les temps ont été accomplis, Dieu a envoyé son Fils, né d'une femme, né sous la loi,",
+      "en": "But when the fulness of the time was come, God sent forth his Son, made of a woman, made under the law,"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_12_23",
+    "date": "12-23",
+    "reference": {
+      "fr": "Galates 4:5",
+      "en": "Galatians 4:5"
+    },
+    "text": {
+      "fr": "afin qu'il rachetât ceux qui étaient sous la loi, afin que nous reçussions l'adoption.",
+      "en": "To redeem them that were under the law, that we might receive the adoption of sons."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_12_24",
+    "date": "12-24",
+    "reference": {
+      "fr": "2 Corinthiens 9:15",
+      "en": "2 Corinthians 9:15"
+    },
+    "text": {
+      "fr": "Grâces soient rendues à Dieu pour son don ineffable!",
+      "en": "Thanks be unto God for his unspeakable gift."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_12_25",
+    "date": "12-25",
+    "reference": {
+      "fr": "Tite 2:11",
+      "en": "Titus 2:11"
+    },
+    "text": {
+      "fr": "Car la grâce de Dieu, source de salut pour tous les hommes, a été manifestée.",
+      "en": "For the grace of God that bringeth salvation hath appeared to all men,"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_12_26",
+    "date": "12-26",
+    "reference": {
+      "fr": "Tite 3:4",
+      "en": "Titus 3:4"
+    },
+    "text": {
+      "fr": "Mais, lorsque la bonté de Dieu notre Sauveur et son amour pour les hommes ont été manifestés,",
+      "en": "But after that the kindness and love of God our Saviour toward man appeared,"
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_12_27",
+    "date": "12-27",
+    "reference": {
+      "fr": "1 Jean 4:14",
+      "en": "1 John 4:14"
+    },
+    "text": {
+      "fr": "Et nous, nous avons vu et nous attestons que le Père a envoyé le Fils comme Sauveur du monde.",
+      "en": "And we have seen and do testify that the Father sent the Son to be the Saviour of the world."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_12_28",
+    "date": "12-28",
+    "reference": {
+      "fr": "Jean 1:4",
+      "en": "John 1:4"
+    },
+    "text": {
+      "fr": "En elle était la vie, et la vie était la lumière des hommes.",
+      "en": "In him was life; and the life was the light of men."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_12_29",
+    "date": "12-29",
+    "reference": {
+      "fr": "Jean 1:5",
+      "en": "John 1:5"
+    },
+    "text": {
+      "fr": "La lumière luit dans les ténèbres, et les ténèbres ne l'ont point reçue.",
+      "en": "And the light shineth in darkness; and the darkness comprehended it not."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_12_30",
+    "date": "12-30",
+    "reference": {
+      "fr": "Jean 1:9",
+      "en": "John 1:9"
+    },
+    "text": {
+      "fr": "Cette lumière était la véritable lumière, qui, en venant dans le monde, éclaire tout homme.",
+      "en": "That was the true Light, which lighteth every man that cometh into the world."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  },
+  {
+    "id": "verse_12_31",
+    "date": "12-31",
+    "reference": {
+      "fr": "Ésaïe 40:5",
+      "en": "Isaiah 40:5"
+    },
+    "text": {
+      "fr": "Alors la gloire de l'Éternel sera révélée, Et au même instant toute chair la verra; Car la bouche de l'Éternel a parlé.",
+      "en": "And the glory of the LORD shall be revealed, and all flesh shall see it together: for the mouth of the LORD hath spoken it."
+    },
+    "translation": {
+      "fr": "Louis Segond 1910",
+      "en": "King James Version"
+    },
+    "review": true
+  }
+]

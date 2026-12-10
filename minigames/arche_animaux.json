@@ -1,0 +1,248 @@
+{
+  "gameId": "arche_animaux",
+  "review": true,
+  "fr": [
+    {
+      "id": "arche_collines",
+      "title": "Les animaux des collines",
+      "maxLives": 3,
+      "floodSeconds": 80,
+      "pairs": [
+        { "id": "colombe", "name": "Colombe", "animal": "colombe", "motif": "colombe" },
+        { "id": "brebis", "name": "Brebis", "animal": "brebis", "motif": "animaux" },
+        { "id": "cerf", "name": "Cerf", "animal": "cerf", "motif": "animaux" },
+        { "id": "tortue", "name": "Tortue", "animal": "tortue", "motif": "animaux" }
+      ]
+    },
+    {
+      "id": "arche_savane",
+      "title": "Les grands voyageurs",
+      "maxLives": 3,
+      "floodSeconds": 75,
+      "pairs": [
+        { "id": "lion", "name": "Lion", "animal": "lion", "motif": "animaux" },
+        { "id": "elephant", "name": "Éléphant", "animal": "elephant", "motif": "animaux" },
+        { "id": "girafe", "name": "Girafe", "animal": "girafe", "motif": "animaux" },
+        { "id": "chameau", "name": "Chameau", "animal": "chameau", "motif": "animaux" }
+      ]
+    },
+    {
+      "id": "arche_nuits",
+      "title": "Avant la tombée du soir",
+      "maxLives": 3,
+      "floodSeconds": 70,
+      "pairs": [
+        { "id": "hibou", "name": "Hibou", "animal": "hibou", "motif": "animaux" },
+        { "id": "renard", "name": "Renard", "animal": "renard", "motif": "animaux" },
+        { "id": "corbeau", "name": "Corbeau", "animal": "corbeau", "motif": "animaux" },
+        { "id": "belier", "name": "Bélier", "animal": "belier", "motif": "animaux" }
+      ]
+    },
+    {
+      "id": "arche_pluie",
+      "title": "Les nuages s'amoncellent",
+      "maxLives": 3,
+      "floodSeconds": 65,
+      "pairs": [
+        { "id": "colombe", "name": "Colombe", "animal": "colombe", "motif": "colombe" },
+        { "id": "lion", "name": "Lion", "animal": "lion", "motif": "animaux" },
+        { "id": "chameau", "name": "Chameau", "animal": "chameau", "motif": "animaux" },
+        { "id": "hibou", "name": "Hibou", "animal": "hibou", "motif": "animaux" }
+      ]
+    },
+    {
+      "id": "arche_derniers",
+      "title": "Dernier embarquement",
+      "maxLives": 3,
+      "floodSeconds": 60,
+      "pairs": [
+        { "id": "elephant", "name": "Éléphant", "animal": "elephant", "motif": "animaux" },
+        { "id": "girafe", "name": "Girafe", "animal": "girafe", "motif": "animaux" },
+        { "id": "brebis", "name": "Brebis", "animal": "brebis", "motif": "animaux" },
+        { "id": "belier", "name": "Bélier", "animal": "belier", "motif": "animaux" }
+      ]
+    },
+    {
+      "id": "arche_riviere",
+      "title": "Près du torrent",
+      "maxLives": 3,
+      "floodSeconds": 58,
+      "pairs": [
+        { "id": "cerf", "name": "Cerf", "animal": "cerf", "motif": "animaux" },
+        { "id": "tortue", "name": "Tortue", "animal": "tortue", "motif": "animaux" },
+        { "id": "corbeau", "name": "Corbeau", "animal": "corbeau", "motif": "animaux" },
+        { "id": "renard", "name": "Renard", "animal": "renard", "motif": "animaux" }
+      ]
+    },
+    {
+      "id": "arche_monts",
+      "title": "Les hauteurs",
+      "maxLives": 3,
+      "floodSeconds": 56,
+      "pairs": [
+        { "id": "belier", "name": "Bélier", "animal": "belier", "motif": "animaux" },
+        { "id": "lion", "name": "Lion", "animal": "lion", "motif": "animaux" },
+        { "id": "colombe", "name": "Colombe", "animal": "colombe", "motif": "colombe" },
+        { "id": "cerf", "name": "Cerf", "animal": "cerf", "motif": "animaux" }
+      ]
+    },
+    {
+      "id": "arche_vent",
+      "title": "Le vent se lève",
+      "maxLives": 3,
+      "floodSeconds": 54,
+      "pairs": [
+        { "id": "elephant", "name": "Éléphant", "animal": "elephant", "motif": "animaux" },
+        { "id": "chameau", "name": "Chameau", "animal": "chameau", "motif": "animaux" },
+        { "id": "corbeau", "name": "Corbeau", "animal": "corbeau", "motif": "animaux" },
+        { "id": "brebis", "name": "Brebis", "animal": "brebis", "motif": "animaux" }
+      ]
+    },
+    {
+      "id": "arche_orage",
+      "title": "Sous les nuées",
+      "maxLives": 3,
+      "floodSeconds": 52,
+      "pairs": [
+        { "id": "girafe", "name": "Girafe", "animal": "girafe", "motif": "animaux" },
+        { "id": "renard", "name": "Renard", "animal": "renard", "motif": "animaux" },
+        { "id": "tortue", "name": "Tortue", "animal": "tortue", "motif": "animaux" },
+        { "id": "hibou", "name": "Hibou", "animal": "hibou", "motif": "animaux" }
+      ]
+    },
+    {
+      "id": "arche_porte",
+      "title": "Avant la fermeture",
+      "maxLives": 3,
+      "floodSeconds": 50,
+      "pairs": [
+        { "id": "colombe", "name": "Colombe", "animal": "colombe", "motif": "colombe" },
+        { "id": "lion", "name": "Lion", "animal": "lion", "motif": "animaux" },
+        { "id": "belier", "name": "Bélier", "animal": "belier", "motif": "animaux" },
+        { "id": "girafe", "name": "Girafe", "animal": "girafe", "motif": "animaux" }
+      ]
+    }
+  ],
+  "en": [
+    {
+      "id": "arche_collines",
+      "title": "Creatures of the Hills",
+      "maxLives": 3,
+      "floodSeconds": 80,
+      "pairs": [
+        { "id": "colombe", "name": "Dove", "animal": "colombe", "motif": "colombe" },
+        { "id": "brebis", "name": "Sheep", "animal": "brebis", "motif": "animaux" },
+        { "id": "cerf", "name": "Deer", "animal": "cerf", "motif": "animaux" },
+        { "id": "tortue", "name": "Turtle", "animal": "tortue", "motif": "animaux" }
+      ]
+    },
+    {
+      "id": "arche_savane",
+      "title": "Great Travelers",
+      "maxLives": 3,
+      "floodSeconds": 75,
+      "pairs": [
+        { "id": "lion", "name": "Lion", "animal": "lion", "motif": "animaux" },
+        { "id": "elephant", "name": "Elephant", "animal": "elephant", "motif": "animaux" },
+        { "id": "girafe", "name": "Giraffe", "animal": "girafe", "motif": "animaux" },
+        { "id": "chameau", "name": "Camel", "animal": "chameau", "motif": "animaux" }
+      ]
+    },
+    {
+      "id": "arche_nuits",
+      "title": "Before Nightfall",
+      "maxLives": 3,
+      "floodSeconds": 70,
+      "pairs": [
+        { "id": "hibou", "name": "Owl", "animal": "hibou", "motif": "animaux" },
+        { "id": "renard", "name": "Fox", "animal": "renard", "motif": "animaux" },
+        { "id": "corbeau", "name": "Raven", "animal": "corbeau", "motif": "animaux" },
+        { "id": "belier", "name": "Ram", "animal": "belier", "motif": "animaux" }
+      ]
+    },
+    {
+      "id": "arche_pluie",
+      "title": "Gathering Clouds",
+      "maxLives": 3,
+      "floodSeconds": 65,
+      "pairs": [
+        { "id": "colombe", "name": "Dove", "animal": "colombe", "motif": "colombe" },
+        { "id": "lion", "name": "Lion", "animal": "lion", "motif": "animaux" },
+        { "id": "chameau", "name": "Camel", "animal": "chameau", "motif": "animaux" },
+        { "id": "hibou", "name": "Owl", "animal": "hibou", "motif": "animaux" }
+      ]
+    },
+    {
+      "id": "arche_derniers",
+      "title": "Final Boarding",
+      "maxLives": 3,
+      "floodSeconds": 60,
+      "pairs": [
+        { "id": "elephant", "name": "Elephant", "animal": "elephant", "motif": "animaux" },
+        { "id": "girafe", "name": "Giraffe", "animal": "girafe", "motif": "animaux" },
+        { "id": "brebis", "name": "Sheep", "animal": "brebis", "motif": "animaux" },
+        { "id": "belier", "name": "Ram", "animal": "belier", "motif": "animaux" }
+      ]
+    },
+    {
+      "id": "arche_riviere",
+      "title": "By the Brook",
+      "maxLives": 3,
+      "floodSeconds": 58,
+      "pairs": [
+        { "id": "cerf", "name": "Deer", "animal": "cerf", "motif": "animaux" },
+        { "id": "tortue", "name": "Turtle", "animal": "tortue", "motif": "animaux" },
+        { "id": "corbeau", "name": "Raven", "animal": "corbeau", "motif": "animaux" },
+        { "id": "renard", "name": "Fox", "animal": "renard", "motif": "animaux" }
+      ]
+    },
+    {
+      "id": "arche_monts",
+      "title": "High Ground",
+      "maxLives": 3,
+      "floodSeconds": 56,
+      "pairs": [
+        { "id": "belier", "name": "Ram", "animal": "belier", "motif": "animaux" },
+        { "id": "lion", "name": "Lion", "animal": "lion", "motif": "animaux" },
+        { "id": "colombe", "name": "Dove", "animal": "colombe", "motif": "colombe" },
+        { "id": "cerf", "name": "Deer", "animal": "cerf", "motif": "animaux" }
+      ]
+    },
+    {
+      "id": "arche_vent",
+      "title": "Rising Wind",
+      "maxLives": 3,
+      "floodSeconds": 54,
+      "pairs": [
+        { "id": "elephant", "name": "Elephant", "animal": "elephant", "motif": "animaux" },
+        { "id": "chameau", "name": "Camel", "animal": "chameau", "motif": "animaux" },
+        { "id": "corbeau", "name": "Raven", "animal": "corbeau", "motif": "animaux" },
+        { "id": "brebis", "name": "Sheep", "animal": "brebis", "motif": "animaux" }
+      ]
+    },
+    {
+      "id": "arche_orage",
+      "title": "Under the Clouds",
+      "maxLives": 3,
+      "floodSeconds": 52,
+      "pairs": [
+        { "id": "girafe", "name": "Giraffe", "animal": "girafe", "motif": "animaux" },
+        { "id": "renard", "name": "Fox", "animal": "renard", "motif": "animaux" },
+        { "id": "tortue", "name": "Turtle", "animal": "tortue", "motif": "animaux" },
+        { "id": "hibou", "name": "Owl", "animal": "hibou", "motif": "animaux" }
+      ]
+    },
+    {
+      "id": "arche_porte",
+      "title": "Before the Door Closes",
+      "maxLives": 3,
+      "floodSeconds": 50,
+      "pairs": [
+        { "id": "colombe", "name": "Dove", "animal": "colombe", "motif": "colombe" },
+        { "id": "lion", "name": "Lion", "animal": "lion", "motif": "animaux" },
+        { "id": "belier", "name": "Ram", "animal": "belier", "motif": "animaux" },
+        { "id": "girafe", "name": "Giraffe", "animal": "girafe", "motif": "animaux" }
+      ]
+    }
+  ]
+}

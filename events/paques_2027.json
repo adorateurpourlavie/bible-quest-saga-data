@@ -1,0 +1,388 @@
+{
+  "fr": [
+    {
+      "id": "ev_paques2027_q01",
+      "lang": "fr",
+      "chapter": 902,
+      "level": 1,
+      "type": "qcm",
+      "prompt": "Sur quelle monture Jésus entra-t-il à Jérusalem le jour des Rameaux ?",
+      "explanation": "Jésus entra à Jérusalem monté sur un ânon (le petit d'une ânesse), accomplissant la prophétie de Zacharie.",
+      "reference": "Matthieu 21:5-7",
+      "difficulty": 1,
+      "timeLimit": 25,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "options": ["Un cheval blanc", "Un ânon", "Un chameau", "Un char"],
+        "answer": 1
+      }
+    },
+    {
+      "id": "ev_paques2027_q02",
+      "lang": "fr",
+      "chapter": 902,
+      "level": 1,
+      "type": "vrai_faux",
+      "prompt": "La nuit précédant sa crucifixion, Jésus pria au jardin de Gethsémané.",
+      "explanation": "Vrai : Jésus alla avec ses disciples en un lieu appelé Gethsémané pour prier.",
+      "reference": "Matthieu 26:36",
+      "difficulty": 1,
+      "timeLimit": 20,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "answer": true
+      }
+    },
+    {
+      "id": "ev_paques2027_q03",
+      "lang": "fr",
+      "chapter": 902,
+      "level": 1,
+      "type": "qcm",
+      "prompt": "Qui aida Jésus à porter sa croix sur le chemin du Golgotha ?",
+      "explanation": "Les soldats réquisitionnèrent Simon de Cyrène pour porter la croix de Jésus.",
+      "reference": "Matthieu 27:32",
+      "difficulty": 2,
+      "timeLimit": 25,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "options": ["Joseph d'Arimathée", "Simon de Cyrène", "Nicodème", "Lazare"],
+        "answer": 1
+      }
+    },
+    {
+      "id": "ev_paques2027_q04",
+      "lang": "fr",
+      "chapter": 902,
+      "level": 1,
+      "type": "roue",
+      "prompt": "Que signifie le nom « Golgotha » ?",
+      "explanation": "Golgotha se traduit par « le lieu du crâne ».",
+      "reference": "Matthieu 27:33",
+      "difficulty": 2,
+      "timeLimit": 25,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "options": [
+          { "id": "oliviers", "label": "Mont des Oliviers", "avatar": "olive" },
+          { "id": "crane", "label": "Lieu du crâne", "avatar": "hill" },
+          { "id": "paix", "label": "Val de paix", "avatar": "valley" },
+          { "id": "berger", "label": "Champ du berger", "avatar": "field" }
+        ],
+        "answer": "crane"
+      }
+    },
+    {
+      "id": "ev_paques2027_q05",
+      "lang": "fr",
+      "chapter": 902,
+      "level": 1,
+      "type": "qcm",
+      "prompt": "Quel homme riche de Arimathée déposa le corps de Jésus dans un sépulcre neuf ?",
+      "explanation": "Joseph d'Arimathée demanda le corps à Pilate, l'enveloppa d'un linceul blanc et le mit dans son propre sépulcre neuf.",
+      "reference": "Matthieu 27:57-60",
+      "difficulty": 2,
+      "timeLimit": 25,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "options": ["Gamaliël", "Joseph d'Arimathée", "Barnabas", "Zachée"],
+        "answer": 1
+      }
+    },
+    {
+      "id": "ev_paques2027_q06",
+      "lang": "fr",
+      "chapter": 902,
+      "level": 2,
+      "type": "curseur",
+      "prompt": "Au bout de combien de jours Jésus ressuscita-t-il des morts ?",
+      "explanation": "Il ressuscita le troisième jour, selon les Écritures.",
+      "reference": "1 Corinthiens 15:4",
+      "difficulty": 1,
+      "timeLimit": 20,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "min": 1,
+        "max": 7,
+        "step": 1,
+        "answer": 3,
+        "tolerance": 0,
+        "unit": "jours"
+      }
+    },
+    {
+      "id": "ev_paques2027_q07",
+      "lang": "fr",
+      "chapter": 902,
+      "level": 2,
+      "type": "qcm",
+      "prompt": "Qui annonça aux femmes au tombeau : « Il n'est point ici; il est ressuscité » ?",
+      "explanation": "L'ange du Seigneur s'adressa aux femmes venues au sépulcre au lever du jour.",
+      "reference": "Matthieu 28:5-6",
+      "difficulty": 1,
+      "timeLimit": 25,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "options": ["Un soldat romain", "Un ange du Seigneur", "Un pharisien", "Le souverain sacrificateur"],
+        "answer": 1
+      }
+    },
+    {
+      "id": "ev_paques2027_q08",
+      "lang": "fr",
+      "chapter": 902,
+      "level": 2,
+      "type": "vrai_faux",
+      "prompt": "Deux disciples rencontrèrent Jésus ressuscité sur le chemin d'Emmaüs.",
+      "explanation": "Vrai : ce même jour, deux disciples se rendaient à Emmaüs lorsque Jésus s'approcha et fit route avec eux.",
+      "reference": "Luc 24:13-15",
+      "difficulty": 1,
+      "timeLimit": 20,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "answer": true
+      }
+    },
+    {
+      "id": "ev_paques2027_q09",
+      "lang": "fr",
+      "chapter": 902,
+      "level": 2,
+      "type": "qcm",
+      "prompt": "Quel apôtre n'était pas présent lors de la première apparition aux disciples et demanda à voir les marques des clous ?",
+      "explanation": "Thomas, appelé Didyme, n'était pas avec eux lorsque Jésus vint la première fois.",
+      "reference": "Jean 20:24-25",
+      "difficulty": 1,
+      "timeLimit": 25,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "options": ["André", "Thomas", "Philippe", "Matthieu"],
+        "answer": 1
+      }
+    },
+    {
+      "id": "ev_paques2027_q10",
+      "lang": "fr",
+      "chapter": 902,
+      "level": 2,
+      "type": "ordre",
+      "prompt": "Remets ces événements de la Semaine sainte et de Pâques dans l'ordre.",
+      "explanation": "Entrée à Jérusalem, prière à Gethsémané, tombeau vide au matin de Pâques, puis marche vers Emmaüs.",
+      "reference": "Matthieu 21-28; Luc 24",
+      "difficulty": 2,
+      "timeLimit": 35,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "items": [
+          "Entrée à Jérusalem le jour des Rameaux",
+          "Prière au jardin de Gethsémané",
+          "Découverte du tombeau vide",
+          "Rencontre sur le chemin d'Emmaüs"
+        ]
+      }
+    }
+  ],
+  "en": [
+    {
+      "id": "ev_paques2027_q01",
+      "lang": "en",
+      "chapter": 902,
+      "level": 1,
+      "type": "qcm",
+      "prompt": "What animal did Jesus ride upon when entering Jerusalem on Palm Sunday?",
+      "explanation": "Jesus entered Jerusalem sitting upon a colt, the foal of an ass, fulfilling Zechariah's prophecy.",
+      "reference": "Matthew 21:5-7",
+      "difficulty": 1,
+      "timeLimit": 25,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "options": ["A white horse", "A colt (young donkey)", "A camel", "A chariot"],
+        "answer": 1
+      }
+    },
+    {
+      "id": "ev_paques2027_q02",
+      "lang": "en",
+      "chapter": 902,
+      "level": 1,
+      "type": "vrai_faux",
+      "prompt": "On the night before his crucifixion, Jesus prayed in the garden of Gethsemane.",
+      "explanation": "True: Jesus came with his disciples unto a place called Gethsemane to pray.",
+      "reference": "Matthew 26:36",
+      "difficulty": 1,
+      "timeLimit": 20,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "answer": true
+      }
+    },
+    {
+      "id": "ev_paques2027_q03",
+      "lang": "en",
+      "chapter": 902,
+      "level": 1,
+      "type": "qcm",
+      "prompt": "Who was compelled to bear the cross of Jesus on the way to Golgotha?",
+      "explanation": "The soldiers found a man of Cyrene, Simon by name, whom they compelled to bear his cross.",
+      "reference": "Matthew 27:32",
+      "difficulty": 2,
+      "timeLimit": 25,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "options": ["Joseph of Arimathaea", "Simon of Cyrene", "Nicodemus", "Lazarus"],
+        "answer": 1
+      }
+    },
+    {
+      "id": "ev_paques2027_q04",
+      "lang": "en",
+      "chapter": 902,
+      "level": 1,
+      "type": "roue",
+      "prompt": "What is the meaning of the name 'Golgotha'?",
+      "explanation": "Golgotha is interpreted as 'a place of a skull'.",
+      "reference": "Matthew 27:33",
+      "difficulty": 2,
+      "timeLimit": 25,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "options": [
+          { "id": "oliviers", "label": "Mount of Olives", "avatar": "olive" },
+          { "id": "crane", "label": "Place of a skull", "avatar": "hill" },
+          { "id": "paix", "label": "Valley of peace", "avatar": "valley" },
+          { "id": "berger", "label": "Shepherd's field", "avatar": "field" }
+        ],
+        "answer": "crane"
+      }
+    },
+    {
+      "id": "ev_paques2027_q05",
+      "lang": "en",
+      "chapter": 902,
+      "level": 1,
+      "type": "qcm",
+      "prompt": "Which rich man of Arimathaea laid Jesus' body in his own new tomb?",
+      "explanation": "Joseph of Arimathaea begged the body from Pilate, wrapped it in clean linen, and laid it in his own new tomb.",
+      "reference": "Matthew 27:57-60",
+      "difficulty": 2,
+      "timeLimit": 25,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "options": ["Gamaliel", "Joseph of Arimathaea", "Barnabas", "Zacchaeus"],
+        "answer": 1
+      }
+    },
+    {
+      "id": "ev_paques2027_q06",
+      "lang": "en",
+      "chapter": 902,
+      "level": 2,
+      "type": "curseur",
+      "prompt": "On which day did Jesus rise again from the dead?",
+      "explanation": "He rose again the third day according to the scriptures.",
+      "reference": "1 Corinthians 15:4",
+      "difficulty": 1,
+      "timeLimit": 20,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "min": 1,
+        "max": 7,
+        "step": 1,
+        "answer": 3,
+        "tolerance": 0,
+        "unit": "days"
+      }
+    },
+    {
+      "id": "ev_paques2027_q07",
+      "lang": "en",
+      "chapter": 902,
+      "level": 2,
+      "type": "qcm",
+      "prompt": "Who announced to the women at the tomb: 'He is not here: for he is risen'?",
+      "explanation": "The angel of the Lord spoke unto the women who came to see the sepulchre.",
+      "reference": "Matthew 28:5-6",
+      "difficulty": 1,
+      "timeLimit": 25,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "options": ["A Roman soldier", "An angel of the Lord", "A Pharisee", "The high priest"],
+        "answer": 1
+      }
+    },
+    {
+      "id": "ev_paques2027_q08",
+      "lang": "en",
+      "chapter": 902,
+      "level": 2,
+      "type": "vrai_faux",
+      "prompt": "Two disciples met the risen Jesus on the road to Emmaus.",
+      "explanation": "True: that same day two of them went to a village called Emmaus, and Jesus himself drew near and went with them.",
+      "reference": "Luke 24:13-15",
+      "difficulty": 1,
+      "timeLimit": 20,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "answer": true
+      }
+    },
+    {
+      "id": "ev_paques2027_q09",
+      "lang": "en",
+      "chapter": 902,
+      "level": 2,
+      "type": "qcm",
+      "prompt": "Which apostle was absent during Jesus' first appearance to the disciples and asked to see the print of the nails?",
+      "explanation": "Thomas, called Didymus, was not with them when Jesus first came.",
+      "reference": "John 20:24-25",
+      "difficulty": 1,
+      "timeLimit": 25,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "options": ["Andrew", "Thomas", "Philip", "Matthew"],
+        "answer": 1
+      }
+    },
+    {
+      "id": "ev_paques2027_q10",
+      "lang": "en",
+      "chapter": 902,
+      "level": 2,
+      "type": "ordre",
+      "prompt": "Place these Holy Week and Easter events in chronological order.",
+      "explanation": "Triumphal entry into Jerusalem, prayer in Gethsemane, empty tomb on Easter morning, and walk to Emmaus.",
+      "reference": "Matthew 21-28; Luke 24",
+      "difficulty": 2,
+      "timeLimit": 35,
+      "contributor": null,
+      "review": true,
+      "payload": {
+        "items": [
+          "Entry into Jerusalem on Palm Sunday",
+          "Prayer in the garden of Gethsemane",
+          "Discovery of the empty tomb",
+          "Encounter on the road to Emmaus"
+        ]
+      }
+    }
+  ]
+}

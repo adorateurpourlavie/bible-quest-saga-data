@@ -1,0 +1,188 @@
+{
+  "gameId": "verset_mele",
+  "review": true,
+  "fr": [
+    {
+      "id": "vm_genese_1_1",
+      "verseId": "verse_01_01",
+      "reference": "Genèse 1:1",
+      "translation": "Louis Segond 1910",
+      "text": "Au commencement, Dieu créa les cieux et la terre.",
+      "decoys": ["mer", "lumière"],
+      "maxMistakes": 3
+    },
+    {
+      "id": "vm_psaume_23_1",
+      "verseId": "verse_01_02",
+      "reference": "Psaume 23:1",
+      "translation": "Louis Segond 1910",
+      "text": "L'Éternel est mon berger: je ne manquerai de rien.",
+      "decoys": ["roi", "brebis"],
+      "maxMistakes": 3
+    },
+    {
+      "id": "vm_philippiens_4_13",
+      "verseId": "verse_01_05",
+      "reference": "Philippiens 4:13",
+      "translation": "Louis Segond 1910",
+      "text": "Je puis tout par celui qui me fortifie.",
+      "decoys": ["crains", "paix"],
+      "maxMistakes": 3
+    },
+    {
+      "id": "vm_psaume_119_105",
+      "verseId": "verse_01_10",
+      "reference": "Psaume 119:105",
+      "translation": "Louis Segond 1910",
+      "text": "Ta parole est une lampe à mes pieds, Et une lumière sur mon sentier.",
+      "decoys": ["étoile", "voix"],
+      "maxMistakes": 3
+    },
+    {
+      "id": "vm_1_jean_4_8",
+      "verseId": "verse_01_23",
+      "reference": "1 Jean 4:8",
+      "translation": "Louis Segond 1910",
+      "text": "Celui qui n'aime pas n'a pas connu Dieu, car Dieu est amour.",
+      "decoys": ["vérité", "grâce"],
+      "maxMistakes": 3
+    },
+    {
+      "id": "vm_luc_1_37",
+      "verseId": "verse_03_09",
+      "reference": "Luc 1:37",
+      "translation": "Louis Segond 1910",
+      "text": "Car rien n'est impossible à Dieu.",
+      "decoys": ["caché", "lointain"],
+      "maxMistakes": 3
+    },
+    {
+      "id": "vm_proverbes_3_6",
+      "verseId": "verse_01_08",
+      "reference": "Proverbes 3:6",
+      "translation": "Louis Segond 1910",
+      "text": "Reconnais-le dans toutes tes voies, Et il aplanira tes sentiers.",
+      "decoys": ["montagnes", "couronne"],
+      "maxMistakes": 3
+    },
+    {
+      "id": "vm_psaume_150_6",
+      "verseId": "verse_01_19",
+      "reference": "Psaume 150:6",
+      "translation": "Louis Segond 1910",
+      "text": "Que tout ce qui respire loue l'Éternel! Louez l'Éternel!",
+      "decoys": ["chante", "harpe"],
+      "maxMistakes": 3
+    },
+    {
+      "id": "vm_philippiens_4_4",
+      "verseId": "verse_01_27",
+      "reference": "Philippiens 4:4",
+      "translation": "Louis Segond 1910",
+      "text": "Réjouissez-vous toujours dans le Seigneur; je le répète, réjouissez-vous.",
+      "decoys": ["paix", "priez"],
+      "maxMistakes": 3
+    },
+    {
+      "id": "vm_hebreux_13_8",
+      "verseId": "verse_01_30",
+      "reference": "Hébreux 13:8",
+      "translation": "Louis Segond 1910",
+      "text": "Jésus-Christ est le même hier, aujourd'hui, et éternellement.",
+      "decoys": ["demain", "lumière"],
+      "maxMistakes": 3
+    }
+  ],
+  "en": [
+    {
+      "id": "vm_genese_1_1",
+      "verseId": "verse_01_01",
+      "reference": "Genesis 1:1",
+      "translation": "King James Version",
+      "text": "In the beginning God created the heaven and the earth.",
+      "decoys": ["sea", "light"],
+      "maxMistakes": 3
+    },
+    {
+      "id": "vm_psaume_23_1",
+      "verseId": "verse_01_02",
+      "reference": "Psalm 23:1",
+      "translation": "King James Version",
+      "text": "The LORD is my shepherd; I shall not want.",
+      "decoys": ["king", "sheep"],
+      "maxMistakes": 3
+    },
+    {
+      "id": "vm_philippiens_4_13",
+      "verseId": "verse_01_05",
+      "reference": "Philippians 4:13",
+      "translation": "King James Version",
+      "text": "I can do all things through Christ which strengtheneth me.",
+      "decoys": ["fear", "peace"],
+      "maxMistakes": 3
+    },
+    {
+      "id": "vm_psaume_119_105",
+      "verseId": "verse_01_10",
+      "reference": "Psalm 119:105",
+      "translation": "King James Version",
+      "text": "Thy word is a lamp unto my feet, and a light unto my path.",
+      "decoys": ["star", "voice"],
+      "maxMistakes": 3
+    },
+    {
+      "id": "vm_1_jean_4_8",
+      "verseId": "verse_01_23",
+      "reference": "1 John 4:8",
+      "translation": "King James Version",
+      "text": "He that loveth not knoweth not God; for God is love.",
+      "decoys": ["truth", "grace"],
+      "maxMistakes": 3
+    },
+    {
+      "id": "vm_luc_1_37",
+      "verseId": "verse_03_09",
+      "reference": "Luke 1:37",
+      "translation": "King James Version",
+      "text": "For with God nothing shall be impossible.",
+      "decoys": ["hidden", "far"],
+      "maxMistakes": 3
+    },
+    {
+      "id": "vm_proverbes_3_6",
+      "verseId": "verse_01_08",
+      "reference": "Proverbs 3:6",
+      "translation": "King James Version",
+      "text": "In all thy ways acknowledge him, and he shall direct thy paths.",
+      "decoys": ["mountains", "crown"],
+      "maxMistakes": 3
+    },
+    {
+      "id": "vm_psaume_150_6",
+      "verseId": "verse_01_19",
+      "reference": "Psalm 150:6",
+      "translation": "King James Version",
+      "text": "Let every thing that hath breath praise the LORD. Praise ye the LORD.",
+      "decoys": ["sing", "harp"],
+      "maxMistakes": 3
+    },
+    {
+      "id": "vm_philippiens_4_4",
+      "verseId": "verse_01_27",
+      "reference": "Philippians 4:4",
+      "translation": "King James Version",
+      "text": "Rejoice in the Lord alway: and again I say, Rejoice.",
+      "decoys": ["peace", "pray"],
+      "maxMistakes": 3
+    },
+    {
+      "id": "vm_hebreux_13_8",
+      "verseId": "verse_01_30",
+      "reference": "Hebrews 13:8",
+      "translation": "King James Version",
+      "text": "Jesus Christ the same yesterday, and to day, and for ever.",
+      "decoys": ["tomorrow", "light"],
+      "maxMistakes": 3
+    }
+  ]
+}

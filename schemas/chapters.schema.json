@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Bible Quest Saga Chapters Feed",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "required": ["id", "title", "books", "levels", "color"],
+    "properties": {
+      "id": { "type": "integer", "minimum": 1 },
+      "title": {
+        "type": "object",
+        "required": ["fr", "en"],
+        "properties": {
+          "fr": { "type": "string", "minLength": 1 },
+          "en": { "type": "string", "minLength": 1 }
+        }
+      },
+      "books": { "type": "string", "minLength": 1 },
+      "levels": { "type": "integer", "minimum": 1 },
+      "color": {
+        "type": "string",
+        "enum": ["vert", "soleil", "corail", "ciel", "lavande"]
+      },
+      "levelInfo": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": ["title", "motif"],
+          "properties": {
+            "title": {
+              "type": "object",
+              "required": ["fr", "en"],
+              "properties": {
+                "fr": { "type": "string", "minLength": 1 },
+                "en": { "type": "string", "minLength": 1 }
+              }
+            },
+            "motif": {
+              "type": "string",
+              "enum": [
+                "pluie",
+                "arche",
+                "animaux",
+                "olivier",
+                "arc_en_ciel",
+                "colombe",
+                "soleil",
+                "lune",
+                "etoiles",
+                "vagues",
+                "foret",
+                "fleur",
+                "montagne",
+                "tente",
+                "feu",
+                "puits",
+                "livre",
+                "coeur",
+                "couronne",
+                "lampe"
+              ]
+            }
+          }
+        }
+      },
+      "review": { "type": "boolean" }
+    }
+  }
+}

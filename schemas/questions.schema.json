@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Bible Quest Saga Questions Feed",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "lang",
+      "chapter",
+      "level",
+      "type",
+      "prompt",
+      "explanation",
+      "reference",
+      "difficulty",
+      "timeLimit",
+      "payload"
+    ],
+    "properties": {
+      "id": { "type": "string", "minLength": 1 },
+      "lang": { "type": "string", "enum": ["fr", "en"] },
+      "chapter": { "type": "integer", "minimum": 1 },
+      "level": { "type": "integer", "minimum": 1 },
+      "type": {
+        "type": "string",
+        "enum": ["qcm", "vrai_faux", "curseur", "jauge", "roue", "ordre"]
+      },
+      "prompt": { "type": "string", "minLength": 1 },
+      "explanation": { "type": "string" },
+      "reference": { "type": "string" },
+      "difficulty": { "type": "integer", "minimum": 1, "maximum": 3 },
+      "timeLimit": { "type": "integer", "minimum": 5, "maximum": 120 },
+      "contributor": { "type": ["string", "null"] },
+      "review": { "type": "boolean" },
+      "payload": { "type": "object" }
+    }
+  }
+}

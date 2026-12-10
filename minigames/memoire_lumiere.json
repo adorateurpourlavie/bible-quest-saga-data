@@ -1,0 +1,268 @@
+{
+  "gameId": "memoire_lumiere",
+  "review": true,
+  "fr": [
+    {
+      "id": "mem_creation",
+      "title": "Les œuvres de la Création",
+      "fresco": "creation",
+      "pairs": [
+        { "id": "soleil", "label": "Soleil", "motif": "soleil" },
+        { "id": "lune", "label": "Lune", "motif": "lune" },
+        { "id": "etoiles", "label": "Étoiles", "motif": "etoiles" },
+        { "id": "vagues", "label": "Mers", "motif": "vagues" },
+        { "id": "animaux", "label": "Animaux", "motif": "animaux" },
+        { "id": "olivier", "label": "Olivier", "motif": "olivier" }
+      ]
+    },
+    {
+      "id": "mem_arche",
+      "title": "L'alliance après le déluge",
+      "fresco": "arche",
+      "pairs": [
+        { "id": "arche", "label": "Arche", "motif": "arche" },
+        { "id": "colombe", "label": "Colombe", "motif": "colombe" },
+        { "id": "olivier", "label": "Rameau", "motif": "olivier" },
+        { "id": "arc", "label": "Arc-en-ciel", "motif": "arc_en_ciel" },
+        { "id": "montagne", "label": "Mont Ararat", "motif": "montagne" },
+        { "id": "animaux", "label": "Animaux", "motif": "animaux" }
+      ]
+    },
+    {
+      "id": "mem_bon_berger",
+      "title": "Sur les pas du Bon Berger",
+      "fresco": "bon_berger",
+      "pairs": [
+        { "id": "brebis", "label": "Brebis", "motif": "animaux" },
+        { "id": "colline", "label": "Colline", "motif": "montagne" },
+        { "id": "ruisseau", "label": "Eaux paisibles", "motif": "vagues" },
+        { "id": "aube", "label": "Aurore", "motif": "soleil" },
+        { "id": "paturage", "label": "Vert pâturage", "motif": "olivier" },
+        { "id": "lampe", "label": "Lumière", "motif": "lampe" }
+      ]
+    },
+    {
+      "id": "mem_nativite",
+      "title": "La nuit de Bethléem",
+      "fresco": "nativite",
+      "pairs": [
+        { "id": "etoile", "label": "Étoile", "motif": "etoiles" },
+        { "id": "nuit", "label": "Nuit calme", "motif": "lune" },
+        { "id": "lampe", "label": "Veillée", "motif": "lampe" },
+        { "id": "troupeau", "label": "Troupeau", "motif": "animaux" },
+        { "id": "couronne", "label": "Roi promis", "motif": "couronne" },
+        { "id": "paix", "label": "Paix", "motif": "colombe" }
+      ]
+    },
+    {
+      "id": "mem_cene",
+      "title": "La chambre haute",
+      "fresco": "cene",
+      "pairs": [
+        { "id": "lampe", "label": "Lampe du soir", "motif": "lampe" },
+        { "id": "soir", "label": "Soir de Pâque", "motif": "lune" },
+        { "id": "mont_oliviers", "label": "Mont des Oliviers", "motif": "olivier" },
+        { "id": "royaume", "label": "Royaume", "motif": "couronne" },
+        { "id": "paix", "label": "Paix donnée", "motif": "colombe" },
+        { "id": "esperance", "label": "Promesse", "motif": "etoiles" }
+      ]
+    },
+    {
+      "id": "mem_creation_eaux",
+      "title": "Terre, mers et lumière",
+      "fresco": "creation",
+      "pairs": [
+        { "id": "lumiere", "label": "Aube", "motif": "soleil" },
+        { "id": "poissons", "label": "Poissons", "motif": "poisson" },
+        { "id": "plantes", "label": "Olivier", "motif": "olivier" },
+        { "id": "buisson", "label": "Buisson", "motif": "buisson" },
+        { "id": "monts", "label": "Montagnes", "motif": "montagne" },
+        { "id": "oceans", "label": "Eaux profondes", "motif": "vagues" }
+      ]
+    },
+    {
+      "id": "mem_arche_alliance",
+      "title": "Après la grande pluie",
+      "fresco": "arche",
+      "pairs": [
+        { "id": "vaisseau", "label": "Arche", "motif": "arche" },
+        { "id": "messagere", "label": "Colombe", "motif": "colombe" },
+        { "id": "poissons", "label": "Poissons", "motif": "poisson" },
+        { "id": "eaux", "label": "Flots", "motif": "vagues" },
+        { "id": "alliance", "label": "Arc-en-ciel", "motif": "arc_en_ciel" },
+        { "id": "troupeau", "label": "Animaux", "motif": "animaux" }
+      ]
+    },
+    {
+      "id": "mem_berger_louange",
+      "title": "Cantique du berger",
+      "fresco": "bon_berger",
+      "pairs": [
+        { "id": "harpe", "label": "Harpe", "motif": "harpe" },
+        { "id": "brebis", "label": "Troupeau", "motif": "animaux" },
+        { "id": "provision", "label": "Pain du jour", "motif": "pain" },
+        { "id": "sommet", "label": "Colline", "motif": "montagne" },
+        { "id": "matin", "label": "Soleil levant", "motif": "soleil" },
+        { "id": "feu", "label": "Buisson", "motif": "buisson" }
+      ]
+    },
+    {
+      "id": "mem_nativite_joie",
+      "title": "Veille et louange",
+      "fresco": "nativite",
+      "pairs": [
+        { "id": "astre", "label": "Étoile", "motif": "etoiles" },
+        { "id": "clarte", "label": "Lune claire", "motif": "lune" },
+        { "id": "chant", "label": "Harpe des anges", "motif": "harpe" },
+        { "id": "roi", "label": "Couronne", "motif": "couronne" },
+        { "id": "annonce", "label": "Paix sur terre", "motif": "colombe" },
+        { "id": "veille", "label": "Lampe", "motif": "lampe" }
+      ]
+    },
+    {
+      "id": "mem_cene_partage",
+      "title": "Le repas partagé",
+      "fresco": "cene",
+      "pairs": [
+        { "id": "pain", "label": "Pain rompu", "motif": "pain" },
+        { "id": "poisson", "label": "Poisson", "motif": "poisson" },
+        { "id": "lumiere", "label": "Lampe", "motif": "lampe" },
+        { "id": "jardin", "label": "Oliviers", "motif": "olivier" },
+        { "id": "paix", "label": "Paix", "motif": "colombe" },
+        { "id": "serviteur", "label": "Royaume", "motif": "couronne" }
+      ]
+    }
+  ],
+  "en": [
+    {
+      "id": "mem_creation",
+      "title": "Works of Creation",
+      "fresco": "creation",
+      "pairs": [
+        { "id": "soleil", "label": "Sun", "motif": "soleil" },
+        { "id": "lune", "label": "Moon", "motif": "lune" },
+        { "id": "etoiles", "label": "Stars", "motif": "etoiles" },
+        { "id": "vagues", "label": "Seas", "motif": "vagues" },
+        { "id": "animaux", "label": "Animals", "motif": "animaux" },
+        { "id": "olivier", "label": "Olive Tree", "motif": "olivier" }
+      ]
+    },
+    {
+      "id": "mem_arche",
+      "title": "Covenant After the Flood",
+      "fresco": "arche",
+      "pairs": [
+        { "id": "arche", "label": "Ark", "motif": "arche" },
+        { "id": "colombe", "label": "Dove", "motif": "colombe" },
+        { "id": "olivier", "label": "Olive Leaf", "motif": "olivier" },
+        { "id": "arc", "label": "Rainbow", "motif": "arc_en_ciel" },
+        { "id": "montagne", "label": "Mount Ararat", "motif": "montagne" },
+        { "id": "animaux", "label": "Creatures", "motif": "animaux" }
+      ]
+    },
+    {
+      "id": "mem_bon_berger",
+      "title": "Following the Good Shepherd",
+      "fresco": "bon_berger",
+      "pairs": [
+        { "id": "brebis", "label": "Sheep", "motif": "animaux" },
+        { "id": "colline", "label": "Hillside", "motif": "montagne" },
+        { "id": "ruisseau", "label": "Still Waters", "motif": "vagues" },
+        { "id": "aube", "label": "Morning Sun", "motif": "soleil" },
+        { "id": "paturage", "label": "Green Pasture", "motif": "olivier" },
+        { "id": "lampe", "label": "Guiding Light", "motif": "lampe" }
+      ]
+    },
+    {
+      "id": "mem_nativite",
+      "title": "Night in Bethlehem",
+      "fresco": "nativite",
+      "pairs": [
+        { "id": "etoile", "label": "Star", "motif": "etoiles" },
+        { "id": "nuit", "label": "Silent Night", "motif": "lune" },
+        { "id": "lampe", "label": "Watch Lamp", "motif": "lampe" },
+        { "id": "troupeau", "label": "Flock", "motif": "animaux" },
+        { "id": "couronne", "label": "Promised King", "motif": "couronne" },
+        { "id": "paix", "label": "Peace", "motif": "colombe" }
+      ]
+    },
+    {
+      "id": "mem_cene",
+      "title": "The Upper Room",
+      "fresco": "cene",
+      "pairs": [
+        { "id": "lampe", "label": "Evening Lamp", "motif": "lampe" },
+        { "id": "soir", "label": "Passover Night", "motif": "lune" },
+        { "id": "mont_oliviers", "label": "Mount of Olives", "motif": "olivier" },
+        { "id": "royaume", "label": "Kingdom", "motif": "couronne" },
+        { "id": "paix", "label": "Gift of Peace", "motif": "colombe" },
+        { "id": "esperance", "label": "Promise", "motif": "etoiles" }
+      ]
+    },
+    {
+      "id": "mem_creation_eaux",
+      "title": "Land, Seas, and Light",
+      "fresco": "creation",
+      "pairs": [
+        { "id": "lumiere", "label": "Dawn", "motif": "soleil" },
+        { "id": "poissons", "label": "Fish", "motif": "poisson" },
+        { "id": "plantes", "label": "Olive Tree", "motif": "olivier" },
+        { "id": "buisson", "label": "Bush", "motif": "buisson" },
+        { "id": "monts", "label": "Mountains", "motif": "montagne" },
+        { "id": "oceans", "label": "Deep Waters", "motif": "vagues" }
+      ]
+    },
+    {
+      "id": "mem_arche_alliance",
+      "title": "After the Great Rain",
+      "fresco": "arche",
+      "pairs": [
+        { "id": "vaisseau", "label": "Ark", "motif": "arche" },
+        { "id": "messagere", "label": "Dove", "motif": "colombe" },
+        { "id": "poissons", "label": "Fish", "motif": "poisson" },
+        { "id": "eaux", "label": "Waters", "motif": "vagues" },
+        { "id": "alliance", "label": "Rainbow", "motif": "arc_en_ciel" },
+        { "id": "troupeau", "label": "Animals", "motif": "animaux" }
+      ]
+    },
+    {
+      "id": "mem_berger_louange",
+      "title": "Shepherd's Song",
+      "fresco": "bon_berger",
+      "pairs": [
+        { "id": "harpe", "label": "Harp", "motif": "harpe" },
+        { "id": "brebis", "label": "Flock", "motif": "animaux" },
+        { "id": "provision", "label": "Daily Bread", "motif": "pain" },
+        { "id": "sommet", "label": "Hilltop", "motif": "montagne" },
+        { "id": "matin", "label": "Rising Sun", "motif": "soleil" },
+        { "id": "feu", "label": "Bush", "motif": "buisson" }
+      ]
+    },
+    {
+      "id": "mem_nativite_joie",
+      "title": "Night Watch and Praise",
+      "fresco": "nativite",
+      "pairs": [
+        { "id": "astre", "label": "Star", "motif": "etoiles" },
+        { "id": "clarte", "label": "Clear Moon", "motif": "lune" },
+        { "id": "chant", "label": "Harp Song", "motif": "harpe" },
+        { "id": "roi", "label": "Crown", "motif": "couronne" },
+        { "id": "annonce", "label": "Peace on Earth", "motif": "colombe" },
+        { "id": "veille", "label": "Lamp", "motif": "lampe" }
+      ]
+    },
+    {
+      "id": "mem_cene_partage",
+      "title": "The Shared Meal",
+      "fresco": "cene",
+      "pairs": [
+        { "id": "pain", "label": "Broken Bread", "motif": "pain" },
+        { "id": "poisson", "label": "Fish", "motif": "poisson" },
+        { "id": "lumiere", "label": "Lamp", "motif": "lampe" },
+        { "id": "jardin", "label": "Olive Grove", "motif": "olivier" },
+        { "id": "paix", "label": "Peace", "motif": "colombe" },
+        { "id": "serviteur", "label": "Kingdom", "motif": "couronne" }
+      ]
+    }
+  ]
+}
