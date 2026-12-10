@@ -2,14 +2,14 @@
   "schema": 1,
   "feeds": {
     "questions": {
-      "version": 5,
+      "version": 6,
       "files": {
         "fr": "questions/fr.json",
         "en": "questions/en.json"
       }
     },
     "verses": {
-      "version": 3,
+      "version": 5,
       "file": "verses/verses.json"
     },
     "events": {
@@ -28,7 +28,7 @@
       "file": "config/config.json"
     },
     "chapters": {
-      "version": 5,
+      "version": 6,
       "file": "chapters.json"
     },
     "minigames": {

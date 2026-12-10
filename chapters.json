@@ -11,31 +11,35 @@
     "levelInfo": [
       {
         "title": {
+          "fr": "La grâce devant Dieu",
+          "en": "Noah Finds Favor"
+        },
+        "motif": "coeur",
+        "review": true
+      },
+      {
+        "title": {
           "fr": "Un homme fidèle à Dieu",
           "en": "A Man Faithful to God"
         },
-        "motif": "coeur"
+        "motif": "coeur",
+        "review": true
       },
       {
         "title": {
           "fr": "La construction de l'arche",
           "en": "Building the Wooden Ark"
         },
-        "motif": "arche"
+        "motif": "arche",
+        "review": true
       },
       {
         "title": {
           "fr": "L'entrée des animaux vivants",
           "en": "The Animals Enter Together"
         },
-        "motif": "animaux"
-      },
-      {
-        "title": {
-          "fr": "Les pluies du grand déluge",
-          "en": "The Great Flood Rains"
-        },
-        "motif": "pluie"
+        "motif": "animaux",
+        "review": true
       },
       {
         "title": {
@@ -46,31 +50,35 @@
       },
       {
         "title": {
-          "fr": "L'arc de l'alliance",
-          "en": "Sign of the Rainbow"
+          "fr": "La porte de l'arche",
+          "en": "Closing the Ark Door"
         },
-        "motif": "arc_en_ciel"
+        "motif": "arche",
+        "review": true
+      },
+      {
+        "title": {
+          "fr": "Les pluies du grand déluge",
+          "en": "The Great Flood Rains"
+        },
+        "motif": "pluie",
+        "review": true
+      },
+      {
+        "title": {
+          "fr": "Le retrait des grandes eaux",
+          "en": "The Floodwaters Gradually Subside"
+        },
+        "motif": "vagues",
+        "review": true
       },
       {
         "title": {
           "fr": "Les oiseaux messagers",
           "en": "Messenger Birds Sent Out"
         },
-        "motif": "colombe"
-      },
-      {
-        "title": {
-          "fr": "La grâce devant Dieu",
-          "en": "Noah Finds Favor"
-        },
-        "motif": "coeur"
-      },
-      {
-        "title": {
-          "fr": "La porte de l'arche",
-          "en": "Closing the Ark Door"
-        },
-        "motif": "arche"
+        "motif": "colombe",
+        "review": true
       },
       {
         "title": {
@@ -81,31 +89,35 @@
       },
       {
         "title": {
-          "fr": "Le retrait des grandes eaux",
-          "en": "The Floodwaters Gradually Subside"
-        },
-        "motif": "vagues"
-      },
-      {
-        "title": {
           "fr": "La promesse des saisons",
           "en": "Promise of Regular Seasons"
         },
-        "motif": "soleil"
+        "motif": "soleil",
+        "review": true
       },
       {
         "title": {
           "fr": "La bénédiction sur les fils",
           "en": "Blessings Upon the Family"
         },
-        "motif": "soleil"
+        "motif": "soleil",
+        "review": true
+      },
+      {
+        "title": {
+          "fr": "L'arc de l'alliance",
+          "en": "Sign of the Rainbow"
+        },
+        "motif": "arc_en_ciel",
+        "review": true
       },
       {
         "title": {
           "fr": "L'héritage des fils de Noé",
           "en": "Legacy of Noah's Sons"
         },
-        "motif": "couronne"
+        "motif": "couronne",
+        "review": true
       },
       {
         "title": {
@@ -132,28 +144,32 @@
           "fr": "Au commencement la Parole",
           "en": "In the Very Beginning"
         },
-        "motif": "livre"
+        "motif": "livre",
+        "review": true
       },
       {
         "title": {
           "fr": "La lumière dans les ténèbres",
           "en": "Light Piercing the Darkness"
         },
-        "motif": "lampe"
+        "motif": "lampe",
+        "review": true
       },
       {
         "title": {
           "fr": "La séparation des grandes eaux",
           "en": "Separating the Sky Waters"
         },
-        "motif": "vagues"
+        "motif": "vagues",
+        "review": true
       },
       {
         "title": {
           "fr": "Les plantes et grands arbres",
           "en": "Plants and Bearing Trees"
         },
-        "motif": "foret"
+        "motif": "foret",
+        "review": true
       },
       {
         "title": {
@@ -164,31 +180,35 @@
       },
       {
         "title": {
-          "fr": "L'homme et la femme",
-          "en": "Man and Woman Formed"
-        },
-        "motif": "coeur"
-      },
-      {
-        "title": {
-          "fr": "Le beau jardin en Éden",
-          "en": "The Garden in Eden"
-        },
-        "motif": "foret"
-      },
-      {
-        "title": {
           "fr": "Les astres dans le ciel",
           "en": "Lights in the Firmament"
         },
-        "motif": "etoiles"
+        "motif": "etoiles",
+        "review": true
       },
       {
         "title": {
           "fr": "Créatures des eaux et terres",
           "en": "Creatures of Sea and Land"
         },
-        "motif": "animaux"
+        "motif": "animaux",
+        "review": true
+      },
+      {
+        "title": {
+          "fr": "Le souffle de vie donné",
+          "en": "The Breath of Life"
+        },
+        "motif": "lampe",
+        "review": true
+      },
+      {
+        "title": {
+          "fr": "Le beau jardin en Éden",
+          "en": "The Garden in Eden"
+        },
+        "motif": "foret",
+        "review": true
       },
       {
         "title": {
@@ -199,31 +219,35 @@
       },
       {
         "title": {
-          "fr": "Le septième jour de repos",
-          "en": "The Seventh Day of Rest"
-        },
-        "motif": "lune"
-      },
-      {
-        "title": {
-          "fr": "Le souffle de vie donné",
-          "en": "The Breath of Life"
-        },
-        "motif": "lampe"
-      },
-      {
-        "title": {
           "fr": "Les fleuves et arbres d'Éden",
           "en": "Rivers and Trees of Eden"
         },
-        "motif": "vagues"
+        "motif": "vagues",
+        "review": true
       },
       {
         "title": {
           "fr": "Une aide pour l'homme",
           "en": "A Helper Fit for Man"
         },
-        "motif": "coeur"
+        "motif": "coeur",
+        "review": true
+      },
+      {
+        "title": {
+          "fr": "L'homme et la femme",
+          "en": "Man and Woman Formed"
+        },
+        "motif": "coeur",
+        "review": true
+      },
+      {
+        "title": {
+          "fr": "Le septième jour de repos",
+          "en": "The Seventh Day of Rest"
+        },
+        "motif": "lune",
+        "review": true
       },
       {
         "title": {
@@ -250,28 +274,32 @@
           "fr": "L'appel à quitter sa terre",
           "en": "Called to Leave Home"
         },
-        "motif": "tente"
+        "motif": "tente",
+        "review": true
       },
       {
         "title": {
           "fr": "Le départ avec son neveu",
           "en": "Journeying Toward Canaan Together"
         },
-        "motif": "tente"
+        "motif": "tente",
+        "review": true
+      },
+      {
+        "title": {
+          "fr": "L'autel dressé à Béthel",
+          "en": "Altars Built Along Canaan"
+        },
+        "motif": "tente",
+        "review": true
       },
       {
         "title": {
           "fr": "Le choix paisible de Lot",
           "en": "Giving Lot First Choice"
         },
-        "motif": "coeur"
-      },
-      {
-        "title": {
-          "fr": "Le pain de Melchisédek",
-          "en": "Blessing from King Melchizedek"
-        },
-        "motif": "couronne"
+        "motif": "coeur",
+        "review": true
       },
       {
         "title": {
@@ -282,31 +310,35 @@
       },
       {
         "title": {
-          "fr": "L'épreuve sur Morija",
-          "en": "Trial Upon Mount Moriah"
+          "fr": "Le pain de Melchisédek",
+          "en": "Blessing from King Melchizedek"
         },
-        "motif": "montagne"
-      },
-      {
-        "title": {
-          "fr": "Sodome et naissance d'Isaac",
-          "en": "Sodom and Isaac's Birth"
-        },
-        "motif": "fleur"
-      },
-      {
-        "title": {
-          "fr": "L'autel dressé à Béthel",
-          "en": "Altars Built Along Canaan"
-        },
-        "motif": "tente"
+        "motif": "couronne",
+        "review": true
       },
       {
         "title": {
           "fr": "L'alliance avec Abram",
           "en": "God's Covenant With Abram"
         },
-        "motif": "livre"
+        "motif": "livre",
+        "review": true
+      },
+      {
+        "title": {
+          "fr": "L'hospitalité à Mamré",
+          "en": "Hospitality at the Oaks"
+        },
+        "motif": "foret",
+        "review": true
+      },
+      {
+        "title": {
+          "fr": "Le refuge de Tsoar",
+          "en": "Escape to Little Zoar"
+        },
+        "motif": "feu",
+        "review": true
       },
       {
         "title": {
@@ -317,31 +349,35 @@
       },
       {
         "title": {
-          "fr": "L'hospitalité à Mamré",
-          "en": "Hospitality at the Oaks"
+          "fr": "Sodome et naissance d'Isaac",
+          "en": "Sodom and Isaac's Birth"
         },
-        "motif": "foret"
-      },
-      {
-        "title": {
-          "fr": "Le refuge de Tsoar",
-          "en": "Escape to Little Zoar"
-        },
-        "motif": "feu"
+        "motif": "fleur",
+        "review": true
       },
       {
         "title": {
           "fr": "Le puits de Beer-Schéba",
           "en": "The Well at Beersheba"
         },
-        "motif": "puits"
+        "motif": "puits",
+        "review": true
+      },
+      {
+        "title": {
+          "fr": "L'épreuve sur Morija",
+          "en": "Trial Upon Mount Moriah"
+        },
+        "motif": "montagne",
+        "review": true
       },
       {
         "title": {
           "fr": "La promesse du serment",
           "en": "The Oath of Blessing"
         },
-        "motif": "couronne"
+        "motif": "couronne",
+        "review": true
       },
       {
         "title": {
@@ -368,28 +404,32 @@
           "fr": "La tunique de plusieurs couleurs",
           "en": "Coat of Many Colors"
         },
-        "motif": "coeur"
+        "motif": "coeur",
+        "review": true
+      },
+      {
+        "title": {
+          "fr": "Le songe des gerbes",
+          "en": "Dream of the Sheaves"
+        },
+        "motif": "soleil",
+        "review": true
       },
       {
         "title": {
           "fr": "Les deux songes de Joseph",
           "en": "Joseph's Two Mysterious Dreams"
         },
-        "motif": "etoiles"
+        "motif": "etoiles",
+        "review": true
       },
       {
         "title": {
           "fr": "La citerne vide au désert",
           "en": "The Empty Pit in Dothan"
         },
-        "motif": "puits"
-      },
-      {
-        "title": {
-          "fr": "Vendu aux marchands d'Égypte",
-          "en": "Sold to Merchants Going South"
-        },
-        "motif": "tente"
+        "motif": "puits",
+        "review": true
       },
       {
         "title": {
@@ -400,31 +440,35 @@
       },
       {
         "title": {
-          "fr": "Bénédiction et pardon final",
-          "en": "Blessing and Final Forgiveness"
+          "fr": "Vendu aux marchands d'Égypte",
+          "en": "Sold to Merchants Going South"
         },
-        "motif": "couronne"
-      },
-      {
-        "title": {
-          "fr": "La coupe et Gosen",
-          "en": "Silver Cup and Goshen"
-        },
-        "motif": "tente"
-      },
-      {
-        "title": {
-          "fr": "Le songe des gerbes",
-          "en": "Dream of the Sheaves"
-        },
-        "motif": "soleil"
+        "motif": "tente",
+        "review": true
       },
       {
         "title": {
           "fr": "Les corbeilles du boulanger",
           "en": "The Baker's Three Baskets"
         },
-        "motif": "lune"
+        "motif": "lune",
+        "review": true
+      },
+      {
+        "title": {
+          "fr": "Les greniers remplis d'Égypte",
+          "en": "Egypt's Storehouses Filled High"
+        },
+        "motif": "fleur",
+        "review": true
+      },
+      {
+        "title": {
+          "fr": "Siméon retenu en otage",
+          "en": "Simeon Kept Until Return"
+        },
+        "motif": "tente",
+        "review": true
       },
       {
         "title": {
@@ -435,31 +479,35 @@
       },
       {
         "title": {
-          "fr": "Les greniers remplis d'Égypte",
-          "en": "Egypt's Storehouses Filled High"
+          "fr": "La coupe et Gosen",
+          "en": "Silver Cup and Goshen"
         },
-        "motif": "fleur"
-      },
-      {
-        "title": {
-          "fr": "Siméon retenu en otage",
-          "en": "Simeon Kept Until Return"
-        },
-        "motif": "tente"
+        "motif": "tente",
+        "review": true
       },
       {
         "title": {
           "fr": "Les chars vers Jacob",
           "en": "Wagons Sent for Jacob"
         },
-        "motif": "coeur"
+        "motif": "coeur",
+        "review": true
       },
       {
         "title": {
           "fr": "Les derniers jours d'Israël",
           "en": "Jacob's Final Days"
         },
-        "motif": "olivier"
+        "motif": "olivier",
+        "review": true
+      },
+      {
+        "title": {
+          "fr": "Bénédiction et pardon final",
+          "en": "Blessing and Final Forgiveness"
+        },
+        "motif": "couronne",
+        "review": true
       },
       {
         "title": {
@@ -486,28 +534,32 @@
           "fr": "Le panier parmi les roseaux",
           "en": "The Basket Among the Reeds"
         },
-        "motif": "vagues"
+        "motif": "vagues",
+        "review": true
+      },
+      {
+        "title": {
+          "fr": "La sœur qui veille",
+          "en": "Miriam Watches by River"
+        },
+        "motif": "vagues",
+        "review": true
       },
       {
         "title": {
           "fr": "Tiré des eaux du fleuve",
           "en": "Drawn Out of the River"
         },
-        "motif": "vagues"
+        "motif": "vagues",
+        "review": true
       },
       {
         "title": {
           "fr": "La fuite vers Madian",
           "en": "Fleeing to the Midian Desert"
         },
-        "motif": "tente"
-      },
-      {
-        "title": {
-          "fr": "La rencontre près du puits",
-          "en": "Helping Daughters by the Well"
-        },
-        "motif": "puits"
+        "motif": "tente",
+        "review": true
       },
       {
         "title": {
@@ -518,31 +570,35 @@
       },
       {
         "title": {
-          "fr": "Le cantique et les eaux",
-          "en": "Victory Song and Waters"
+          "fr": "La rencontre près du puits",
+          "en": "Helping Daughters by the Well"
         },
-        "motif": "couronne"
-      },
-      {
-        "title": {
-          "fr": "La traversée de la mer",
-          "en": "Crossing the Red Sea"
-        },
-        "motif": "vagues"
-      },
-      {
-        "title": {
-          "fr": "La sœur qui veille",
-          "en": "Miriam Watches by River"
-        },
-        "motif": "vagues"
+        "motif": "puits",
+        "review": true
       },
       {
         "title": {
           "fr": "Des briques sans paille",
           "en": "Making Bricks Without Straw"
         },
-        "motif": "tente"
+        "motif": "tente",
+        "review": true
+      },
+      {
+        "title": {
+          "fr": "Les plaies sur l'Égypte",
+          "en": "Plagues Across the Land"
+        },
+        "motif": "feu",
+        "review": true
+      },
+      {
+        "title": {
+          "fr": "La hâte du départ",
+          "en": "Departing in Great Haste"
+        },
+        "motif": "lampe",
+        "review": true
       },
       {
         "title": {
@@ -553,31 +609,35 @@
       },
       {
         "title": {
-          "fr": "Les plaies sur l'Égypte",
-          "en": "Plagues Across the Land"
-        },
-        "motif": "feu"
-      },
-      {
-        "title": {
-          "fr": "La hâte du départ",
-          "en": "Departing in Great Haste"
-        },
-        "motif": "lampe"
-      },
-      {
-        "title": {
           "fr": "La nuée protège Israël",
           "en": "The Cloud Stands Between"
         },
-        "motif": "feu"
+        "motif": "feu",
+        "review": true
+      },
+      {
+        "title": {
+          "fr": "La traversée de la mer",
+          "en": "Crossing the Red Sea"
+        },
+        "motif": "vagues",
+        "review": true
+      },
+      {
+        "title": {
+          "fr": "Le cantique et les eaux",
+          "en": "Victory Song and Waters"
+        },
+        "motif": "couronne",
+        "review": true
       },
       {
         "title": {
           "fr": "Les palmiers d'Élim",
           "en": "Twelve Springs at Elim"
         },
-        "motif": "foret"
+        "motif": "foret",
+        "review": true
       },
       {
         "title": {

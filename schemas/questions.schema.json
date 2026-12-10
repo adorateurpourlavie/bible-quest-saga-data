@@ -33,6 +33,8 @@
       "timeLimit": { "type": "integer", "minimum": 5, "maximum": 120 },
       "contributor": { "type": ["string", "null"] },
       "review": { "type": "boolean" },
+      "retired": { "type": "boolean" },
+      "needsTranslation": { "type": "boolean" },
       "payload": { "type": "object" }
     }
   }
